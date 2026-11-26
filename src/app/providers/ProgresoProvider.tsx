@@ -15,7 +15,7 @@ import {
   registrarFallo,
   reiniciar as progresoReiniciado,
 } from '../../domain/progreso';
-import type { Marca, MateriaId, PreguntaId, Progreso } from '../../domain/types';
+import type { Marca, MateriaId, EjercicioId, Progreso } from '../../domain/types';
 import type { ProgresoRepositorio } from '../../infra/progreso-repo';
 import { estadoInicial, progresoReducer, type EstadoProgreso } from './progreso-reducer';
 
@@ -23,10 +23,10 @@ interface Acciones {
   asegurarCargado(materiaId: MateriaId): void;
   /** Ultimo progreso conocido (sincronico, para handlers). */
   leerUltimo(materiaId: MateriaId): Progreso | null;
-  marcar(materiaId: MateriaId, id: PreguntaId, m: Marca, contarFallo: boolean): void;
+  marcar(materiaId: MateriaId, id: EjercicioId, m: Marca, contarFallo: boolean): void;
   reiniciar(materiaId: MateriaId): void;
-  importar(materiaId: MateriaId, entrante: Progreso, idsValidos: ReadonlySet<PreguntaId>): boolean;
-  limpiarHuerfanos(materiaId: MateriaId, ids: ReadonlySet<PreguntaId>): void;
+  importar(materiaId: MateriaId, entrante: Progreso, idsValidos: ReadonlySet<EjercicioId>): boolean;
+  limpiarHuerfanos(materiaId: MateriaId, ids: ReadonlySet<EjercicioId>): void;
 }
 
 interface ValorContexto {
@@ -120,11 +120,11 @@ function useContextoProgreso(): ValorContexto {
 export interface UsoProgreso {
   /** null mientras carga. */
   progreso: Progreso | null;
-  marcar(id: PreguntaId, m: Marca, contarFallo?: boolean): void;
+  marcar(id: EjercicioId, m: Marca, contarFallo?: boolean): void;
   reiniciar(): void;
   /** Une un progreso importado con el actual. false si todavia no cargo. */
-  importar(entrante: Progreso, idsValidos: ReadonlySet<PreguntaId>): boolean;
-  limpiarHuerfanos(ids: ReadonlySet<PreguntaId>): void;
+  importar(entrante: Progreso, idsValidos: ReadonlySet<EjercicioId>): boolean;
+  limpiarHuerfanos(ids: ReadonlySet<EjercicioId>): void;
   /** Ultimo progreso conocido, leido de un ref (para handlers). */
   leerUltimo(): Progreso | null;
 }
@@ -137,18 +137,18 @@ export function useProgreso(materiaId: MateriaId): UsoProgreso {
   const entrada = estado.porMateria[materiaId];
   const progreso = entrada?.estado === 'listo' ? entrada.progreso : null;
   const marcar = useCallback(
-    (id: PreguntaId, m: Marca, contarFallo = false) =>
+    (id: EjercicioId, m: Marca, contarFallo = false) =>
       acciones.marcar(materiaId, id, m, contarFallo),
     [acciones, materiaId],
   );
   const reiniciar = useCallback(() => acciones.reiniciar(materiaId), [acciones, materiaId]);
   const importar = useCallback(
-    (entrante: Progreso, ids: ReadonlySet<PreguntaId>) =>
+    (entrante: Progreso, ids: ReadonlySet<EjercicioId>) =>
       acciones.importar(materiaId, entrante, ids),
     [acciones, materiaId],
   );
   const limpiarHuerfanos = useCallback(
-    (ids: ReadonlySet<PreguntaId>) => acciones.limpiarHuerfanos(materiaId, ids),
+    (ids: ReadonlySet<EjercicioId>) => acciones.limpiarHuerfanos(materiaId, ids),
     [acciones, materiaId],
   );
   const leerUltimo = useCallback(() => acciones.leerUltimo(materiaId), [acciones, materiaId]);

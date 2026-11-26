@@ -5,10 +5,11 @@
 
 export type MateriaId = string;
 export type TemaId = string;
-export type PreguntaId = string;
+export type EjercicioId = string;
 export type AreaId = string;
 
-export type TipoPregunta = 'teorica' | 'reflexion' | 'votacion';
+/** Clase de flashcard heredada del modelo original ("tipo" en los .md). */
+export type VarianteFlashcard = 'teorica' | 'reflexion' | 'votacion';
 export type Marca = 'si' | 'no';
 
 export interface Area {
@@ -18,9 +19,10 @@ export interface Area {
   readonly colorSuave: string;
 }
 
-export interface Pregunta {
-  readonly id: PreguntaId;
-  readonly tipo: TipoPregunta;
+export interface Flashcard {
+  readonly tipo: 'flashcard';
+  readonly id: EjercicioId;
+  readonly variante: VarianteFlashcard;
   /** HTML ya renderizado en el build. Para votaciones incluye las opciones. */
   readonly enunciado: string;
   /** HTML ya renderizado en el build. */
@@ -29,12 +31,16 @@ export interface Pregunta {
   readonly nota?: string;
 }
 
+/** Union discriminada por `tipo`. Cada tipo nuevo se suma aca y en content/schema.ts. */
+export type Ejercicio = Flashcard;
+export type TipoEjercicio = Ejercicio['tipo'];
+
 export interface Tema {
   readonly id: TemaId;
   readonly nombre: string;
   readonly etiquetaCorta: string;
   readonly area: AreaId;
-  readonly preguntas: readonly Pregunta[];
+  readonly preguntas: readonly Ejercicio[];
 }
 
 export interface Materia {
@@ -61,7 +67,7 @@ export interface ItemCatalogo {
  * estrategia futura (repeticion espaciada) pueda sumar campos sin romper nada.
  */
 export interface Progreso {
-  readonly marcas: Readonly<Record<PreguntaId, Marca>>;
+  readonly marcas: Readonly<Record<EjercicioId, Marca>>;
   /** Cantidad de presentaciones en las que se marco "no". Ausente en progresos v2 antiguos. */
-  readonly fallos?: Readonly<Record<PreguntaId, number>>;
+  readonly fallos?: Readonly<Record<EjercicioId, number>>;
 }

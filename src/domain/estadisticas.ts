@@ -1,6 +1,6 @@
 import { marcaDe } from './progreso';
 import { fallosDe } from './progreso';
-import type { Marca, Materia, Pregunta, Progreso, Tema } from './types';
+import type { Marca, Materia, Ejercicio, Progreso, Tema } from './types';
 
 export interface Conteo {
   readonly total: number;
@@ -20,7 +20,7 @@ export interface TemaAReforzar extends EstadisticaTema {
 }
 
 export interface PreguntaDificil {
-  readonly pregunta: Pregunta;
+  readonly pregunta: Ejercicio;
   readonly tema: Tema;
   readonly fallos: number;
   readonly marca: Marca | undefined;

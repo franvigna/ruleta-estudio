@@ -1,4 +1,4 @@
-import type { MateriaContenido, TipoPreguntaContenido } from '../../src/content/schema';
+import type { MateriaContenido, VarianteFlashcardContenido } from '../../src/content/schema';
 
 const PATRON_CLASE = /^t(\d+)\.(\d+)$/;
 
@@ -12,7 +12,7 @@ const PATRON_CLASE = /^t(\d+)\.(\d+)$/;
 export function sugerirId(
   materia: MateriaContenido,
   temaId: string,
-  tipo: TipoPreguntaContenido,
+  tipo: VarianteFlashcardContenido,
 ): string {
   const tema = materia.temas.find((t) => t.id === temaId);
   if (!tema) throw new Error(`El tema "${temaId}" no existe en la materia "${materia.id}"`);

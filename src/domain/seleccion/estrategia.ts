@@ -1,11 +1,11 @@
 import type { Rng } from '../random';
-import type { Materia, PreguntaId, Progreso, TemaId } from '../types';
+import type { Materia, EjercicioId, Progreso, TemaId } from '../types';
 
 export interface ContextoSeleccion {
   readonly materia: Materia;
   readonly progreso: Progreso;
   /** La pregunta visible en ese momento (de cualquier tema). */
-  readonly anteriorId: PreguntaId | null;
+  readonly anteriorId: EjercicioId | null;
 }
 
 /** Estrategia de seleccion con estado opaco E (mazos, repeticion espaciada, etc). */
@@ -22,6 +22,6 @@ export interface EstrategiaSeleccion<E> {
     estado: E,
     temaId: TemaId,
     rng: Rng,
-  ): { preguntaId: PreguntaId; estado: E } | null;
+  ): { preguntaId: EjercicioId; estado: E } | null;
   alReiniciar(estado: E): E;
 }

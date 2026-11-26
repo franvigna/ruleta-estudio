@@ -1,13 +1,13 @@
 import { fallosDe, pendientesDelTema } from './progreso';
 import type { Rng } from './random';
-import type { PreguntaId, Progreso, Tema, TemaId } from './types';
+import type { EjercicioId, Progreso, Tema, TemaId } from './types';
 
-export type Mazos = Readonly<Record<TemaId, readonly PreguntaId[]>>;
+export type Mazos = Readonly<Record<TemaId, readonly EjercicioId[]>>;
 
 export const mazosVacios: Mazos = {};
 
 export interface ResultadoSacar {
-  readonly preguntaId: PreguntaId;
+  readonly preguntaId: EjercicioId;
   readonly mazos: Mazos;
 }
 
@@ -21,7 +21,7 @@ export function sacarDelMazo(
   mazos: Mazos,
   tema: Tema,
   p: Progreso,
-  anteriorId: PreguntaId | null,
+  anteriorId: EjercicioId | null,
   rng: Rng,
 ): ResultadoSacar | null {
   const pendientes = pendientesDelTema(tema, p);

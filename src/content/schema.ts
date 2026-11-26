@@ -19,8 +19,9 @@ const colorHex = z.string().regex(/^#[0-9A-Fa-f]{6}$/, 'debe ser un color #RRGGB
 
 const textoNoVacio = z.string().min(1, 'no puede estar vacio');
 
-export const TIPOS_PREGUNTA = ['teorica', 'reflexion', 'votacion'] as const;
-export const TipoPreguntaSchema = z.enum(TIPOS_PREGUNTA);
+/** Clase de flashcard. En los .md se escribe como "tipo: ..." en el comentario de metadatos. */
+export const VARIANTES_FLASHCARD = ['teorica', 'reflexion', 'votacion'] as const;
+export const VarianteFlashcardSchema = z.enum(VARIANTES_FLASHCARD);
 
 // ---------------------------------------------------------------- Fuente
 
@@ -59,10 +60,13 @@ export const MateriaFuenteSchema = z
 
 // ------------------------------------------------------------- Generada
 
-export const PreguntaSchema = z
+const idEjercicio = z.string().regex(/^[^\s|]+$/, 'sin espacios ni "|"');
+
+export const FlashcardSchema = z
   .object({
-    id: z.string().regex(/^[^\s|]+$/, 'sin espacios ni "|"'),
-    tipo: TipoPreguntaSchema,
+    tipo: z.literal('flashcard'),
+    id: idEjercicio,
+    variante: VarianteFlashcardSchema,
     /** HTML ya renderizado en el build. Para votaciones incluye la lista de opciones. */
     enunciado: textoNoVacio,
     /** HTML ya renderizado en el build. */
@@ -74,13 +78,16 @@ export const PreguntaSchema = z
   })
   .strict();
 
+/** Union discriminada por `tipo`. Cada tipo nuevo agrega su esquema aca. */
+export const EjercicioSchema = z.discriminatedUnion('tipo', [FlashcardSchema]);
+
 export const TemaSchema = z
   .object({
     id: idKebab,
     nombre: textoNoVacio,
     etiquetaCorta: textoNoVacio,
     area: idArea,
-    preguntas: z.array(PreguntaSchema).min(1),
+    preguntas: z.array(EjercicioSchema).min(1),
   })
   .strict();
 
@@ -108,10 +115,11 @@ export const CatalogoItemSchema = z
 
 export const CatalogoSchema = z.array(CatalogoItemSchema);
 
-export type TipoPreguntaContenido = z.infer<typeof TipoPreguntaSchema>;
+export type VarianteFlashcardContenido = z.infer<typeof VarianteFlashcardSchema>;
 export type AreaContenido = z.infer<typeof AreaSchema>;
 export type MateriaFuente = z.infer<typeof MateriaFuenteSchema>;
-export type PreguntaContenido = z.infer<typeof PreguntaSchema>;
+export type FlashcardContenido = z.infer<typeof FlashcardSchema>;
+export type EjercicioContenido = z.infer<typeof EjercicioSchema>;
 export type TemaContenido = z.infer<typeof TemaSchema>;
 export type MateriaContenido = z.infer<typeof MateriaSchema>;
 export type CatalogoItem = z.infer<typeof CatalogoItemSchema>;

@@ -1,5 +1,5 @@
 import { forwardRef } from 'react';
-import type { Marca, Pregunta } from '../../domain/types';
+import type { Marca, Ejercicio } from '../../domain/types';
 import { Boton } from '../../shared/ui';
 import { Acciones } from './Acciones';
 import estilos from './ColumnaTarjeta.module.css';
@@ -12,7 +12,7 @@ export type ContenidoColumna =
   | {
       tipo: 'tarjeta';
       tema: { nombre: string; area: string };
-      pregunta: Pregunta;
+      pregunta: Ejercicio;
       dada: boolean;
       marcarVisible: boolean;
       repaso: boolean;

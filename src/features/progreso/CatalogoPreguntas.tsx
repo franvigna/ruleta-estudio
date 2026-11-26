@@ -1,14 +1,14 @@
 import { useState, type CSSProperties } from 'react';
 import type { EstadisticaTema } from '../../domain/estadisticas';
 import { fallosDe, marcaDe } from '../../domain/progreso';
-import type { Marca, Pregunta, Progreso } from '../../domain/types';
+import type { Marca, Ejercicio, Progreso } from '../../domain/types';
 import { Boton, varArea } from '../../shared/ui';
 import estilos from './CatalogoPreguntas.module.css';
 
 type Filtro = 'todas' | 'reforzar';
 
 interface PreguntaCatalogo {
-  readonly pregunta: Pregunta;
+  readonly pregunta: Ejercicio;
   readonly marca: Marca | undefined;
   readonly fallos: number;
 }

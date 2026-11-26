@@ -1,12 +1,12 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
-import type { Pregunta } from '../../domain/types';
+import type { Ejercicio } from '../../domain/types';
 import { Tarjeta } from './Tarjeta';
 
-const pregunta: Pregunta = {
+const pregunta: Ejercicio = {
   id: 'p1',
-  tipo: 'teorica',
+  tipo: 'flashcard', variante: 'teorica',
   enunciado:
     '<p>Que es <em>NP</em>?</p><div class="tbl"><table><tr><td>celda</td></tr></table></div>',
   respuesta: '<p>Una clase de complejidad.</p>',

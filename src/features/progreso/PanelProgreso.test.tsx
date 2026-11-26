@@ -1,30 +1,30 @@
 import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
-import type { Pregunta, Progreso, Tema } from '../../domain/types';
+import type { Ejercicio, Progreso, Tema } from '../../domain/types';
 import { estadistica } from './fixtures';
 import { PanelProgreso, type PanelProgresoProps } from './PanelProgreso';
 
-const preguntaBfs: Pregunta = {
+const preguntaBfs: Ejercicio = {
   id: 'p1',
-  tipo: 'teorica',
+  tipo: 'flashcard', variante: 'teorica',
   enunciado: '<p>¿Qué es BFS?</p>',
   respuesta: '<p>Un recorrido por niveles.</p>',
 };
-const preguntaDfs: Pregunta = {
+const preguntaDfs: Ejercicio = {
   id: 'p2',
-  tipo: 'teorica',
+  tipo: 'flashcard', variante: 'teorica',
   enunciado: '<p>¿Qué es DFS?</p>',
   respuesta: '<p>Un recorrido en profundidad.</p>',
 };
-const preguntaBigO: Pregunta = {
+const preguntaBigO: Ejercicio = {
   id: 'p3',
-  tipo: 'teorica',
+  tipo: 'flashcard', variante: 'teorica',
   enunciado: '<p>¿Qué es Big O?</p>',
   respuesta: '<p>Una cota asintótica.</p>',
 };
 
-function tema(id: string, nombre: string, area: string, preguntas: readonly Pregunta[]): Tema {
+function tema(id: string, nombre: string, area: string, preguntas: readonly Ejercicio[]): Tema {
   return { id, nombre, etiquetaCorta: nombre.slice(0, 4), area, preguntas };
 }
 

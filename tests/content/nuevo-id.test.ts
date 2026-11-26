@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { sugerirId } from '../../scripts/lib/nuevo-id';
-import type { MateriaContenido, TipoPreguntaContenido } from '../../src/content/schema';
+import type { MateriaContenido, VarianteFlashcardContenido } from '../../src/content/schema';
 
-function pregunta(id: string, tipo: TipoPreguntaContenido = 'teorica') {
-  return { id, tipo, enunciado: '<p>e</p>', respuesta: '<p>r</p>' };
+function pregunta(id: string, tipo: VarianteFlashcardContenido = 'teorica') {
+  return { tipo: 'flashcard' as const, id, variante: tipo, enunciado: '<p>e</p>', respuesta: '<p>r</p>' };
 }
 
 function materia(temas: Record<string, string[]>): MateriaContenido {

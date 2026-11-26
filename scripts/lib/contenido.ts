@@ -6,10 +6,10 @@ import type { ZodError } from 'zod';
 import {
   MateriaFuenteSchema,
   MateriaSchema,
-  TIPOS_PREGUNTA,
+  VARIANTES_FLASHCARD,
   type MateriaContenido,
-  type PreguntaContenido,
-  type TipoPreguntaContenido,
+  type FlashcardContenido,
+  type VarianteFlashcardContenido,
 } from '../../src/content/schema.ts';
 
 export class ErrorContenido extends Error {
@@ -49,7 +49,7 @@ export interface PreguntaParseada {
   /** Linea (1-based) del encabezado en el archivo. */
   linea: number;
   id: string;
-  tipo: TipoPreguntaContenido;
+  tipo: VarianteFlashcardContenido;
   etiqueta?: string;
   nota?: string;
   /** Solo votaciones. */
@@ -170,8 +170,8 @@ export function parsearArchivoTema(texto: string, archivo: string): ArchivoTemaP
     if (tipo === undefined) {
       problemas.push(`${donde}: falta el campo "tipo"`);
       ok = false;
-    } else if (!(TIPOS_PREGUNTA as readonly string[]).includes(tipo)) {
-      problemas.push(`${donde}: tipo invalido "${tipo}" (use ${TIPOS_PREGUNTA.join(' | ')})`);
+    } else if (!(VARIANTES_FLASHCARD as readonly string[]).includes(tipo)) {
+      problemas.push(`${donde}: tipo invalido "${tipo}" (use ${VARIANTES_FLASHCARD.join(' | ')})`);
       ok = false;
     }
     if (!ok) return;
@@ -181,7 +181,7 @@ export function parsearArchivoTema(texto: string, archivo: string): ArchivoTemaP
       encabezado,
       linea,
       id: id as string,
-      tipo: tipo as TipoPreguntaContenido,
+      tipo: tipo as VarianteFlashcardContenido,
       cuerpo: '',
     };
     const etiqueta = campos.get('etiqueta');
@@ -221,7 +221,7 @@ export function parsearArchivoTema(texto: string, archivo: string): ArchivoTemaP
   return { tema, preguntas, problemas };
 }
 
-function renderPregunta(p: PreguntaParseada): PreguntaContenido {
+function renderPregunta(p: PreguntaParseada): FlashcardContenido {
   let enunciado: string;
   if (p.tipo === 'votacion') {
     const lis = (p.opciones ?? [])
@@ -231,9 +231,11 @@ function renderPregunta(p: PreguntaParseada): PreguntaContenido {
   } else {
     enunciado = renderMarkdown(p.encabezado);
   }
-  const salida: PreguntaContenido = {
+  // En los .md, "tipo" es la variante de la flashcard.
+  const salida: FlashcardContenido = {
+    tipo: 'flashcard',
     id: p.id,
-    tipo: p.tipo,
+    variante: p.tipo,
     enunciado,
     respuesta: renderMarkdown(p.cuerpo),
   };

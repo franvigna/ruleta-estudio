@@ -1,8 +1,8 @@
-import type { PreguntaId, TemaId } from './types';
+import type { EjercicioId, TemaId } from './types';
 
 export interface RefPregunta {
   readonly temaId: TemaId;
-  readonly preguntaId: PreguntaId;
+  readonly preguntaId: EjercicioId;
 }
 
 /**

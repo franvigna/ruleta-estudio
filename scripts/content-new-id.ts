@@ -1,6 +1,6 @@
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { TIPOS_PREGUNTA, type TipoPreguntaContenido } from '../src/content/schema';
+import { VARIANTES_FLASHCARD, type VarianteFlashcardContenido } from '../src/content/schema';
 import { ErrorContenido, cargarMateria, listarMaterias } from './lib/contenido';
 import { sugerirId } from './lib/nuevo-id';
 
@@ -24,12 +24,12 @@ function uso(motivo?: string): never {
 const [materiaId, temaId, tipoArg = 'teorica'] = process.argv.slice(2);
 if (!materiaId || !temaId) uso();
 if (!listarMaterias(dirMaterias).includes(materiaId)) uso(`Materia inexistente: ${materiaId}`);
-if (!(TIPOS_PREGUNTA as readonly string[]).includes(tipoArg)) uso(`Tipo invalido: ${tipoArg}`);
+if (!(VARIANTES_FLASHCARD as readonly string[]).includes(tipoArg)) uso(`Tipo invalido: ${tipoArg}`);
 
 try {
   const materia = cargarMateria(join(dirMaterias, materiaId));
   if (!materia.temas.some((t) => t.id === temaId)) uso(`Tema inexistente: ${temaId}`);
-  console.log(sugerirId(materia, temaId, tipoArg as TipoPreguntaContenido));
+  console.log(sugerirId(materia, temaId, tipoArg as VarianteFlashcardContenido));
 } catch (e) {
   if (e instanceof ErrorContenido) {
     for (const p of e.problemas) console.error(p);

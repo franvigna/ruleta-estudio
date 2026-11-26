@@ -109,7 +109,7 @@ describe('equivalencia con legacy/data.json', () => {
       expect(p).toBeDefined();
       expect(p?.tema).toBe(TEMA_LEGACY_A_NUEVO[leg.t]);
       const votacion = leg.q.includes('<ol class="opts">');
-      expect(p?.tipo).toBe(leg.k === 'teo' ? 'teorica' : votacion ? 'votacion' : 'reflexion');
+      expect(p?.variante).toBe(leg.k === 'teo' ? 'teorica' : votacion ? 'votacion' : 'reflexion');
       expect(p?.etiqueta).toBe(leg.badge === '' ? undefined : leg.badge);
       expect(p?.nota).toBe(leg.n === '' || leg.n === NOTA_ELIMINADA ? undefined : leg.n);
     });

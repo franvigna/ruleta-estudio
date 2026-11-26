@@ -14,7 +14,7 @@ import { marcaDe } from './progreso';
 import type { Rng } from './random';
 import { planificarGiro, type PlanGiro } from './ruleta-math';
 import type { ContextoSeleccion, EstrategiaSeleccion } from './seleccion/estrategia';
-import type { PreguntaId, TemaId } from './types';
+import type { EjercicioId, TemaId } from './types';
 
 export type Contenido =
   | { readonly tipo: 'vacio' }
@@ -22,7 +22,7 @@ export type Contenido =
   | {
       readonly tipo: 'tarjeta';
       readonly temaId: TemaId;
-      readonly preguntaId: PreguntaId;
+      readonly preguntaId: EjercicioId;
       readonly dada: boolean;
       readonly marcarVisible: boolean;
       readonly repaso: boolean;

@@ -2,12 +2,12 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createRef } from 'react';
 import { describe, expect, it, vi } from 'vitest';
-import type { Pregunta } from '../../domain/types';
+import type { Ejercicio } from '../../domain/types';
 import { ColumnaTarjeta, type ColumnaTarjetaProps } from './ColumnaTarjeta';
 
-const pregunta: Pregunta = {
+const pregunta: Ejercicio = {
   id: 'p1',
-  tipo: 'teorica',
+  tipo: 'flashcard', variante: 'teorica',
   enunciado: '<p>Enunciado</p>',
   respuesta: '<p>Respuesta HTML</p>',
 };

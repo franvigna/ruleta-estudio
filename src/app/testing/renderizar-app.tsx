@@ -32,13 +32,13 @@ export const MATERIA_DEMO = {
       preguntas: [
         {
           id: 'a1',
-          tipo: 'teorica',
+          tipo: 'flashcard', variante: 'teorica',
           enunciado: '<p>Pregunta a1</p>',
           respuesta: '<p>Respuesta a1</p>',
         },
         {
           id: 'a2',
-          tipo: 'teorica',
+          tipo: 'flashcard', variante: 'teorica',
           enunciado: '<p>Pregunta a2</p>',
           respuesta: '<p>Respuesta a2</p>',
         },
@@ -52,13 +52,13 @@ export const MATERIA_DEMO = {
       preguntas: [
         {
           id: 'b1',
-          tipo: 'teorica',
+          tipo: 'flashcard', variante: 'teorica',
           enunciado: '<p>Pregunta b1</p>',
           respuesta: '<p>Respuesta b1</p>',
         },
         {
           id: 'b2',
-          tipo: 'teorica',
+          tipo: 'flashcard', variante: 'teorica',
           enunciado: '<p>Pregunta b2</p>',
           respuesta: '<p>Respuesta b2</p>',
         },

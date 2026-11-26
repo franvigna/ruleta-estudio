@@ -1,11 +1,11 @@
 import type { CSSProperties, KeyboardEvent } from 'react';
-import type { Marca, Pregunta } from '../../domain/types';
+import type { Marca, Ejercicio } from '../../domain/types';
 import { Chip, Insignia, varArea } from '../../shared/ui';
 import estilos from './Tarjeta.module.css';
 
 export interface TarjetaProps {
   tema: { nombre: string; area: string };
-  pregunta: Pregunta;
+  pregunta: Ejercicio;
   dada: boolean;
   repaso: boolean;
   marca?: Marca;
