@@ -26,6 +26,8 @@ interface BaseEjercicio {
   readonly etiqueta?: string;
   /** Aclaracion que acompana la respuesta. */
   readonly nota?: string;
+  /** Instruccion en ingles, como en el examen ("Put the verbs in the correct tense"). */
+  readonly consigna?: string;
 }
 
 export interface Flashcard extends BaseEjercicio {
@@ -47,8 +49,76 @@ export interface Definicion extends BaseEjercicio {
   readonly ejemplo?: string;
 }
 
+export interface Hueco {
+  readonly respuestas: readonly string[];
+  /** Pista que se muestra junto al hueco, por ejemplo el verbo base: "(go)". */
+  readonly pista?: string;
+}
+
+/** Texto con "___" por cada hueco, en el mismo orden que `huecos`. */
+export interface Completar extends BaseEjercicio {
+  readonly tipo: 'completar';
+  readonly texto: string;
+  readonly huecos: readonly Hueco[];
+}
+
+export interface OpcionMultiple extends BaseEjercicio {
+  readonly tipo: 'opcion-multiple';
+  readonly enunciado: string;
+  readonly opciones: readonly string[];
+  /** Indice (desde 0) de la opcion correcta. */
+  readonly correcta: number;
+  readonly explicacion?: string;
+}
+
+export interface Par {
+  readonly izquierda: string;
+  readonly derecha: string;
+}
+
+export interface Unir extends BaseEjercicio {
+  readonly tipo: 'unir';
+  readonly consigna: string;
+  readonly pares: readonly Par[];
+  /** Cuantos pares se muestran por vez, elegidos al azar. Por defecto 5. */
+  readonly cantidad?: number;
+}
+
+export interface Reescribir extends BaseEjercicio {
+  readonly tipo: 'reescribir';
+  readonly oracion: string;
+  readonly palabraClave?: string;
+  /** Comienzo dado de la oracion reescrita. */
+  readonly comienzo: string;
+  readonly respuestasModelo: readonly string[];
+}
+
+export interface Comprension extends BaseEjercicio {
+  readonly tipo: 'comprension';
+  /** Capitulo del libro, por ejemplo "Chapter 2 - Central Park West". */
+  readonly fuente: string;
+  readonly pregunta: string;
+  readonly respuestaModelo: string;
+  readonly fragmento?: string;
+}
+
+export interface Oral extends BaseEjercicio {
+  readonly tipo: 'oral';
+  readonly pregunta: string;
+  readonly puntosClave: readonly string[];
+  readonly respuestaModelo?: string;
+}
+
 /** Union discriminada por `tipo`. Cada tipo nuevo se suma aca y en content/schema.ts. */
-export type Ejercicio = Flashcard | Definicion;
+export type Ejercicio =
+  | Flashcard
+  | Definicion
+  | Completar
+  | OpcionMultiple
+  | Unir
+  | Reescribir
+  | Comprension
+  | Oral;
 export type TipoEjercicio = Ejercicio['tipo'];
 
 export interface Tema {

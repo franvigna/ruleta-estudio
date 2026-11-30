@@ -83,6 +83,7 @@ const comunes = {
   id: idEjercicio,
   etiqueta: textoNoVacio.optional(),
   nota: textoNoVacio.optional(),
+  consigna: textoNoVacio.optional(),
 };
 const respuestasAceptadas = z.array(textoNoVacio).min(1, 'debe tener al menos una respuesta');
 
@@ -96,11 +97,105 @@ export const DefinicionSchema = z
   })
   .strict();
 
+export const CompletarSchema = z
+  .object({
+    tipo: z.literal('completar'),
+    ...comunes,
+    texto: textoNoVacio,
+    huecos: z
+      .array(z.object({ respuestas: respuestasAceptadas, pista: textoNoVacio.optional() }).strict())
+      .min(1),
+  })
+  .strict();
+
+export const OpcionMultipleSchema = z
+  .object({
+    tipo: z.literal('opcion-multiple'),
+    ...comunes,
+    enunciado: textoNoVacio,
+    opciones: z.array(textoNoVacio).min(2, 'debe tener al menos 2 opciones'),
+    correcta: z.number().int().nonnegative(),
+    explicacion: textoNoVacio.optional(),
+  })
+  .strict();
+
+export const UnirSchema = z
+  .object({
+    tipo: z.literal('unir'),
+    ...comunes,
+    consigna: textoNoVacio,
+    pares: z
+      .array(z.object({ izquierda: textoNoVacio, derecha: textoNoVacio }).strict())
+      .min(2, 'debe tener al menos 2 pares'),
+    cantidad: z.number().int().min(2).optional(),
+  })
+  .strict();
+
+export const ReescribirSchema = z
+  .object({
+    tipo: z.literal('reescribir'),
+    ...comunes,
+    oracion: textoNoVacio,
+    palabraClave: textoNoVacio.optional(),
+    comienzo: textoNoVacio,
+    respuestasModelo: respuestasAceptadas,
+  })
+  .strict();
+
+export const ComprensionSchema = z
+  .object({
+    tipo: z.literal('comprension'),
+    ...comunes,
+    fuente: textoNoVacio,
+    pregunta: textoNoVacio,
+    respuestaModelo: textoNoVacio,
+    fragmento: textoNoVacio.optional(),
+  })
+  .strict();
+
+export const OralSchema = z
+  .object({
+    tipo: z.literal('oral'),
+    ...comunes,
+    pregunta: textoNoVacio,
+    puntosClave: z.array(textoNoVacio).min(1),
+    respuestaModelo: textoNoVacio.optional(),
+  })
+  .strict();
+
 /** Union discriminada por `tipo`. Cada tipo nuevo agrega su esquema aca. */
-export const EjercicioSchema = z.discriminatedUnion('tipo', [FlashcardSchema, DefinicionSchema]);
+export const EjercicioSchema = z.discriminatedUnion('tipo', [
+  FlashcardSchema,
+  DefinicionSchema,
+  CompletarSchema,
+  OpcionMultipleSchema,
+  UnirSchema,
+  ReescribirSchema,
+  ComprensionSchema,
+  OralSchema,
+]);
 
 /** Tipos que se escriben en YAML (todos menos la flashcard, que vive en Markdown). */
-export const TIPOS_YAML = ['definicion'] as const;
+export const TIPOS_YAML = [
+  'definicion',
+  'completar',
+  'opcion-multiple',
+  'unir',
+  'reescribir',
+  'comprension',
+  'oral',
+] as const;
+
+/** Esquema de un ejercicio escrito en YAML (sin la flashcard). */
+export const EjercicioYamlSchema = z.discriminatedUnion('tipo', [
+  DefinicionSchema,
+  CompletarSchema,
+  OpcionMultipleSchema,
+  UnirSchema,
+  ReescribirSchema,
+  ComprensionSchema,
+  OralSchema,
+]);
 
 export const TemaSchema = z
   .object({

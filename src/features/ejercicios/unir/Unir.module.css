@@ -1,0 +1,55 @@
+.tablero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.columna {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.item {
+  justify-content: flex-start;
+  text-align: left;
+  white-space: normal;
+  width: 100%;
+  min-height: 44px;
+  gap: 8px;
+}
+
+.elegido {
+  outline: 3px solid var(--foco);
+  outline-offset: 2px;
+  background: var(--superficie-suave);
+}
+
+.unido {
+  background: var(--tarjeta-si);
+  border-color: var(--barra-si);
+  box-shadow: none;
+  cursor: default;
+}
+
+.numero {
+  display: inline-grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid var(--tinta);
+  font: 700 13px / 1 var(--display);
+  flex: none;
+}
+
+@media (max-width: 480px) {
+  .tablero {
+    gap: 8px;
+  }
+
+  .item {
+    font-size: 15px;
+    padding: 8px;
+  }
+}

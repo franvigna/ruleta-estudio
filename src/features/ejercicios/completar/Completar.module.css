@@ -1,0 +1,20 @@
+.texto {
+  line-height: 2.1;
+}
+
+.hueco {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+  margin: 0 4px;
+  max-width: 100%;
+}
+
+.campo {
+  flex: 0 1 auto;
+  width: auto;
+  min-width: 6ch;
+  max-width: 100%;
+  padding: 3px 8px;
+  font: 600 17px / 1.2 var(--texto);
+}
