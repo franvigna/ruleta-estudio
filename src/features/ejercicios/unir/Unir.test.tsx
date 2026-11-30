@@ -16,7 +16,8 @@ const ej: Unir = {
   ],
 };
 
-const tocar = (texto: string) => userEvent.click(screen.getByRole('button', { name: new RegExp(texto) }));
+const tocar = (texto: string) =>
+  userEvent.click(screen.getByRole('button', { name: new RegExp(texto) }));
 
 describe('Unir', () => {
   it('todos bien al primer intento cuenta como sabida', async () => {

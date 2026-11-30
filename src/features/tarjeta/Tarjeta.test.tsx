@@ -6,7 +6,8 @@ import { Tarjeta } from './Tarjeta';
 
 const pregunta: Flashcard = {
   id: 'p1',
-  tipo: 'flashcard', variante: 'teorica',
+  tipo: 'flashcard',
+  variante: 'teorica',
   enunciado:
     '<p>Que es <em>NP</em>?</p><div class="tbl"><table><tr><td>celda</td></tr></table></div>',
   respuesta: '<p>Una clase de complejidad.</p>',

@@ -111,14 +111,7 @@ export interface Oral extends BaseEjercicio {
 
 /** Union discriminada por `tipo`. Cada tipo nuevo se suma aca y en content/schema.ts. */
 export type Ejercicio =
-  | Flashcard
-  | Definicion
-  | Completar
-  | OpcionMultiple
-  | Unir
-  | Reescribir
-  | Comprension
-  | Oral;
+  Flashcard | Definicion | Completar | OpcionMultiple | Unir | Reescribir | Comprension | Oral;
 export type TipoEjercicio = Ejercicio['tipo'];
 
 export interface Tema {
@@ -134,6 +127,8 @@ export interface Materia {
   readonly nombre: string;
   readonly descripcion: string;
   readonly ejemplo?: boolean;
+  /** Las areas funcionan como secciones filtrables con chips. */
+  readonly filtrosPorSeccion?: boolean;
   readonly areas: readonly Area[];
   readonly temas: readonly Tema[];
 }

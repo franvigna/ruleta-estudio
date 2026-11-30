@@ -5,6 +5,7 @@ import type { Materia } from '../../domain/types';
 import { ErrorContenido } from '../../infra/contenido-repo';
 import { AvisoGuardado, variablesDeAreas } from '../../shared/ui';
 import { useDependencias } from '../providers/DependenciasProvider';
+import { FiltrosProvider, useFiltros } from '../providers/FiltrosProvider';
 import { SesionProvider } from '../providers/SesionProvider';
 import { useAvisoGuardado, useProgreso } from '../providers/ProgresoProvider';
 import { HREF_CATALOGO } from '../router';
@@ -20,6 +21,16 @@ function EnlaceCatalogo() {
     <Link className={estilos.enlace} to={HREF_CATALOGO}>
       Volver a las materias
     </Link>
+  );
+}
+
+/** La sesion ve solo las secciones activas; cambiar el filtro reinicia la ruleta. */
+function SesionFiltrada() {
+  const { materiaVisible, activas } = useFiltros();
+  return (
+    <SesionProvider key={`${materiaVisible.id}:${activas.join(',')}`} materia={materiaVisible}>
+      <Outlet />
+    </SesionProvider>
   );
 }
 
@@ -91,9 +102,9 @@ export function LayoutMateria() {
       style={variablesDeAreas(actual.materia.areas) as CSSProperties}
     >
       {aviso.mostrar && <AvisoGuardado />}
-      <SesionProvider key={actual.materia.id} materia={actual.materia}>
-        <Outlet />
-      </SesionProvider>
+      <FiltrosProvider key={actual.materia.id} materia={actual.materia}>
+        <SesionFiltrada />
+      </FiltrosProvider>
     </div>
   );
 }

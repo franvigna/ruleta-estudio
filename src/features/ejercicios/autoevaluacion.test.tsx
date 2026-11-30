@@ -81,9 +81,9 @@ describe('ejercicios de autoevaluacion', () => {
   it('el registro clasifica la evaluacion de cada tipo', () => {
     expect(evaluacionDe(reescribir)).toBe('autoevaluacion');
     expect(evaluacionDe(oral)).toBe('autoevaluacion');
-    expect(
-      evaluacionDe({ tipo: 'definicion', id: 'd', definicion: 'x', respuestas: ['y'] }),
-    ).toBe('auto');
+    expect(evaluacionDe({ tipo: 'definicion', id: 'd', definicion: 'x', respuestas: ['y'] })).toBe(
+      'auto',
+    );
     expect(esInteractivo(oral)).toBe(true);
     expect(
       esInteractivo({

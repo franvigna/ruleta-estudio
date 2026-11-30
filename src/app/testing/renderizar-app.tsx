@@ -4,7 +4,8 @@ import { StrictMode } from 'react';
 import { MemoryRouter } from 'react-router-dom';
 import { rngSecuencia } from '../../domain/random';
 import { azarPendientes } from '../../domain/seleccion/azar-pendientes';
-import type { MateriaId, Progreso } from '../../domain/types';
+import type { Materia, MateriaId, Progreso } from '../../domain/types';
+import { crearFiltrosMemoria, type FiltrosRepositorio } from '../../infra/filtros-repo';
 import { crearContenidoRepo } from '../../infra/contenido-repo';
 import { crearMemoryRepo } from '../../infra/memory-repo';
 import type { ProgresoRepositorio } from '../../infra/progreso-repo';
@@ -32,13 +33,15 @@ export const MATERIA_DEMO = {
       preguntas: [
         {
           id: 'a1',
-          tipo: 'flashcard', variante: 'teorica',
+          tipo: 'flashcard',
+          variante: 'teorica',
           enunciado: '<p>Pregunta a1</p>',
           respuesta: '<p>Respuesta a1</p>',
         },
         {
           id: 'a2',
-          tipo: 'flashcard', variante: 'teorica',
+          tipo: 'flashcard',
+          variante: 'teorica',
           enunciado: '<p>Pregunta a2</p>',
           respuesta: '<p>Respuesta a2</p>',
         },
@@ -52,13 +55,15 @@ export const MATERIA_DEMO = {
       preguntas: [
         {
           id: 'b1',
-          tipo: 'flashcard', variante: 'teorica',
+          tipo: 'flashcard',
+          variante: 'teorica',
           enunciado: '<p>Pregunta b1</p>',
           respuesta: '<p>Respuesta b1</p>',
         },
         {
           id: 'b2',
-          tipo: 'flashcard', variante: 'teorica',
+          tipo: 'flashcard',
+          variante: 'teorica',
           enunciado: '<p>Pregunta b2</p>',
           respuesta: '<p>Respuesta b2</p>',
         },
@@ -98,6 +103,9 @@ export interface OpcionesRenderizado {
   fallarAlGuardar?: boolean;
   persistente?: boolean;
   repositorio?: ProgresoRepositorio;
+  filtrosRepo?: FiltrosRepositorio;
+  /** Materias extra (por id) ademas de 'demo'. */
+  materias?: Record<string, Materia>;
 }
 
 export interface AppRenderizada {
@@ -115,7 +123,12 @@ export function renderizarApp(op: OpcionesRenderizado = {}): AppRenderizada {
     crearMemoryRepo(op.progresoInicial, { fallarAlGuardar: op.fallarAlGuardar ?? false });
   const contenido = crearContenidoRepo({
     catalogo: () => Promise.resolve(CATALOGO_DEMO),
-    materias: { demo: () => Promise.resolve(MATERIA_DEMO) },
+    materias: {
+      demo: () => Promise.resolve(MATERIA_DEMO),
+      ...Object.fromEntries(
+        Object.entries(op.materias ?? {}).map(([id, m]) => [id, () => Promise.resolve(m)]),
+      ),
+    },
   });
   const deps = {
     contenido,
@@ -123,6 +136,7 @@ export function renderizarApp(op: OpcionesRenderizado = {}): AppRenderizada {
     animador,
     reducido: op.reducido ?? false,
     estrategia: azarPendientes,
+    filtrosRepo: op.filtrosRepo ?? crearFiltrosMemoria(),
   };
   const user = userEvent.setup();
   const vista = render(

@@ -2,6 +2,7 @@ import { createContext, useContext, type ReactNode } from 'react';
 import type { Rng } from '../../domain/random';
 import type { EstrategiaSeleccion } from '../../domain/seleccion/estrategia';
 import type { ContenidoRepositorio } from '../../infra/contenido-repo';
+import type { FiltrosRepositorio } from '../../infra/filtros-repo';
 import type { ProgresoRepositorio } from '../../infra/progreso-repo';
 import type { ResultadoMigracion } from '../../infra/migraciones';
 import type { Animador } from '../../features/ruleta';
@@ -16,12 +17,14 @@ export interface Dependencias {
   /** prefers-reduced-motion, leido una sola vez al iniciar. */
   readonly reducido: boolean;
   readonly estrategia: EstrategiaSeleccion<unknown>;
+  /** Secciones activas por materia (preferencia de la ruleta). */
+  readonly filtrosRepo: FiltrosRepositorio;
   readonly migracion: ResultadoMigracion;
 }
 
 export type DependenciasDeUi = Pick<
   Dependencias,
-  'contenido' | 'rng' | 'animador' | 'reducido' | 'estrategia'
+  'contenido' | 'rng' | 'animador' | 'reducido' | 'estrategia' | 'filtrosRepo'
 >;
 
 const Contexto = createContext<DependenciasDeUi | null>(null);

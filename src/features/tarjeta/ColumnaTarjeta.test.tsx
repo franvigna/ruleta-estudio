@@ -7,7 +7,8 @@ import { ColumnaTarjeta, type ColumnaTarjetaProps } from './ColumnaTarjeta';
 
 const pregunta: Ejercicio = {
   id: 'p1',
-  tipo: 'flashcard', variante: 'teorica',
+  tipo: 'flashcard',
+  variante: 'teorica',
   enunciado: '<p>Enunciado</p>',
   respuesta: '<p>Respuesta HTML</p>',
 };

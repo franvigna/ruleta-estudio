@@ -12,7 +12,15 @@ const materiaValida = (id = 'mat-a') => ({
       nombre: 'Tema uno',
       etiquetaCorta: 'T1',
       area: 'AA',
-      preguntas: [{ id: 'p1', tipo: 'flashcard', variante: 'teorica', enunciado: '<p>E</p>', respuesta: '<p>R</p>' }],
+      preguntas: [
+        {
+          id: 'p1',
+          tipo: 'flashcard',
+          variante: 'teorica',
+          enunciado: '<p>E</p>',
+          respuesta: '<p>R</p>',
+        },
+      ],
     },
   ],
 });

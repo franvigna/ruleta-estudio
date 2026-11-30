@@ -18,6 +18,22 @@ function referenciados(dirMateria: string): string[] {
   }
 }
 
+/** Rutas relativas ("seccion/tema.yaml") de los .yaml de una materia. */
+function listarYaml(dirMateria: string, sub = ''): string[] {
+  const base = join(dirMateria, sub);
+  if (!existsSync(base)) return [];
+  const salida: string[] = [];
+  for (const d of readdirSync(base, { withFileTypes: true })) {
+    const rel = sub ? `${sub}/${d.name}` : d.name;
+    if (d.isDirectory()) {
+      if (rel !== 'temas') salida.push(...listarYaml(dirMateria, rel));
+    } else if (d.name.endsWith('.yaml') || d.name.endsWith('.yml')) {
+      salida.push(rel);
+    }
+  }
+  return salida.sort();
+}
+
 function main(): number {
   const ids = listarMaterias(dirMaterias);
   if (ids.length === 0) {
@@ -38,6 +54,18 @@ function main(): number {
     } catch (e) {
       if (e instanceof ErrorContenido) problemas.push(...e.problemas);
       else throw e;
+    }
+
+    // YAML: cualquier .yaml dentro de la carpeta de la materia (en subcarpetas de seccion).
+    const yamlEnDisco = listarYaml(dir);
+    for (const h of archivosHuerfanos(yamlEnDisco, referenciados(dir))) {
+      problemas.push(`${h}: archivo huerfano (no esta en materia.json)`);
+    }
+    for (const f of yamlEnDisco) {
+      const texto = readFileSync(join(dir, ...f.split('/')), 'utf8');
+      for (const h of buscarLatex(texto)) {
+        problemas.push(`${f}:${h.linea}: LaTeX no soportado: ${h.fragmento}`);
+      }
     }
 
     const dirTemas = join(dir, 'temas');

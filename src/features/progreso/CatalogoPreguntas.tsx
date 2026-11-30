@@ -38,7 +38,9 @@ function PreguntaDesplegable({ item }: { item: PreguntaCatalogo }) {
         </summary>
         <div className={estilos.respuesta}>
           <h4>Respuesta</h4>
-          <div dangerouslySetInnerHTML={{ __html: resumirEjercicio(item.pregunta).respuestaHtml }} />
+          <div
+            dangerouslySetInnerHTML={{ __html: resumirEjercicio(item.pregunta).respuestaHtml }}
+          />
           {item.pregunta.nota ? <p className={estilos.nota}>{item.pregunta.nota}</p> : null}
         </div>
       </details>

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { progresoVacio } from '../../domain/progreso';
 import { estadoPantalla } from '../../domain/sesion';
+import type { Materia } from '../../domain/types';
 import { AyudaAtajos, useAtajosTeclado } from '../../features/atajos';
 import {
   EjercicioInteractivo,
@@ -8,6 +9,7 @@ import {
   evaluacionDe,
   type ResultadoEjercicio,
 } from '../../features/ejercicios';
+import { ChipsSecciones } from '../../features/filtros';
 import { Leyenda, Ruleta } from '../../features/ruleta';
 import { ColumnaTarjeta, type ContenidoColumna } from '../../features/tarjeta';
 import {
@@ -19,12 +21,19 @@ import {
   sonidoVictoria,
 } from '../../shared/ui';
 import { useDependencias } from '../providers/DependenciasProvider';
+import { useFiltros } from '../providers/FiltrosProvider';
 import { useProgreso } from '../providers/ProgresoProvider';
 import { useSesion } from '../providers/SesionProvider';
 import estilos from './PantallaRuleta.module.css';
 
 /** Tiempo que la tarjeta sigue visible despues de marcar, antes de volver a la ruleta. */
 const AUTOCIERRE_MS = 2500;
+
+function temasPorSeccion(m: Materia): Record<string, number> {
+  const r: Record<string, number> = {};
+  for (const t of m.temas) r[t.area] = (r[t.area] ?? 0) + 1;
+  return r;
+}
 
 function sonarMarca(marca: 'si' | 'no') {
   if (marca === 'si') sonidoVictoria();
@@ -35,6 +44,7 @@ export function PantallaRuleta() {
   const { materia, estado, girar, terminarGiro, otra, anterior, voltear, revelar, marcar } =
     useSesion();
   const { animador, estrategia, rng } = useDependencias();
+  const filtros = useFiltros();
   const { progreso } = useProgreso(materia.id);
   const refColumna = useRef<HTMLElement>(null);
   const refRuleta = useRef<HTMLElement>(null);
@@ -163,7 +173,6 @@ export function PantallaRuleta() {
     [estrategia, materia, progreso, preguntaId],
   );
 
-
   if (!progreso) {
     return (
       <main className={estilos.app}>
@@ -183,6 +192,14 @@ export function PantallaRuleta() {
           aria-hidden={mostrarTarjeta || undefined}
         >
           <h1>Ruleta de {materia.nombre}</h1>
+          {filtros.habilitado ? (
+            <ChipsSecciones
+              secciones={filtros.materiaCompleta.areas}
+              activas={filtros.activas}
+              temasPorSeccion={temasPorSeccion(filtros.materiaCompleta)}
+              alAlternar={filtros.alternar}
+            />
+          ) : null}
           <Ruleta
             temas={materia.temas}
             disponibles={disponibles}
@@ -195,9 +212,13 @@ export function PantallaRuleta() {
             alTerminar={terminarConSonido}
             etiquetaAria={`Ruleta con los ${materia.temas.length} temas de la materia`}
           />
-          <Leyenda areas={materia.areas} />
+          {filtros.habilitado ? null : <Leyenda areas={materia.areas} />}
           {contenido.tipo === 'todo-sabido' ? (
-            <p className={estilos.todoSabido}>Te sabés todas las preguntas de esta materia.</p>
+            <p className={estilos.todoSabido}>
+              {materia.temas.length < filtros.materiaCompleta.temas.length
+                ? 'Te sabés todas las preguntas de las secciones elegidas.'
+                : 'Te sabés todas las preguntas de esta materia.'}
+            </p>
           ) : null}
           {puedeReabrir ? (
             <Boton className={estilos.verPregunta} onClick={reabrirTarjeta}>

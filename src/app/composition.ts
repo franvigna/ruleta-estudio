@@ -1,6 +1,7 @@
 import { azarPendientes } from '../domain/seleccion/azar-pendientes';
 import { cargadoresGenerados } from '../infra/contenido-glob';
 import { crearContenidoRepo } from '../infra/contenido-repo';
+import { crearFiltrosLocalStorage, crearFiltrosMemoria } from '../infra/filtros-repo';
 import { crearLocalStorageRepo } from '../infra/local-storage-repo';
 import { crearMemoryRepo } from '../infra/memory-repo';
 import { migrarV1aV2, type ResultadoMigracion } from '../infra/migraciones';
@@ -48,6 +49,7 @@ export function crearDependencias(w: Window = window): Dependencias {
     animador: crearAnimador(w),
     reducido: w.matchMedia('(prefers-reduced-motion: reduce)').matches,
     estrategia: azarPendientes,
+    filtrosRepo: almacen ? crearFiltrosLocalStorage(almacen) : crearFiltrosMemoria(),
     migracion,
   };
 }

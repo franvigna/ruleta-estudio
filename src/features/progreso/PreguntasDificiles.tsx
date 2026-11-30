@@ -12,7 +12,9 @@ export function PreguntasDificiles({ preguntas }: { preguntas: readonly Pregunta
         <li key={item.pregunta.id}>
           <div className={estilos.texto}>
             <span className={estilos.tema}>{item.tema.nombre}</span>
-            <div dangerouslySetInnerHTML={{ __html: resumirEjercicio(item.pregunta).enunciadoHtml }} />
+            <div
+              dangerouslySetInnerHTML={{ __html: resumirEjercicio(item.pregunta).enunciadoHtml }}
+            />
           </div>
           <strong className={estilos.fallos}>
             {item.fallos} {item.fallos === 1 ? 'fallo' : 'fallos'}

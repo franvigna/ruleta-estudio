@@ -3,12 +3,14 @@ import { idsDeMateria, progresoVacio } from '../../domain/progreso';
 import { PanelProgreso, RespaldoProgreso } from '../../features/progreso';
 import { crearRespaldo, ErrorRespaldo, leerRespaldo } from '../../infra/respaldo';
 import { useProgreso } from '../providers/ProgresoProvider';
+import { useFiltros } from '../providers/FiltrosProvider';
 import { useSesion } from '../providers/SesionProvider';
 import estilos from './PantallaProgreso.module.css';
 
 export function PantallaProgreso() {
   const sesion = useSesion();
-  const { materia } = sesion;
+  // El progreso y la importacion siempre trabajan con la materia completa.
+  const { materiaCompleta: materia } = useFiltros();
   const { progreso, importar } = useProgreso(materia.id);
   const p = progreso ?? progresoVacio;
 

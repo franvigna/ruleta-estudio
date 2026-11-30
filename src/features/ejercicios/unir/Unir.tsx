@@ -13,7 +13,13 @@ type Lado = 'izquierda' | 'derecha';
  * Unir dos columnas tocando un elemento de cada una (no depende de arrastrar).
  * Cuenta como sabida solo si todos los pares salen bien al primer intento.
  */
-export function Unir({ ejercicio, rng, marca, alResolver, alMarcarCorrecta }: PropsEjercicio<TipoUnir>) {
+export function Unir({
+  ejercicio,
+  rng,
+  marca,
+  alResolver,
+  alMarcarCorrecta,
+}: PropsEjercicio<TipoUnir>) {
   const [tablero] = useState(() => prepararUnir(ejercicio, rng));
   const [unidos, setUnidos] = useState<ReadonlyMap<string, string>>(new Map());
   const [seleccion, setSeleccion] = useState<{ lado: Lado; valor: string } | null>(null);
@@ -55,7 +61,11 @@ export function Unir({ ejercicio, rng, marca, alResolver, alMarcarCorrecta }: Pr
     [...unidos.entries()].find(([, d]) => d === derecha)?.[0];
 
   const columna = (lado: Lado, valores: readonly string[]) => (
-    <div className={propios.columna} role="group" aria-label={lado === 'izquierda' ? 'Columna A' : 'Columna B'}>
+    <div
+      className={propios.columna}
+      role="group"
+      aria-label={lado === 'izquierda' ? 'Columna A' : 'Columna B'}
+    >
       {valores.map((v) => {
         const unidoCon = lado === 'izquierda' ? unidos.get(v) : izquierdaDe(v);
         const unido = unidoCon !== undefined;
@@ -64,7 +74,11 @@ export function Unir({ ejercicio, rng, marca, alResolver, alMarcarCorrecta }: Pr
         return (
           <Boton
             key={v}
-            className={[propios.item, unido ? propios.unido : '', elegido ? propios.elegido : ''].join(' ')}
+            className={[
+              propios.item,
+              unido ? propios.unido : '',
+              elegido ? propios.elegido : '',
+            ].join(' ')}
             aria-pressed={elegido}
             aria-disabled={unido || terminado || undefined}
             onClick={() => {
@@ -89,9 +103,9 @@ export function Unir({ ejercicio, rng, marca, alResolver, alMarcarCorrecta }: Pr
         {columna('izquierda', tablero.izquierda)}
         {columna(
           'derecha',
-          tablero.derecha.filter((d) => !derechasUnidas.has(d)).concat(
-            tablero.derecha.filter((d) => derechasUnidas.has(d)),
-          ),
+          tablero.derecha
+            .filter((d) => !derechasUnidas.has(d))
+            .concat(tablero.derecha.filter((d) => derechasUnidas.has(d))),
         )}
       </div>
       <p className="sr-only" aria-live="polite">
@@ -105,7 +119,11 @@ export function Unir({ ejercicio, rng, marca, alResolver, alMarcarCorrecta }: Pr
       {terminado ? (
         <Resultado
           correcto={errores === 0}
-          respuesta={<p>Todos los pares quedaron unidos, con {errores} error{errores === 1 ? '' : 'es'}.</p>}
+          respuesta={
+            <p>
+              Todos los pares quedaron unidos, con {errores} error{errores === 1 ? '' : 'es'}.
+            </p>
+          }
           marca={marca}
           alMarcarCorrecta={alMarcarCorrecta}
         />

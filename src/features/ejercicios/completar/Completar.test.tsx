@@ -24,7 +24,7 @@ describe('Completar', () => {
   it('correcto cuando todos los huecos coinciden', async () => {
     const { alResolver } = montarEjercicio(ej);
     await userEvent.type(screen.getByLabelText('Hueco 1'), 'Was built');
-    await userEvent.type(screen.getByLabelText('Hueco 2'), "has changed{Enter}");
+    await userEvent.type(screen.getByLabelText('Hueco 2'), 'has changed{Enter}');
     expect(alResolver).toHaveBeenCalledWith({ modo: 'auto', marca: 'si' });
     expect(screen.getByRole('status')).toHaveTextContent('¡Correcto!');
   });

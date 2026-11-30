@@ -1,7 +1,13 @@
 import type { Materia, Ejercicio, Tema } from '../types';
 
 export function pregunta(id: string): Ejercicio {
-  return { id, tipo: 'flashcard', variante: 'teorica', enunciado: `<p>${id}?</p>`, respuesta: `<p>${id}!</p>` };
+  return {
+    id,
+    tipo: 'flashcard',
+    variante: 'teorica',
+    enunciado: `<p>${id}?</p>`,
+    respuesta: `<p>${id}!</p>`,
+  };
 }
 
 export function tema(id: string, area: string, ids: readonly string[]): Tema {

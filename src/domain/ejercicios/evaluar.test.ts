@@ -115,7 +115,13 @@ describe('resumirEjercicio', () => {
       unir,
       { ...reescribir, palabraClave: 'ASKED' },
       reescribir,
-      { tipo: 'comprension', id: 'k', fuente: 'Ch 1', pregunta: 'Why?', respuestaModelo: 'Because.' },
+      {
+        tipo: 'comprension',
+        id: 'k',
+        fuente: 'Ch 1',
+        pregunta: 'Why?',
+        respuestaModelo: 'Because.',
+      },
       { tipo: 'oral', id: 'or', pregunta: 'Do you?', puntosClave: ['a', 'b'] },
       { tipo: 'oral', id: 'or2', pregunta: 'Do you?', puntosClave: ['a'], respuestaModelo: 'Yes.' },
     ];

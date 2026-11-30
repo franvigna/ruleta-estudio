@@ -7,19 +7,22 @@ import { PanelProgreso, type PanelProgresoProps } from './PanelProgreso';
 
 const preguntaBfs: Ejercicio = {
   id: 'p1',
-  tipo: 'flashcard', variante: 'teorica',
+  tipo: 'flashcard',
+  variante: 'teorica',
   enunciado: '<p>¿Qué es BFS?</p>',
   respuesta: '<p>Un recorrido por niveles.</p>',
 };
 const preguntaDfs: Ejercicio = {
   id: 'p2',
-  tipo: 'flashcard', variante: 'teorica',
+  tipo: 'flashcard',
+  variante: 'teorica',
   enunciado: '<p>¿Qué es DFS?</p>',
   respuesta: '<p>Un recorrido en profundidad.</p>',
 };
 const preguntaBigO: Ejercicio = {
   id: 'p3',
-  tipo: 'flashcard', variante: 'teorica',
+  tipo: 'flashcard',
+  variante: 'teorica',
   enunciado: '<p>¿Qué es Big O?</p>',
   respuesta: '<p>Una cota asintótica.</p>',
 };

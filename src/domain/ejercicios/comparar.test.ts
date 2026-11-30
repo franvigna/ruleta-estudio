@@ -124,7 +124,12 @@ describe('evaluar y resumir', () => {
   it('resumirEjercicio escapa el texto plano y deja el HTML de las flashcards', async () => {
     const { resumirEjercicio } = await import('./resumen');
     expect(
-      resumirEjercicio({ tipo: 'definicion', id: 'd', definicion: 'a <b>', respuestas: ['x', 'y&z'] }),
+      resumirEjercicio({
+        tipo: 'definicion',
+        id: 'd',
+        definicion: 'a <b>',
+        respuestas: ['x', 'y&z'],
+      }),
     ).toEqual({
       enunciadoHtml: '<p>a &lt;b&gt;</p>',
       respuestaHtml: '<ul><li>x</li><li>y&amp;z</li></ul>',

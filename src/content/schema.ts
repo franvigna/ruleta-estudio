@@ -41,7 +41,14 @@ export const TemaFuenteSchema = z
     etiquetaCorta: textoNoVacio,
     area: idArea,
     /** Nombre del archivo dentro de temas/, por ejemplo "cc-fundamentos.md". */
-    archivo: z.string().regex(/^[^/\\]+\.md$/, 'debe ser un nombre de archivo .md dentro de temas/'),
+    // Markdown (flashcards): nombre dentro de temas/. YAML (demas tipos): ruta desde la
+    // carpeta de la materia, por ejemplo "gramatica/pasiva.yaml".
+    archivo: z
+      .string()
+      .regex(
+        /^(?:[^/\\]+\.md|(?:[a-z0-9-]+\/)?[a-z0-9-]+\.yaml)$/,
+        'debe ser un .md dentro de temas/ o un .yaml como "seccion/tema.yaml"',
+      ),
   })
   .strict();
 
@@ -52,6 +59,8 @@ export const MateriaFuenteSchema = z
     descripcion: textoNoVacio,
     /** Marca la materia como ejemplo en el catalogo. */
     ejemplo: z.boolean().optional(),
+    /** Muestra chips para filtrar la ruleta por seccion (las areas son las secciones). */
+    filtrosPorSeccion: z.boolean().optional(),
     areas: z.array(AreaSchema).min(1),
     /** En el orden en que aparecen en la ruleta. */
     temas: z.array(TemaFuenteSchema).min(1),
@@ -213,6 +222,8 @@ export const MateriaSchema = z
     nombre: textoNoVacio,
     descripcion: textoNoVacio,
     ejemplo: z.boolean().optional(),
+    /** Muestra chips para filtrar la ruleta por seccion (las areas son las secciones). */
+    filtrosPorSeccion: z.boolean().optional(),
     areas: z.array(AreaSchema).min(1),
     temas: z.array(TemaSchema).min(1),
   })

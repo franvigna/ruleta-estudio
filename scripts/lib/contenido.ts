@@ -3,6 +3,7 @@ import path from 'node:path';
 import matter from 'gray-matter';
 import { Marked } from 'marked';
 import type { ZodError } from 'zod';
+import { parsearArchivoYaml } from './contenido-yaml.ts';
 import {
   MateriaFuenteSchema,
   MateriaSchema,
@@ -257,6 +258,16 @@ function rutaCorta(p: string): string {
   return p.split(path.sep).join('/');
 }
 
+/**
+ * Los .md viven en temas/ (formato original); los .yaml se ubican desde la carpeta
+ * de la materia, por ejemplo "gramatica/pasiva.yaml".
+ */
+export function rutaDeTema(dirMateria: string, archivo: string): string {
+  return archivo.endsWith('.md')
+    ? path.join(dirMateria, 'temas', archivo)
+    : path.join(dirMateria, ...archivo.split('/'));
+}
+
 export function listarMaterias(raizMaterias: string): string[] {
   if (!fs.existsSync(raizMaterias)) return [];
   return fs
@@ -309,12 +320,42 @@ export function cargarMateria(dirMateria: string): MateriaContenido {
     if (!areas.has(t.area)) {
       problemas.push(`${nombreJson}: el tema "${t.id}" usa el area inexistente "${t.area}"`);
     }
-    const rutaTema = path.join(dirMateria, 'temas', t.archivo);
+    const rutaTema = rutaDeTema(dirMateria, t.archivo);
     const nombreTema = rutaCorta(rutaTema);
     if (!fs.existsSync(rutaTema)) {
       problemas.push(
         `${nombreJson}: el tema "${t.id}" apunta a un archivo que no existe: ${nombreTema}`,
       );
+      continue;
+    }
+    if (!t.archivo.endsWith('.md')) {
+      const yaml = parsearArchivoYaml(fs.readFileSync(rutaTema, 'utf8'), nombreTema);
+      problemas.push(...yaml.problemas);
+      if (yaml.tema !== undefined && yaml.tema !== t.id) {
+        problemas.push(
+          `${nombreTema}: dice tema "${yaml.tema}" pero materia.json espera "${t.id}"`,
+        );
+      }
+      if (yaml.ejercicios.length === 0 && yaml.problemas.length === 0) {
+        problemas.push(`${nombreTema}: el tema no tiene ejercicios`);
+      }
+      for (const { ejercicio, linea } of yaml.ejercicios) {
+        const previo = idsPregunta.get(ejercicio.id);
+        if (previo !== undefined) {
+          problemas.push(
+            `${nombreTema}:${linea}: id de ejercicio duplicado "${ejercicio.id}" (ya en ${previo})`,
+          );
+        } else {
+          idsPregunta.set(ejercicio.id, `${nombreTema}:${linea}`);
+        }
+      }
+      temas.push({
+        id: t.id,
+        nombre: t.nombre,
+        etiquetaCorta: t.etiquetaCorta,
+        area: t.area,
+        preguntas: yaml.ejercicios.map((x) => x.ejercicio),
+      });
       continue;
     }
     const parseado = parsearArchivoTema(fs.readFileSync(rutaTema, 'utf8'), nombreTema);
@@ -360,6 +401,7 @@ export function cargarMateria(dirMateria: string): MateriaContenido {
     temas,
   };
   if (mf.ejemplo !== undefined) materia.ejemplo = mf.ejemplo;
+  if (mf.filtrosPorSeccion !== undefined) materia.filtrosPorSeccion = mf.filtrosPorSeccion;
   const final = MateriaSchema.safeParse(materia);
   if (!final.success)
     throw new ErrorContenido(mensajesZod(`${nombreJson} (resultado)`, final.error));
