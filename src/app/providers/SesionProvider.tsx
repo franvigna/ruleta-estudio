@@ -14,6 +14,7 @@ import {
   girar as girarSesion,
   otraDelTema,
   puedeMarcar,
+  revelar as revelarSesion,
   sesionInicial,
   terminarGiro as terminarGiroSesion,
   voltear as voltearSesion,
@@ -32,6 +33,8 @@ export interface UsoSesion {
   otra(): void;
   anterior(): void;
   voltear(): void;
+  /** Ejercicios interactivos: muestra la respuesta y habilita marcar. */
+  revelar(): void;
   marcar(m: Marca): void;
   reiniciar(): void;
 }
@@ -79,6 +82,7 @@ export function SesionProvider({ materia, children }: { materia: Materia; childr
       otra: () => aplicar((s) => otraDelTema(s, armarCtx(s), estrategia, reducido, rng)),
       anterior: () => aplicar((s) => anteriorSesion(s, armarCtx(s))),
       voltear: () => aplicar((s) => voltearSesion(s)),
+      revelar: () => aplicar((s) => revelarSesion(s)),
       marcar(m) {
         const s = ref.current;
         if (!puedeMarcar(s) || s.contenido.tipo !== 'tarjeta') return;

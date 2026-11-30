@@ -24,7 +24,9 @@ const legacy = JSON.parse(
 ) as DataLegacy;
 const materia = cargarMateria(path.join(RAIZ, 'content', 'materias', 'programacion-avanzada'));
 
-const nuevas = materia.temas.flatMap((t) => t.preguntas.map((p) => ({ ...p, tema: t.id })));
+const nuevas = materia.temas.flatMap((t) =>
+  t.preguntas.flatMap((p) => (p.tipo === 'flashcard' ? [{ ...p, tema: t.id }] : [])),
+);
 const porId = new Map(nuevas.map((p) => [p.id, p]));
 
 /** Enunciados reformulados a pedido explicito; el legacy conserva el texto original. */

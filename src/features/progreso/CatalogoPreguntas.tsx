@@ -4,6 +4,7 @@ import { fallosDe, marcaDe } from '../../domain/progreso';
 import type { Marca, Ejercicio, Progreso } from '../../domain/types';
 import { Boton, varArea } from '../../shared/ui';
 import estilos from './CatalogoPreguntas.module.css';
+import { resumirEjercicio } from '../../domain/ejercicios/resumen';
 
 type Filtro = 'todas' | 'reforzar';
 
@@ -27,7 +28,7 @@ function PreguntaDesplegable({ item }: { item: PreguntaCatalogo }) {
           <span className={estilos.estado}>{textoMarca(item.marca)}</span>
           <div
             className={estilos.enunciado}
-            dangerouslySetInnerHTML={{ __html: item.pregunta.enunciado }}
+            dangerouslySetInnerHTML={{ __html: resumirEjercicio(item.pregunta).enunciadoHtml }}
           />
           {item.fallos > 0 ? (
             <strong className={estilos.fallos}>
@@ -37,7 +38,7 @@ function PreguntaDesplegable({ item }: { item: PreguntaCatalogo }) {
         </summary>
         <div className={estilos.respuesta}>
           <h4>Respuesta</h4>
-          <div dangerouslySetInnerHTML={{ __html: item.pregunta.respuesta }} />
+          <div dangerouslySetInnerHTML={{ __html: resumirEjercicio(item.pregunta).respuestaHtml }} />
           {item.pregunta.nota ? <p className={estilos.nota}>{item.pregunta.nota}</p> : null}
         </div>
       </details>

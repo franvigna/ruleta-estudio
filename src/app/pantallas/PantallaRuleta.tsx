@@ -2,6 +2,12 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { progresoVacio } from '../../domain/progreso';
 import { estadoPantalla } from '../../domain/sesion';
 import { AyudaAtajos, useAtajosTeclado } from '../../features/atajos';
+import {
+  EjercicioInteractivo,
+  esInteractivo,
+  evaluacionDe,
+  type ResultadoEjercicio,
+} from '../../features/ejercicios';
 import { Leyenda, Ruleta } from '../../features/ruleta';
 import { ColumnaTarjeta, type ContenidoColumna } from '../../features/tarjeta';
 import {
@@ -20,9 +26,15 @@ import estilos from './PantallaRuleta.module.css';
 /** Tiempo que la tarjeta sigue visible despues de marcar, antes de volver a la ruleta. */
 const AUTOCIERRE_MS = 2500;
 
+function sonarMarca(marca: 'si' | 'no') {
+  if (marca === 'si') sonidoVictoria();
+  else sonidoTrompetaTriste();
+}
+
 export function PantallaRuleta() {
-  const { materia, estado, girar, terminarGiro, otra, anterior, voltear, marcar } = useSesion();
-  const { animador, estrategia } = useDependencias();
+  const { materia, estado, girar, terminarGiro, otra, anterior, voltear, revelar, marcar } =
+    useSesion();
+  const { animador, estrategia, rng } = useDependencias();
   const { progreso } = useProgreso(materia.id);
   const refColumna = useRef<HTMLElement>(null);
   const refRuleta = useRef<HTMLElement>(null);
@@ -55,11 +67,25 @@ export function PantallaRuleta() {
   };
   const marcarConSonido = (marca: 'si' | 'no') => {
     if (!mostrarTarjeta || !contenido.marcarVisible) return;
-    if (marca === 'si') sonidoVictoria();
-    else sonidoTrompetaTriste();
+    sonarMarca(marca);
     marcar(marca);
     cancelarAutocierre();
     refAutocierre.current = window.setTimeout(cerrarTarjeta, AUTOCIERRE_MS);
+  };
+  /**
+   * Resultado de un ejercicio interactivo. La autocorreccion guarda la marca pero no
+   * cierra sola la tarjeta: hay que poder leer la respuesta correcta.
+   */
+  const resolverEjercicio = (r: ResultadoEjercicio) => {
+    revelar();
+    if (r.modo === 'auto') {
+      sonarMarca(r.marca);
+      marcar(r.marca);
+    }
+  };
+  const marcarCorrecta = () => {
+    sonarMarca('si');
+    marcar('si');
   };
   const otraConCancelar = () => {
     cancelarAutocierre();
@@ -92,7 +118,34 @@ export function PantallaRuleta() {
     enfocarRuleta();
   }
 
-  useAtajosTeclado({ girar: girarConSonido, voltear, marcar: marcarConSonido });
+  const columna = useMemo<ContenidoColumna>(() => {
+    if (contenido.tipo !== 'tarjeta') return { tipo: contenido.tipo };
+    const tema = materia.temas.find((t) => t.id === contenido.temaId);
+    const pregunta = tema?.preguntas.find((q) => q.id === contenido.preguntaId);
+    if (!tema || !pregunta) return { tipo: 'vacio' };
+    return {
+      tipo: 'tarjeta',
+      tema: { nombre: tema.nombre, area: tema.area },
+      pregunta,
+      dada: contenido.dada,
+      marcarVisible: contenido.marcarVisible,
+      repaso: contenido.repaso && progreso?.marcas[pregunta.id] !== 'si',
+      marca: progreso?.marcas[pregunta.id],
+    };
+  }, [contenido, materia, progreso]);
+
+  const ejercicio = columna.tipo === 'tarjeta' ? columna.pregunta : null;
+  const interactivo = ejercicio !== null && esInteractivo(ejercicio) ? ejercicio : null;
+  const marcarManual = interactivo === null || evaluacionDe(interactivo) === 'autoevaluacion';
+
+  useAtajosTeclado({
+    girar: girarConSonido,
+    // Solo la flashcard se voltea; en los demas tipos V no hace nada.
+    voltear: interactivo === null ? voltear : () => {},
+    marcar: (m) => {
+      if (marcarManual) marcarConSonido(m);
+    },
+  });
 
   const reabrirTarjeta = () => {
     setTarjetaVisible(true);
@@ -110,21 +163,6 @@ export function PantallaRuleta() {
     [estrategia, materia, progreso, preguntaId],
   );
 
-  const columna = useMemo<ContenidoColumna>(() => {
-    if (contenido.tipo !== 'tarjeta') return { tipo: contenido.tipo };
-    const tema = materia.temas.find((t) => t.id === contenido.temaId);
-    const pregunta = tema?.preguntas.find((q) => q.id === contenido.preguntaId);
-    if (!tema || !pregunta) return { tipo: 'vacio' };
-    return {
-      tipo: 'tarjeta',
-      tema: { nombre: tema.nombre, area: tema.area },
-      pregunta,
-      dada: contenido.dada,
-      marcarVisible: contenido.marcarVisible,
-      repaso: contenido.repaso && progreso?.marcas[pregunta.id] !== 'si',
-      marca: progreso?.marcas[pregunta.id],
-    };
-  }, [contenido, materia, progreso]);
 
   if (!progreso) {
     return (
@@ -172,6 +210,19 @@ export function PantallaRuleta() {
             <ColumnaTarjeta
               ref={refColumna}
               contenido={columna}
+              cuerpo={
+                interactivo === null ? undefined : (
+                  <EjercicioInteractivo
+                    key={`${interactivo.id}-${estado.historial.indice}`}
+                    ejercicio={interactivo}
+                    rng={rng}
+                    marca={columna.tipo === 'tarjeta' ? columna.marca : undefined}
+                    alResolver={resolverEjercicio}
+                    alMarcarCorrecta={marcarCorrecta}
+                  />
+                )
+              }
+              marcarManual={marcarManual}
               ocupado={estadoPantalla(estado) === 'girando'}
               posicion={{
                 actual: estado.historial.indice + 1,

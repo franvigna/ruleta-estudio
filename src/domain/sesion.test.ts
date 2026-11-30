@@ -9,6 +9,7 @@ import {
   mostrar,
   otraDelTema,
   puedeMarcar,
+  revelar,
   sesionInicial,
   terminarGiro,
   voltear,
@@ -260,5 +261,19 @@ describe('sesion', () => {
     expect(r.estrategia).toEqual({});
     const v = ini();
     expect(alReiniciar(v, est).contenido).toBe(v.contenido);
+  });
+});
+
+describe('revelar', () => {
+  it('deja la tarjeta dada y marcable, y es idempotente', () => {
+    const s0 = conTarjeta();
+    const s1 = revelar(s0);
+    expect(s1.contenido).toMatchObject({ dada: true, marcarVisible: true });
+    expect(puedeMarcar(s1)).toBe(true);
+    expect(revelar(s1)).toBe(s1);
+  });
+  it('sin tarjeta no hace nada', () => {
+    const s = ini();
+    expect(revelar(s)).toBe(s);
   });
 });

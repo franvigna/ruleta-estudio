@@ -15,6 +15,10 @@ function Arnes({ acciones }: { acciones: AccionesAtajos }) {
         <i data-testid="hijo-de-boton" />
       </button>
       <input aria-label="campo" />
+      <textarea aria-label="area" />
+      <div data-testid="editable" contentEditable suppressContentEditableWarning>
+        texto
+      </div>
     </div>
   );
 }
@@ -33,11 +37,24 @@ describe('useAtajosTeclado', () => {
     expect(acciones.girar).toHaveBeenCalledTimes(2);
   });
 
-  it('Espacio y Enter funcionan con foco en otros elementos (input, span)', () => {
-    const { acciones, getByLabelText, getByTestId } = preparar();
-    fireEvent.keyDown(getByLabelText('campo'), { key: ' ' });
+  it('Espacio y Enter funcionan con foco en otros elementos (span)', () => {
+    const { acciones, getByTestId } = preparar();
+    fireEvent.keyDown(getByTestId('span'), { key: ' ' });
     fireEvent.keyDown(getByTestId('span'), { key: 'Enter' });
     expect(acciones.girar).toHaveBeenCalledTimes(2);
+  });
+
+  it('ninguna tecla actua con el foco en un campo de texto', () => {
+    const { acciones, getByLabelText, getByTestId } = preparar();
+    const editable = getByTestId('editable');
+    for (const el of [getByLabelText('campo'), getByLabelText('area'), editable]) {
+      for (const key of [' ', 'Enter', 'v', 'S', 'n']) {
+        expect(fireEvent.keyDown(el, { key })).toBe(true);
+      }
+    }
+    expect(acciones.girar).not.toHaveBeenCalled();
+    expect(acciones.voltear).not.toHaveBeenCalled();
+    expect(acciones.marcar).not.toHaveBeenCalled();
   });
 
   it('Espacio y Enter se ignoran con foco en button o a (incluidos hijos)', () => {

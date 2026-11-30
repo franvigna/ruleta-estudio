@@ -19,20 +19,36 @@ export interface Area {
   readonly colorSuave: string;
 }
 
-export interface Flashcard {
-  readonly tipo: 'flashcard';
+/** Campos comunes a todos los tipos. */
+interface BaseEjercicio {
   readonly id: EjercicioId;
+  /** Texto corto visible, por ejemplo "Tomada en parciales". */
+  readonly etiqueta?: string;
+  /** Aclaracion que acompana la respuesta. */
+  readonly nota?: string;
+}
+
+export interface Flashcard extends BaseEjercicio {
+  readonly tipo: 'flashcard';
   readonly variante: VarianteFlashcard;
   /** HTML ya renderizado en el build. Para votaciones incluye las opciones. */
   readonly enunciado: string;
   /** HTML ya renderizado en el build. */
   readonly respuesta: string;
-  readonly etiqueta?: string;
-  readonly nota?: string;
+}
+
+/** Los tipos de abajo son texto plano (no HTML). */
+
+export interface Definicion extends BaseEjercicio {
+  readonly tipo: 'definicion';
+  readonly definicion: string;
+  readonly respuestas: readonly string[];
+  /** Oracion de ejemplo con "___" en lugar de la palabra. */
+  readonly ejemplo?: string;
 }
 
 /** Union discriminada por `tipo`. Cada tipo nuevo se suma aca y en content/schema.ts. */
-export type Ejercicio = Flashcard;
+export type Ejercicio = Flashcard | Definicion;
 export type TipoEjercicio = Ejercicio['tipo'];
 
 export interface Tema {

@@ -42,6 +42,13 @@
   transform: rotateY(180deg);
 }
 
+/* Ficha de ejercicio interactivo: no se voltea. */
+.ficha {
+  backface-visibility: visible;
+  -webkit-backface-visibility: visible;
+  padding-bottom: 12px;
+}
+
 .franja {
   height: 14px;
   background: var(--area);

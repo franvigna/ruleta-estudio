@@ -78,8 +78,29 @@ export const FlashcardSchema = z
   })
   .strict();
 
+// Tipos de texto plano (fuente YAML). Comparten etiqueta y nota opcionales.
+const comunes = {
+  id: idEjercicio,
+  etiqueta: textoNoVacio.optional(),
+  nota: textoNoVacio.optional(),
+};
+const respuestasAceptadas = z.array(textoNoVacio).min(1, 'debe tener al menos una respuesta');
+
+export const DefinicionSchema = z
+  .object({
+    tipo: z.literal('definicion'),
+    ...comunes,
+    definicion: textoNoVacio,
+    respuestas: respuestasAceptadas,
+    ejemplo: textoNoVacio.optional(),
+  })
+  .strict();
+
 /** Union discriminada por `tipo`. Cada tipo nuevo agrega su esquema aca. */
-export const EjercicioSchema = z.discriminatedUnion('tipo', [FlashcardSchema]);
+export const EjercicioSchema = z.discriminatedUnion('tipo', [FlashcardSchema, DefinicionSchema]);
+
+/** Tipos que se escriben en YAML (todos menos la flashcard, que vive en Markdown). */
+export const TIPOS_YAML = ['definicion'] as const;
 
 export const TemaSchema = z
   .object({

@@ -7,7 +7,13 @@ export interface AccionesAtajos {
   marcar(m: Marca): void;
 }
 
-/** Atajos globales de teclado. Espacio/Enter no actuan si el foco esta en un boton o link. */
+/** Campos donde se escribe: ningun atajo debe robarle teclas. */
+const CAMPOS = 'input, textarea, select, [contenteditable=""], [contenteditable="true"]';
+
+/**
+ * Atajos globales de teclado. Espacio/Enter no actuan si el foco esta en un boton o link.
+ * Ninguno actua con el foco en un campo de texto.
+ */
 export function useAtajosTeclado(
   acciones: AccionesAtajos,
   objetivo: Pick<Document, 'addEventListener' | 'removeEventListener'> = document,
@@ -20,6 +26,8 @@ export function useAtajosTeclado(
   useEffect(() => {
     const alTeclear = (e: KeyboardEvent) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const destino = e.target as (Element & { isContentEditable?: boolean }) | null;
+      if (destino?.isContentEditable || destino?.closest?.(CAMPOS)) return;
       const a = ref.current;
       if (e.key === ' ' || e.key === 'Enter') {
         if ((e.target as Element | null)?.closest?.('button, a')) return;

@@ -166,6 +166,16 @@ export function voltear<E>(s: EstadoSesion<E>): EstadoSesion<E> {
   return { ...s, contenido: { ...c, dada, marcarVisible: c.marcarVisible || dada } };
 }
 
+/**
+ * Para ejercicios interactivos: deja la tarjeta resuelta (dada) y habilita marcar.
+ * Idempotente, a diferencia de voltear.
+ */
+export function revelar<E>(s: EstadoSesion<E>): EstadoSesion<E> {
+  const c = s.contenido;
+  if (c.tipo !== 'tarjeta' || (c.dada && c.marcarVisible)) return s;
+  return { ...s, contenido: { ...c, dada: true, marcarVisible: true } };
+}
+
 export function puedeMarcar<E>(s: EstadoSesion<E>): boolean {
   return s.contenido.tipo === 'tarjeta' && s.contenido.marcarVisible;
 }

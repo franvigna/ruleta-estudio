@@ -1,10 +1,10 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
-import type { Ejercicio } from '../../domain/types';
+import type { Flashcard } from '../../domain/types';
 import { Tarjeta } from './Tarjeta';
 
-const pregunta: Ejercicio = {
+const pregunta: Flashcard = {
   id: 'p1',
   tipo: 'flashcard', variante: 'teorica',
   enunciado:

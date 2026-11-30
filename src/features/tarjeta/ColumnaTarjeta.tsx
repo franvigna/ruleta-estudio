@@ -1,9 +1,10 @@
-import { forwardRef } from 'react';
+import { forwardRef, type ReactNode } from 'react';
 import type { Marca, Ejercicio } from '../../domain/types';
 import { Boton } from '../../shared/ui';
 import { Acciones } from './Acciones';
 import estilos from './ColumnaTarjeta.module.css';
 import { EstadoVacio } from './EstadoVacio';
+import { FichaEjercicio } from './FichaEjercicio';
 import { Tarjeta } from './Tarjeta';
 
 export type ContenidoColumna =
@@ -21,6 +22,13 @@ export type ContenidoColumna =
 
 export interface ColumnaTarjetaProps {
   contenido: ContenidoColumna;
+  /**
+   * Cuerpo de un ejercicio interactivo (lo arma app con el registro de tipos).
+   * Sin cuerpo, la pregunta es una flashcard y se muestra la tarjeta que se voltea.
+   */
+  cuerpo?: ReactNode;
+  /** false cuando la app corrige sola: se ocultan "Me la sabia / No me la sabia". */
+  marcarManual?: boolean;
   ocupado: boolean;
   posicion: { actual: number; total: number };
   alCerrar(): void;
@@ -34,6 +42,8 @@ export interface ColumnaTarjetaProps {
 export const ColumnaTarjeta = forwardRef<HTMLElement, ColumnaTarjetaProps>(function ColumnaTarjeta(
   {
     contenido,
+    cuerpo,
+    marcarManual = true,
     ocupado,
     posicion,
     alCerrar,
@@ -72,16 +82,27 @@ export const ColumnaTarjeta = forwardRef<HTMLElement, ColumnaTarjetaProps>(funct
               </svg>
             </Boton>
           </div>
-          <Tarjeta
-            tema={contenido.tema}
-            pregunta={contenido.pregunta}
-            dada={contenido.dada}
-            repaso={contenido.repaso}
-            marca={contenido.marca}
-            alVoltear={alVoltear}
-          />
+          {cuerpo === undefined && contenido.pregunta.tipo === 'flashcard' ? (
+            <Tarjeta
+              tema={contenido.tema}
+              pregunta={contenido.pregunta}
+              dada={contenido.dada}
+              repaso={contenido.repaso}
+              marca={contenido.marca}
+              alVoltear={alVoltear}
+            />
+          ) : (
+            <FichaEjercicio
+              tema={contenido.tema}
+              etiqueta={contenido.pregunta.etiqueta}
+              repaso={contenido.repaso}
+              marca={contenido.marca}
+            >
+              {cuerpo}
+            </FichaEjercicio>
+          )}
           <Acciones
-            marcarVisible={contenido.marcarVisible}
+            marcarVisible={marcarManual && contenido.marcarVisible}
             marca={contenido.marca}
             posicion={posicion}
             alMarcar={alMarcar}
