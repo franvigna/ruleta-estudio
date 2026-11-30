@@ -15,7 +15,11 @@ Autor: Fran Vigna
 
 - Catálogo de materias con porcentaje de avance.
 - Ruleta que excluye los temas ya completados.
-- Tarjetas reversibles con preguntas y respuestas en Markdown.
+- Tarjetas reversibles con preguntas y respuestas en Markdown (flashcards).
+- Ejercicios interactivos: completar, definición, opción múltiple, unir columnas, reescribir,
+  comprensión de lectura y práctica oral. Los de completar, definición, opción múltiple y unir se
+  autocorrigen; los demás muestran una respuesta modelo para autoevaluarse.
+- Secciones con chips de filtro: la ruleta muestra solo los temas de las secciones activas.
 - Marcas “Me la sabía” y “No me la sabía”, corregibles en cualquier momento.
 - Selección ponderada: las preguntas con más fallos tienen más oportunidades de volver a salir.
 - Mazo por tema sin repeticiones inmediatas y acción “Otra de este tema”.
@@ -57,7 +61,7 @@ La vista previa se sirve en <http://localhost:4733>.
 | `npm run build`               | Genera contenido, verifica TypeScript y crea `dist/`.  |
 | `npm run preview`             | Sirve el build de producción.                          |
 | `npm test`                    | Ejecuta las pruebas de unidad e integración.           |
-| `npm run test:e2e`            | Ejecuta el flujo de humo con Playwright.               |
+| `npm run test:e2e`            | Ejecuta los flujos de Playwright (humo e Inglés).      |
 | `npm run lint`                | Comprueba ESLint, accesibilidad y límites entre capas. |
 | `npm run typecheck`           | Comprueba TypeScript sin emitir archivos.              |
 | `npm run format`              | Formatea el repositorio con Prettier.                  |
@@ -112,20 +116,99 @@ Los ids se guardan explícitamente y no deben cambiarse: son la identidad con la
 progreso del usuario. Modificar un id equivale a crear una pregunta nueva y dejar huérfana la marca
 anterior.
 
+## Tipos de ejercicio
+
+Cada ejercicio tiene un `tipo` (unión discriminada `Ejercicio` en `src/domain/types.ts`):
+
+| Tipo              | Fuente   | Evaluación     | Qué hace                                        |
+| ----------------- | -------- | -------------- | ----------------------------------------------- |
+| `flashcard`       | Markdown | Autoevaluación | Tarjeta que se da vuelta (modelo original).     |
+| `definicion`      | YAML     | Autocorrección | Definición o pista; se escribe la palabra.      |
+| `completar`       | YAML     | Autocorrección | Texto con `___` por hueco y pista opcional.     |
+| `opcion-multiple` | YAML     | Autocorrección | Una opción correcta; se corrige al tocarla.     |
+| `unir`            | YAML     | Autocorrección | Pares al azar; "sí" solo sin errores.           |
+| `reescribir`      | YAML     | Autoevaluación | Rewrite con comienzo y palabra clave.           |
+| `comprension`     | YAML     | Autoevaluación | Pregunta sobre un libro con fragmento opcional. |
+| `oral`            | YAML     | Autoevaluación | Pregunta, puntos clave plegados y modelo.       |
+
+La autocorrección normaliza mayúsculas, espacios, puntuación final, comillas tipográficas y
+contracciones (`don't` = `do not`; `'s` y `'d` aceptan sus lecturas posibles). La comparación vive
+aislada en `src/domain/ejercicios/comparar.ts`. Si una respuesta no coincide, se muestra la correcta
+y se ofrece "Marcar como correcta de todos modos". El progreso sigue siendo `si` / `no` por id.
+
+### Cómo agregar un tipo de ejercicio
+
+1. Sumá la interfaz a la unión `Ejercicio` en `src/domain/types.ts` y su esquema zod en
+   `src/content/schema.ts` (`EjercicioSchema`, `EjercicioYamlSchema` y `TIPOS_YAML`).
+2. Poné la evaluación pura en `src/domain/ejercicios/evaluar.ts` (con tests) y el caso en
+   `resumirEjercicio` (`src/domain/ejercicios/resumen.ts`), que usa el panel de progreso.
+3. Creá `src/features/ejercicios/<tipo>/` con el componente (`PropsEjercicio`), sus estilos y un
+   test de componente, y registralo en `src/features/ejercicios/registro.ts` indicando si es
+   `auto` o `autoevaluacion`. TypeScript falla si un tipo queda sin registrar.
+4. Si hay reglas entre campos que zod no expresa, agregalas en `chequeosSemanticos` de
+   `scripts/lib/contenido-yaml.ts`.
+
+No hace falta tocar la ruleta, la sesión ni el progreso.
+
+## Secciones y temas en YAML
+
+Una materia puede usar sus `areas` como **secciones** filtrables con `"filtrosPorSeccion": true` en
+`materia.json`. Arriba de la ruleta aparece un chip por sección, todos activos por defecto; el
+último activo no se puede apagar. La elección se guarda por materia en
+`ruleta-estudio:filtros:<materia>:v1` y las secciones que ya no existen se ignoran.
+
+### Cómo agregar una sección
+
+1. Agregá un área en `materia.json` con `id`, `nombre`, `color` y `colorSuave`.
+2. Creá la carpeta `content/materias/<materia>/<id-de-seccion>/`.
+3. Agregá al menos un tema que use esa área.
+
+### Cómo agregar un tema
+
+1. Declaralo en `temas` de `materia.json`, en el lugar que ocupará en la ruleta, con
+   `"archivo": "<seccion>/<tema>.yaml"`.
+2. Creá el YAML:
+
+   ```yaml
+   tema: gramatica-pasiva
+   ejercicios:
+     - tipo: completar
+       id: gramatica-pasiva-001
+       consigna: Put the verb in the correct form.
+       texto: The Eiffel Tower ___ in 1889.
+       huecos:
+         - respuestas: [was built, was completed]
+           pista: build
+     - tipo: opcion-multiple
+       id: gramatica-pasiva-002
+       enunciado: 'A: Thanks a lot! B: ___'
+       opciones: ["You're welcome.", 'Yes, please.', 'I agree.']
+       correcta: 0
+   ```
+
+3. Ejecutá `npm run content:check`. Si algo no cumple, el build falla indicando archivo, línea, id
+   y campo (por ejemplo `gramatica/pasiva.yaml:3 (id gramatica-pasiva-001): campo "huecos": ...`).
+
+Todos los tipos aceptan `etiqueta`, `nota` y `consigna` opcionales. Los ids siguen la regla de
+siempre: se escriben a mano y no se cambian.
+
+La materia `content/materias/ingles/` es el ejemplo completo: 7 secciones, 30 temas y más de 600
+ejercicios.
+
 ## Arquitectura
 
 ```text
 src/
 ├── domain/       lógica pura y estrategias de selección
 ├── infra/        contenido, almacenamiento y migraciones
-├── features/     catálogo, ruleta, tarjeta, progreso y atajos
+├── features/     catálogo, ruleta, tarjeta, ejercicios, filtros, progreso y atajos
 ├── app/          rutas, pantallas, providers y composición
 ├── shared/ui/    componentes de presentación reutilizables
 ├── styles/       tokens globales y hoja cuadriculada
 └── content/generated/  salida generada; no se edita
 content/materias/       fuente de verdad de las materias
 scripts/                validación y generación del contenido
-tests/e2e/              flujo de humo en navegador
+tests/e2e/              flujos en navegador (humo e Inglés)
 legacy/                 versión original conservada como referencia
 ```
 
@@ -139,7 +222,9 @@ Reglas principales:
 
 ## Persistencia y compatibilidad
 
-El progreso multi-materia se guarda bajo `ruleta-estudio:progreso:v2`. Al iniciar, la composición
+El progreso multi-materia se guarda bajo `ruleta-estudio:progreso:v2` (sin cambios de formato
+para los tipos nuevos: sigue siendo `si` / `no` por id). Los filtros de sección van en
+`ruleta-estudio:filtros:<materia>:v1`. Al iniciar, la composición
 intenta migrar el formato legacy `ruleta-pa:progreso:v1` a la materia `programacion-avanzada`. La
 clave anterior sólo se elimina después de escribir y releer correctamente el formato nuevo. Si hay
 un conflicto, se conserva un respaldo.

@@ -119,3 +119,17 @@ describe('estadisticas', () => {
     });
   });
 });
+
+describe('estadisticasPorSeccion', () => {
+  it('agrupa por area en el orden de materia.json y omite areas sin temas', async () => {
+    const { estadisticasPorSeccion } = await import('./estadisticas');
+    const { marcar, progresoVacio } = await import('./progreso');
+    const { materia, tema } = await import('./testing/fixtures');
+    const m = materia([tema('t1', 'DA', ['a1', 'a2']), tema('t2', 'DA', ['b1'])]);
+    const p = marcar(marcar(progresoVacio, 'a1', 'si'), 'b1', 'no');
+    const r = estadisticasPorSeccion(m, p);
+    expect(r).toHaveLength(1);
+    expect(r[0]).toMatchObject({ total: 3, si: 1, no: 1, sin: 1, pct: 33, cantidadTemas: 2 });
+    expect(r[0]?.area.id).toBe('DA');
+  });
+});

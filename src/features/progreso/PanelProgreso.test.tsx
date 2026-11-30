@@ -113,3 +113,27 @@ describe('PanelProgreso', () => {
     expect(alReiniciar).toHaveBeenCalledTimes(1);
   });
 });
+
+describe('PanelProgreso con secciones', () => {
+  it('muestra el progreso por seccion y los temas a reforzar', async () => {
+    const { render, screen } = await import('@testing-library/react');
+    const { PanelProgreso } = await import('./PanelProgreso');
+    const area = { id: 'gramatica', nombre: 'Gramática', color: '#111111', colorSuave: '#222222' };
+    const t = { id: 't', nombre: 'Passive', etiquetaCorta: 'P', area: 'gramatica', preguntas: [] };
+    const conteo = { total: 4, si: 1, no: 2, sin: 1, pct: 25 };
+    render(
+      <PanelProgreso
+        resumen={conteo}
+        porTema={[]}
+        progreso={{ marcas: {} }}
+        alReiniciar={() => {}}
+        porSeccion={[{ ...conteo, area, cantidadTemas: 1 }]}
+        reforzar={[{ ...conteo, tema: t, tasaError: 2 / 3 }]}
+      />,
+    );
+    expect(screen.getByRole('heading', { name: 'Por sección' })).toBeInTheDocument();
+    expect(screen.getByText('Gramática')).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Temas a reforzar' })).toBeInTheDocument();
+    expect(screen.getByText('Passive')).toBeInTheDocument();
+  });
+});

@@ -1,6 +1,6 @@
 import { marcaDe } from './progreso';
 import { fallosDe } from './progreso';
-import type { Marca, Materia, Ejercicio, Progreso, Tema } from './types';
+import type { Area, Ejercicio, Marca, Materia, Progreso, Tema } from './types';
 
 export interface Conteo {
   readonly total: number;
@@ -60,6 +60,28 @@ export function resumenMateria(m: Materia, p: Progreso): Conteo {
     m.temas.flatMap((t) => t.preguntas.map((q) => q.id)),
     p,
   );
+}
+
+export interface EstadisticaSeccion extends Conteo {
+  readonly area: Area;
+  readonly cantidadTemas: number;
+}
+
+/** Una fila por seccion (area) con temas, en el orden de materia.json. */
+export function estadisticasPorSeccion(m: Materia, p: Progreso): readonly EstadisticaSeccion[] {
+  return m.areas
+    .map((area) => {
+      const temas = m.temas.filter((t) => t.area === area.id);
+      return {
+        ...conteo(
+          temas.flatMap((t) => t.preguntas.map((q) => q.id)),
+          p,
+        ),
+        area,
+        cantidadTemas: temas.length,
+      };
+    })
+    .filter((e) => e.cantidadTemas > 0);
 }
 
 /**

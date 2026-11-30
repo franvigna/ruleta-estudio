@@ -1,4 +1,9 @@
-import { estadisticasPorTema, resumenMateria } from '../../domain/estadisticas';
+import {
+  estadisticasPorSeccion,
+  estadisticasPorTema,
+  resumenMateria,
+  temasAReforzar,
+} from '../../domain/estadisticas';
 import { idsDeMateria, progresoVacio } from '../../domain/progreso';
 import { PanelProgreso, RespaldoProgreso } from '../../features/progreso';
 import { crearRespaldo, ErrorRespaldo, leerRespaldo } from '../../infra/respaldo';
@@ -10,7 +15,7 @@ import estilos from './PantallaProgreso.module.css';
 export function PantallaProgreso() {
   const sesion = useSesion();
   // El progreso y la importacion siempre trabajan con la materia completa.
-  const { materiaCompleta: materia } = useFiltros();
+  const { materiaCompleta: materia, materiaVisible, habilitado } = useFiltros();
   const { progreso, importar } = useProgreso(materia.id);
   const p = progreso ?? progresoVacio;
 
@@ -44,6 +49,12 @@ export function PantallaProgreso() {
         porTema={estadisticasPorTema(materia, p)}
         progreso={p}
         alReiniciar={sesion.reiniciar}
+        {...(habilitado
+          ? {
+              porSeccion: estadisticasPorSeccion(materia, p),
+              reforzar: temasAReforzar(materiaVisible, p),
+            }
+          : {})}
       />
       <RespaldoProgreso
         generarCodigo={() => crearRespaldo(materia.id, p)}

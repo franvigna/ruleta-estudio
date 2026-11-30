@@ -1,0 +1,21 @@
+.secciones {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 22px;
+}
+
+.secciones h2,
+.reforzar h2 {
+  margin: 0 0 4px;
+  font: 700 20px / 1.2 var(--display);
+}
+
+.reforzar {
+  margin: 0 0 22px;
+}
+
+.reforzar p {
+  margin: 0 0 8px;
+  color: var(--tinta-2);
+  font-size: 15px;
+}
