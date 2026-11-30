@@ -1,0 +1,262 @@
+{
+  "id": "ingles",
+  "nombre": "Inglés",
+  "descripcion": "4th year Intermediate (English File Intermediate y High Life, Low Life): gramática, vocabulario, rewrites, exchanges, libro y orales para el examen final.",
+  "filtrosPorSeccion": true,
+  "areas": [
+    {
+      "id": "gramatica",
+      "nombre": "Gramática",
+      "color": "#4A8FE0",
+      "colorSuave": "#A9CBF2"
+    },
+    {
+      "id": "vocabulario",
+      "nombre": "Vocabulario",
+      "color": "#34A874",
+      "colorSuave": "#9AD8B8"
+    },
+    {
+      "id": "preposiciones",
+      "nombre": "Preposiciones",
+      "color": "#E8913A",
+      "colorSuave": "#F5C597"
+    },
+    {
+      "id": "rewrites",
+      "nombre": "Rewrites",
+      "color": "#E0607A",
+      "colorSuave": "#F2AEBB"
+    },
+    {
+      "id": "exchanges",
+      "nombre": "Exchanges",
+      "color": "#9A7FDB",
+      "colorSuave": "#CBBDF0"
+    },
+    {
+      "id": "libro",
+      "nombre": "Libro",
+      "color": "#C9A227",
+      "colorSuave": "#E6D38A"
+    },
+    {
+      "id": "orales",
+      "nombre": "Orales",
+      "color": "#2FAFBD",
+      "colorSuave": "#93D8E0"
+    }
+  ],
+  "temas": [
+    {
+      "id": "gramatica-presente-futuro",
+      "nombre": "Present & future forms",
+      "etiquetaCorta": "Pres/Fut",
+      "area": "gramatica",
+      "archivo": "gramatica/presente-futuro.yaml"
+    },
+    {
+      "id": "gramatica-present-perfect",
+      "nombre": "Present perfect vs past",
+      "etiquetaCorta": "Pres perf",
+      "area": "gramatica",
+      "archivo": "gramatica/present-perfect.yaml"
+    },
+    {
+      "id": "gramatica-pasado",
+      "nombre": "Past tenses & used to",
+      "etiquetaCorta": "Past",
+      "area": "gramatica",
+      "archivo": "gramatica/pasado.yaml"
+    },
+    {
+      "id": "gramatica-pasiva",
+      "nombre": "Passive (all tenses)",
+      "etiquetaCorta": "Passive",
+      "area": "gramatica",
+      "archivo": "gramatica/pasiva.yaml"
+    },
+    {
+      "id": "gramatica-modales",
+      "nombre": "Modals",
+      "etiquetaCorta": "Modals",
+      "area": "gramatica",
+      "archivo": "gramatica/modales.yaml"
+    },
+    {
+      "id": "gramatica-condicionales",
+      "nombre": "Conditionals & time clauses",
+      "etiquetaCorta": "If / when",
+      "area": "gramatica",
+      "archivo": "gramatica/condicionales.yaml"
+    },
+    {
+      "id": "gramatica-gerundios-relativos",
+      "nombre": "Gerunds, infinitives, who",
+      "etiquetaCorta": "-ing / to",
+      "area": "gramatica",
+      "archivo": "gramatica/gerundios-relativos.yaml"
+    },
+    {
+      "id": "gramatica-otros",
+      "nombre": "Articles, quantifiers, tags",
+      "etiquetaCorta": "Articles",
+      "area": "gramatica",
+      "archivo": "gramatica/otros.yaml"
+    },
+    {
+      "id": "gramatica-textos",
+      "nombre": "Tense or voice (texts)",
+      "etiquetaCorta": "Texts",
+      "area": "gramatica",
+      "archivo": "gramatica/textos.yaml"
+    },
+    {
+      "id": "vocabulario-comida-personas",
+      "nombre": "Food, family, personality",
+      "etiquetaCorta": "Food/Ppl",
+      "area": "vocabulario",
+      "archivo": "vocabulario/comida-personas.yaml"
+    },
+    {
+      "id": "vocabulario-dinero-trabajo",
+      "nombre": "Money, work, education",
+      "etiquetaCorta": "Money/Work",
+      "area": "vocabulario",
+      "archivo": "vocabulario/dinero-trabajo.yaml"
+    },
+    {
+      "id": "vocabulario-ocio",
+      "nombre": "Sport, cinema, transport",
+      "etiquetaCorta": "Free time",
+      "area": "vocabulario",
+      "archivo": "vocabulario/ocio.yaml"
+    },
+    {
+      "id": "vocabulario-phrasal-word",
+      "nombre": "Phrasal verbs & word build",
+      "etiquetaCorta": "Phrasal",
+      "area": "vocabulario",
+      "archivo": "vocabulario/phrasal-word.yaml"
+    },
+    {
+      "id": "preposiciones-dependientes",
+      "nombre": "Dependent prepositions",
+      "etiquetaCorta": "Dep. prep",
+      "area": "preposiciones",
+      "archivo": "preposiciones/dependientes.yaml"
+    },
+    {
+      "id": "preposiciones-tiempo-frases",
+      "nombre": "For, since & fixed phrases",
+      "etiquetaCorta": "For/since",
+      "area": "preposiciones",
+      "archivo": "preposiciones/tiempo-frases.yaml"
+    },
+    {
+      "id": "rewrites-reported-preguntas",
+      "nombre": "Reported questions",
+      "etiquetaCorta": "Asked",
+      "area": "rewrites",
+      "archivo": "rewrites/reported-preguntas.yaml"
+    },
+    {
+      "id": "rewrites-reported-afirmaciones",
+      "nombre": "Reported statements",
+      "etiquetaCorta": "Said/told",
+      "area": "rewrites",
+      "archivo": "rewrites/reported-afirmaciones.yaml"
+    },
+    {
+      "id": "rewrites-condicionales",
+      "nombre": "Conditionals (IF)",
+      "etiquetaCorta": "If",
+      "area": "rewrites",
+      "archivo": "rewrites/condicionales.yaml"
+    },
+    {
+      "id": "rewrites-unless",
+      "nombre": "Unless",
+      "etiquetaCorta": "Unless",
+      "area": "rewrites",
+      "archivo": "rewrites/unless.yaml"
+    },
+    {
+      "id": "rewrites-time-clauses",
+      "nombre": "As soon as, before, after",
+      "etiquetaCorta": "As soon as",
+      "area": "rewrites",
+      "archivo": "rewrites/time-clauses.yaml"
+    },
+    {
+      "id": "rewrites-pasiva",
+      "nombre": "Passive rewrites",
+      "etiquetaCorta": "By / being",
+      "area": "rewrites",
+      "archivo": "rewrites/pasiva.yaml"
+    },
+    {
+      "id": "rewrites-modales-used-to",
+      "nombre": "Should, have to, must, used",
+      "etiquetaCorta": "Should",
+      "area": "rewrites",
+      "archivo": "rewrites/modales-used-to.yaml"
+    },
+    {
+      "id": "exchanges-reacciones",
+      "nombre": "Reacting to news",
+      "etiquetaCorta": "Reactions",
+      "area": "exchanges",
+      "archivo": "exchanges/reacciones.yaml"
+    },
+    {
+      "id": "exchanges-pedidos-sugerencias",
+      "nombre": "Requests & suggestions",
+      "etiquetaCorta": "Requests",
+      "area": "exchanges",
+      "archivo": "exchanges/pedidos-sugerencias.yaml"
+    },
+    {
+      "id": "libro-cap01-04",
+      "nombre": "High Life Low Life 1-4",
+      "etiquetaCorta": "Ch 1-4",
+      "area": "libro",
+      "archivo": "libro/cap01-04.yaml"
+    },
+    {
+      "id": "libro-cap05-08",
+      "nombre": "High Life Low Life 5-8",
+      "etiquetaCorta": "Ch 5-8",
+      "area": "libro",
+      "archivo": "libro/cap05-08.yaml"
+    },
+    {
+      "id": "libro-cap09-11",
+      "nombre": "High Life Low Life 9-11",
+      "etiquetaCorta": "Ch 9-11",
+      "area": "libro",
+      "archivo": "libro/cap09-11.yaml"
+    },
+    {
+      "id": "libro-cap12-14",
+      "nombre": "High Life Low Life 12-14",
+      "etiquetaCorta": "Ch 12-14",
+      "area": "libro",
+      "archivo": "libro/cap12-14.yaml"
+    },
+    {
+      "id": "orales-temas",
+      "nombre": "Oral: course topics",
+      "etiquetaCorta": "Topics",
+      "area": "orales",
+      "archivo": "orales/temas.yaml"
+    },
+    {
+      "id": "orales-funciones",
+      "nombre": "Oral: functions",
+      "etiquetaCorta": "Functions",
+      "area": "orales",
+      "archivo": "orales/funciones.yaml"
+    }
+  ]
+}

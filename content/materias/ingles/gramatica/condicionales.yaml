@@ -1,0 +1,215 @@
+tema: gramatica-condicionales
+ejercicios:
+  - tipo: completar
+    id: gramatica-condicionales-001
+    etiqueta: Examen
+    consigna: Complete with one word.
+    texto: You won't pass the exam ___ you study hard.
+    huecos:
+      - respuestas: [unless]
+    nota: unless = if ... not. Por eso la principal ya es negativa y no se repite la negacion.
+
+  - tipo: completar
+    id: gramatica-condicionales-002
+    etiqueta: Examen
+    consigna: Complete with one word.
+    texto: You won't get there on time ___ you leave now.
+    huecos:
+      - respuestas: [unless]
+
+  - tipo: completar
+    id: gramatica-condicionales-003
+    etiqueta: Examen
+    consigna: Put the verb in the correct form.
+    texto: His mother will lend him her car if he ___ it.
+    huecos:
+      - respuestas: [needs]
+        pista: need
+    nota: Primer condicional, if + presente simple (nunca will).
+
+  - tipo: completar
+    id: gramatica-condicionales-004
+    etiqueta: Examen
+    consigna: Complete with the correct form.
+    texto: If I ___ you, I ___ go to the party.
+    huecos:
+      - respuestas: [were, was]
+        pista: be
+      - respuestas: [would, "wouldn't"]
+    nota: En el second conditional, "If I were you" se usa para dar consejo.
+
+  - tipo: completar
+    id: gramatica-condicionales-005
+    consigna: Put the verbs in the correct form.
+    texto: If you ___ ice, it ___.
+    huecos:
+      - respuestas: [heat]
+        pista: heat
+      - respuestas: [melts]
+        pista: melt
+    nota: Zero conditional, verdad general. Presente en las dos clausulas.
+
+  - tipo: completar
+    id: gramatica-condicionales-006
+    consigna: Put the verbs in the correct form.
+    texto: If it ___ tomorrow, we ___ to the beach.
+    huecos:
+      - respuestas: [rains]
+        pista: rain
+      - respuestas: ["won't go", "will not go"]
+        pista: not go
+
+  - tipo: completar
+    id: gramatica-condicionales-007
+    consigna: Put the verbs in the correct form. I don't have a car now.
+    texto: If I ___ a car, I ___ to work.
+    huecos:
+      - respuestas: [had]
+        pista: have
+      - respuestas: ["would drive", "could drive"]
+        pista: drive
+    nota: Second conditional, if + pasado simple, would + infinitivo. Nunca "if I would have".
+
+  - tipo: completar
+    id: gramatica-condicionales-008
+    consigna: Put the verbs in the correct form. Lucia never wins anything.
+    texto: If Lucia ___ the lottery, she ___ around the world.
+    huecos:
+      - respuestas: [won]
+        pista: win
+      - respuestas: ["would travel", "could travel", "might travel"]
+        pista: travel
+    nota: Situacion improbable, second conditional. No se usa will en la clausula if.
+
+  - tipo: completar
+    id: gramatica-condicionales-009
+    consigna: Put the verbs in the correct form.
+    texto: We didn't go to the picnic yesterday because it rained. If it ___, we ___.
+    huecos:
+      - respuestas: ["hadn't rained", "had not rained"]
+        pista: not rain
+      - respuestas: ["would have gone", "could have gone"]
+        pista: go
+    nota: Third conditional, if + past perfect, would have + participio. Habla de algo que no paso.
+
+  - tipo: completar
+    id: gramatica-condicionales-010
+    consigna: Put the verb in the correct form.
+    texto: We'll have dinner when Dad ___ home.
+    huecos:
+      - respuestas: [gets, has got, has gotten]
+        pista: get
+    nota: Despues de when, as soon as, until, before y after se usa presente para hablar del futuro.
+
+  - tipo: completar
+    id: gramatica-condicionales-011
+    consigna: Put the verb in the correct form.
+    texto: I'll finish the report before I ___ the office tonight.
+    huecos:
+      - respuestas: [leave]
+        pista: leave
+
+  - tipo: completar
+    id: gramatica-condicionales-012
+    consigna: Put the verb in the correct form.
+    texto: After the film ___, we'll go for a pizza.
+    huecos:
+      - respuestas: [finishes, has finished, ends, has ended]
+        pista: finish
+    nota: Se admite presente simple o present perfect, pero nunca "will finish".
+
+  - tipo: completar
+    id: gramatica-condicionales-013
+    consigna: Put the verb in the correct form.
+    texto: She won't go to bed until her son ___ back.
+    huecos:
+      - respuestas: [comes, has come]
+        pista: come
+
+  - tipo: completar
+    id: gramatica-condicionales-014
+    consigna: Complete with unless and the verb in the correct form.
+    texto: Your phone won't work ___ you ___ it.
+    huecos:
+      - respuestas: [unless]
+      - respuestas: [charge]
+        pista: charge
+    nota: Despues de unless el verbo va en afirmativo.
+
+  - tipo: completar
+    id: gramatica-condicionales-015
+    consigna: Put the verb in the correct form.
+    texto: What would you do if you ___ your passport abroad?
+    huecos:
+      - respuestas: [lost]
+        pista: lose
+
+  - tipo: completar
+    id: gramatica-condicionales-016
+    consigna: Put the verbs in the correct form. Martin works very late every day.
+    texto: If Martin ___ so late, he ___ less tired.
+    huecos:
+      - respuestas: ["didn't work", "did not work"]
+        pista: not work
+      - respuestas: ["would be", "'d be"]
+        pista: be
+    nota: Situacion presente irreal, second conditional.
+
+  - tipo: completar
+    id: gramatica-condicionales-017
+    consigna: Put the verbs in the correct form.
+    texto: Take an umbrella. If you ___ one, you ___ wet.
+    huecos:
+      - respuestas: ["don't take", "do not take"]
+        pista: not take
+      - respuestas: ["will get", "'ll get"]
+        pista: get
+    nota: Primer condicional, if + presente, will + infinitivo.
+
+  - tipo: completar
+    id: gramatica-condicionales-018
+    consigna: Put the verbs in the correct form.
+    texto: Plants ___ if they ___ any water.
+    huecos:
+      - respuestas: [die]
+        pista: die
+      - respuestas: ["don't get", "do not get", "don't have", "do not have"]
+        pista: not get
+    nota: Zero conditional, hecho general.
+
+  - tipo: completar
+    id: gramatica-condicionales-019
+    consigna: Put the verb in the correct form. Speaking in public is something I never do.
+    texto: I'd be very nervous if I ___ to speak in front of 500 people.
+    huecos:
+      - respuestas: [had]
+        pista: have
+    nota: Con would en la principal, la clausula if va en pasado simple.
+
+  - tipo: completar
+    id: gramatica-condicionales-020
+    consigna: Complete with unless and the verb in the correct form.
+    texto: I won't go to the party ___ Sofia ___ too.
+    huecos:
+      - respuestas: [unless]
+      - respuestas: [goes]
+        pista: go
+
+  - tipo: completar
+    id: gramatica-condicionales-021
+    consigna: Put the verb in the correct form.
+    texto: Be careful! If you ___ that glass, it will break.
+    huecos:
+      - respuestas: [drop]
+        pista: drop
+
+  - tipo: completar
+    id: gramatica-condicionales-022
+    consigna: Put the verbs in the correct form. Sara didn't study last night and she failed the test.
+    texto: If Sara ___ last night, she ___ the test.
+    huecos:
+      - respuestas: ["had studied", "'d studied"]
+        pista: study
+      - respuestas: ["wouldn't have failed", "would not have failed"]
+        pista: not fail
+    nota: Third conditional, hablas de algo pasado que no ocurrio.

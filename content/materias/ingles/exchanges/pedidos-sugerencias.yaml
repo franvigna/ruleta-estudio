@@ -1,0 +1,130 @@
+tema: exchanges-pedidos-sugerencias
+ejercicios:
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-001
+    etiqueta: Examen
+    enunciado: "A: Do you think you could lend me some money? B: ___"
+    opciones: ["No way!", "What a pity!", "How fantastic!"]
+    correcta: 0
+    explicacion: "No way! es un rechazo informal a un pedido."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-002
+    etiqueta: Examen
+    enunciado: "A: We could order some sushi. B: ___"
+    opciones: ["Never mind.", "Yes, great idea!", "Not at all!"]
+    correcta: 1
+    explicacion: "Se acepta una sugerencia con Yes, great idea!"
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-003
+    etiqueta: Examen
+    enunciado: "A: Do you mind taking me to the concert? B: ___"
+    opciones: ["What a pity!", "Not at all! I'd love to.", "Shall we go there?"]
+    correcta: 1
+    explicacion: "Do you mind...? se acepta con Not at all."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-004
+    etiqueta: Examen
+    enunciado: "A: We could do something on Saturday. B: ___"
+    opciones: ["Not really. It was too long.", "How about going to a late show?", "It won't happen again."]
+    correcta: 1
+    explicacion: "Se responde a la propuesta con otra sugerencia: How about + -ing."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-005
+    etiqueta: Examen
+    enunciado: "A: Do you mind if I use your phone? B: ___"
+    opciones: ["Not at all!", "Yes, I did.", "You are kidding!"]
+    correcta: 0
+    explicacion: "Do you mind if...? se acepta con Not at all (no me molesta)."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-006
+    etiqueta: Examen
+    enunciado: "A: I'm playing tennis. Why don't you join me? B: ___"
+    opciones: ["No thanks. I'm not keen on sports!", "Never mind.", "Not at all. I'd like to meet him."]
+    correcta: 0
+    explicacion: "Se rechaza una invitacion con No thanks. I'm not keen on..."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-007
+    etiqueta: Examen
+    enunciado: "A: Would you mind picking him up at the airport? B: ___"
+    opciones: ["Never mind.", "What kind of sport is the most exciting?", "Not at all. I'd like to meet him."]
+    correcta: 2
+    explicacion: "Would you mind...? se acepta con Not at all."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-008
+    etiqueta: Examen
+    enunciado: "A: Nice weather! Let's go out! B: ___"
+    opciones: ["What a great idea! I hate staying in!", "Not at all. I'd like to meet him.", "It will be amazed!"]
+    correcta: 0
+    explicacion: "Se acepta con entusiasmo una sugerencia: What a great idea!"
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-009
+    enunciado: "A: Could you pass me the salt, please? B: ___"
+    opciones: ["Yes, I could.", "Sure. Here you are.", "No, I wouldn't."]
+    correcta: 1
+    explicacion: "Un pedido con Could you...? se acepta con Sure."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-010
+    enunciado: "A: Would you mind repeating that? B: ___"
+    opciones: ["What a pity! It's too late.", "Not at all. I said the meeting is at ten.", "I'm not keen on that."]
+    correcta: 1
+    explicacion: "Would you mind...? se acepta con Not at all."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-011
+    enunciado: "A: Do you mind if I sit here? B: ___"
+    opciones: ["Yes, I can.", "Of course not. Take a seat.", "How fantastic!"]
+    correcta: 1
+    explicacion: "Of course not = no me molesta, adelante."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-012
+    enunciado: "A: Is it OK if I open the window? B: ___"
+    opciones: ["No problem. It's very hot in here.", "Yes, I could.", "Never mind."]
+    correcta: 0
+    explicacion: "Para dar permiso: No problem."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-013
+    enunciado: "A: Could you take a photo of us, please? B: ___"
+    opciones: ["Yes, I could.", "You're kidding!", "Sure. Say cheese!"]
+    correcta: 2
+    explicacion: "Se acepta un favor con Sure."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-014
+    enunciado: "A: Is it OK if we visit my parents this weekend? B: ___"
+    opciones: ["Sure. Which day would be best?", "No, I wouldn't.", "Never mind."]
+    correcta: 0
+    explicacion: "Sure acepta el pedido y se pregunta el dia."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-015
+    enunciado: "A: Where shall we go for lunch? B: ___"
+    opciones: ["Not at all.", "How about trying the new sushi place?", "Never mind."]
+    correcta: 1
+    explicacion: "How about + -ing sirve para hacer una sugerencia."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-016
+    enunciado: "A: Why don't we try that new restaurant? B: ___"
+    opciones: ["Yes, I do.", "Good idea! Let's book a table.", "It won't happen again."]
+    correcta: 1
+    explicacion: "Why don't we...? es una sugerencia; se acepta con Good idea!"
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-017
+    enunciado: "A: Let's watch a film tonight. B: ___"
+    opciones: ["Not at all.", "Why not? I'll bring some popcorn.", "Never mind."]
+    correcta: 1
+    explicacion: "Why not? acepta una sugerencia."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-018
+    enunciado: "A: How about going to a Japanese restaurant? B: ___"
+    opciones: ["Not at all!", "I'm not very keen on raw fish. Why not Italian?", "It won't happen again."]
+    correcta: 1
+    explicacion: "I'm not keen on... rechaza una sugerencia con una razon."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-019
+    enunciado: "A: Excuse me. Could you tell me ___? B: Of course. It leaves at 6.15."
+    opciones: ["what time the train leaves", "what time does the train leave", "what time the train does leave"]
+    correcta: 0
+    explicacion: "En una pregunta indirecta se usa el orden de afirmacion y sin do/does."
+  - tipo: opcion-multiple
+    id: exchanges-pedidos-sugerencias-020
+    enunciado: "A: Do you know ___? B: Yes, it comes in blue and black."
+    opciones: ["if does this jacket come in other colours", "if this jacket comes in other colours", "if this jacket come in other colours"]
+    correcta: 1
+    explicacion: "Pregunta indirecta: if + sujeto + verbo conjugado (comes), sin do/does."

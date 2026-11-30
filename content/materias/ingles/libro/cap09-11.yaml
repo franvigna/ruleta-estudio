@@ -1,0 +1,79 @@
+tema: libro-cap09-11
+ejercicios:
+  - tipo: comprension
+    id: libro-cap09-11-001
+    fuente: Chapter 9 - The lost son found
+    pregunta: Why is Charlie Whittaker shocked when he meets Nat, and what does he remember about his father?
+    respuestaModelo: Nat looks so much like Charlie's father that Charlie says he could be his father's ghost. It brings back bad memories, because his father used to check his homework and hit him if he got less than eight out of ten.
+  - tipo: comprension
+    id: libro-cap09-11-002
+    fuente: Chapter 9 - The lost son found
+    pregunta: What does Nat tell Charlie about his mother's will?
+    respuestaModelo: Nat says he never agreed with the will. He has told Wilma Patterson to give everything to the family (money, apartment and so on), and he only needs to sign the papers.
+  - tipo: comprension
+    id: libro-cap09-11-003
+    fuente: Chapter 9 - The lost son found
+    pregunta: Why does Nat visit Wiseman in the cells, and what does Wiseman say about Jackie?
+    respuestaModelo: Nat needs help to find Jackie before his mother dies. Wiseman says that he and Jackie were partners, but Jackie left him and broke their agreement, so Wiseman would like to tear him into little pieces.
+  - tipo: comprension
+    id: libro-cap09-11-004
+    fuente: Chapter 9 - The lost son found
+    pregunta: How do Nat and Joe find Jackie at Patel Cabs, and why do they fail to catch him?
+    respuestaModelo: Stella phones cab companies pretending to be Jackie's ex-girlfriend until she finds Patel Cabs on West 14th Street. Nat and Joe watch the place and see Jackie, but when Nat calls his name Jackie runs away. He is much faster than Nat and knows the area better, so they lose him.
+  - tipo: comprension
+    id: libro-cap09-11-005
+    fuente: Chapter 9 - The lost son found
+    pregunta: Why does Nat ask Captain Oldenberg for Jackie's address, and why can Oldenberg get it?
+    respuestaModelo: Nat gave Oldenberg information about Wiseman, so he thinks Oldenberg owes him a favor. The Taxi and Limousine Commission keeps records of every cab driver in the city, and that information is private except for the NYPD.
+  - tipo: comprension
+    id: libro-cap09-11-006
+    fuente: Chapter 10 - We're the good guys
+    pregunta: What do Nat, Charlie and Wilma find when they arrive at the apartment, and what is strange about Martha's room?
+    respuestaModelo: The apartment is a mess, with books and papers on the floor, broken furniture, sofas cut open, the kitchen floor wet with oil, milk and wine, and the wedding photographs torn up in the toilet. Martha's room is clean and tidy, but she has taken her suitcase and most of her things.
+  - tipo: comprension
+    id: libro-cap09-11-007
+    fuente: Chapter 10 - We're the good guys
+    pregunta: Why does Nat tell Charlie to call the police and the funeral home?
+    respuestaModelo: Nat thinks Martha murdered Mrs Whittaker, so he wants the police involved. The funeral home must not touch the body, so there can be an immediate autopsy to find out how she died.
+  - tipo: comprension
+    id: libro-cap09-11-008
+    fuente: Chapter 10 - We're the good guys
+    pregunta: What trick does Nat use to get Jackie to come down to the hotel lobby?
+    respuestaModelo: He asks Stella to make up a big brown paper package full of old newspapers and magazines, and he writes a message on it saying that Jackie's mother is dying. At the Chelsea Arms Hotel he says the package has to be signed for by Jackie himself, so the receptionist calls Jackie down.
+  - tipo: comprension
+    id: libro-cap09-11-009
+    fuente: Chapter 10 - We're the good guys
+    pregunta: Why does Jackie try to run away, and what makes him believe Nat?
+    respuestaModelo: He thinks Nat and Joe are "unwelcome guests", probably sent by Wiseman. After Joe stops him, Nat says they are the good guys, hired by his mother, and tells him to have reception call Bellevue Hospital. Jackie phones, learns that Annie is there, and agrees to go to her.
+    fragmento: "We're the good guys. We're not from Wiseman. Your mother hired us to find you."
+  - tipo: comprension
+    id: libro-cap09-11-010
+    fuente: Chapter 11 - Martha Bianchi
+    pregunta: Why did Jackie leave Wiseman's organization, and what happened when he looked for his mother?
+    respuestaModelo: He was tired of looking over his shoulder for cops and wanted a normal life, an ordinary job and a place of his own, and he began to think about his family. He went back to the Bronx, but the old housing projects were pulled down and nobody had heard of Annie Clayton.
+  - tipo: comprension
+    id: libro-cap09-11-011
+    fuente: Chapter 11 - Martha Bianchi
+    pregunta: What happens when Jackie sees his mother at the hospital?
+    respuestaModelo: Dr. Fischer wakes Annie and tells her Jackie has come back. Annie smiles with tears in her eyes, Jackie takes her hand and apologizes for being a no-good kid, and she asks him to come close so she can hold him tight.
+  - tipo: comprension
+    id: libro-cap09-11-012
+    fuente: Chapter 11 - Martha Bianchi
+    pregunta: What does Charlie find out about his mother's bank account, and how did Martha get the money?
+    respuestaModelo: The account is overdrawn and it looks like Martha took out tens of thousands of dollars. She had practiced signing Mrs Whittaker's name inside the cover of a book, so she could sign like her.
+  - tipo: comprension
+    id: libro-cap09-11-013
+    fuente: Chapter 11 - Martha Bianchi
+    pregunta: What do Nat and Joe find in Martha's room that makes them think she killed Mrs Whittaker?
+    respuestaModelo: They find an old book called The Perfect Murder, with parts marked by Martha. One underlined sentence describes someone putting a pillow over a woman's face and says that if killing is so easy, why not do it again.
+    fragmento: "She kicked a bit when I put the pillow over her face. But it was soon all over."
+  - tipo: comprension
+    id: libro-cap09-11-014
+    fuente: Chapter 11 - Martha Bianchi
+    pregunta: What does Nat think Martha's message "Gone to play ball" means, and where do they think she went?
+    respuestaModelo: Under her bed they find vacation booklets for Las Vegas, Oneida and Atlantic City, so Nat thinks the only ball you can play there is in a casino. They decide she has probably gone to Atlantic City, which is the closest.
+  - tipo: comprension
+    id: libro-cap09-11-015
+    fuente: Chapter 11 - Martha Bianchi
+    pregunta: Nat says that Martha's trail seems "too obvious". Do you think she wants to be found? Why?
+    respuestaModelo: (Opinion) Nat thinks she left the message and the books on purpose, as if she is acting out one of her detective stories and wants them to find her. I agree, because she took her things and the money but left obvious clues, which suggests she likes the game.

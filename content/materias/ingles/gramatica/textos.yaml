@@ -1,0 +1,432 @@
+tema: gramatica-textos
+ejercicios:
+  # fuente: SET 1 foto-154602-0 Tenses 1-3
+  - tipo: completar
+    id: gramatica-textos-001
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      Last weekend, breakfast ___ early in the morning by my father. He ___ that weekends are special because the
+      family can be together and share nice moments. While we ___ breakfast, my sister talked about her new job.
+    huecos:
+      - respuestas: [was prepared]
+        pista: prepare
+      - respuestas: [said]
+        pista: say
+      - respuestas: [were eating, were having]
+        pista: eat
+
+  # fuente: SET 1 Tenses 4-6
+  - tipo: completar
+    id: gramatica-textos-002
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      The funniest moment ___ when my sister explained that she ___ her keys at work on Friday evening. After
+      breakfast, my parents ___ to visit my grandparents, but the car broke down suddenly, so they stayed at home.
+    huecos:
+      - respuestas: [was]
+        pista: be
+      - respuestas: [had forgotten]
+        pista: forget
+      - respuestas: [had planned, were planning, planned]
+        pista: plan
+
+  # fuente: SET 1 Tenses 7-10
+  - tipo: completar
+    id: gramatica-textos-003
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      In the afternoon, the living room ___ by my brother, and he played loud music while he worked happily. There
+      ___ a lot of noise, but everybody laughed. Later, my cousin came to visit us and said he ___ going to bring a
+      new board game. At night, we all ___ a funny film together.
+    huecos:
+      - respuestas: [was cleaned]
+        pista: clean
+      - respuestas: [was]
+        pista: be
+      - respuestas: [was]
+        pista: be
+      - respuestas: [watched]
+        pista: watch
+
+  # fuente: SET 2 foto-154604-0 Tenses 1-4
+  - tipo: completar
+    id: gramatica-textos-004
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      The co-founder of Facebook, Mark Zuckerberg, ___ what could be the world's largest book club. He ___ last week
+      that his New Year's resolution was to read a book every other week. He then ___ his 30 million followers to
+      join him. He created his own page, on which he ___ next week what his latest read is.
+    huecos:
+      - respuestas: [has recently launched, has launched recently]
+        pista: recently / launch
+      - respuestas: [announced]
+        pista: announce
+      - respuestas: [invited]
+        pista: invite
+      - respuestas: [is going to announce, will announce, is announcing]
+        pista: announce
+
+  # fuente: SET 2 Tenses 5-7
+  - tipo: completar
+    id: gramatica-textos-005
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      Zuckerberg said, "I ___ excited for my reading challenge. I ___ reading books very intellectually
+      stimulating. Books ___ you to explore a topic."
+    huecos:
+      - respuestas: [am]
+        pista: be
+      - respuestas: [find]
+        pista: find
+      - respuestas: [allow]
+        pista: allow
+
+  # fuente: SET 2 Tenses 8-10
+  - tipo: completar
+    id: gramatica-textos-006
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      Zuckerberg ___ his first book, "The End of Power". It is a book that explores how the world ___ to give
+      individual people more power than before. Zuckerberg ___ a challenge every year to broaden his perspectives.
+    huecos:
+      - respuestas: [has already selected, has selected already]
+        pista: already / select
+      - respuestas: [is shifting]
+        pista: shift
+      - respuestas: [takes]
+        pista: take
+
+  # fuente: SET 3 foto-154605-0 Tenses 1-3
+  - tipo: completar
+    id: gramatica-textos-007
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      Many people discover that they ___ all their lives doing office work and that they have ignored physical
+      activity for years. Doctors ___ that doing exercise ___ to prevent illnesses.
+    huecos:
+      - respuestas: [have spent]
+        pista: spend
+      - respuestas: [have always said, always say]
+        pista: always / say
+      - respuestas: [is recommended]
+        pista: recommend
+
+  # fuente: SET 3 Tenses 4-7
+  - tipo: completar
+    id: gramatica-textos-008
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      Healthy routines also ___ on personal discipline. Last year, I ___ to run every day, but after two months I
+      gave up because I was very tired. However, next month I ___ a local gym with a friend, and we ___ three times
+      a week.
+    huecos:
+      - respuestas: [depend]
+        pista: depend
+      - respuestas: [decided]
+        pista: decide
+      - respuestas: [am going to join, am joining, will join]
+        pista: join
+      - respuestas: [will go, are going to go, are going]
+        pista: go
+
+  # fuente: SET 3 Tenses 8-10
+  - tipo: completar
+    id: gramatica-textos-009
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      People usually ___ fast food when they are busy, but fresh fruit and vegetables provide much more energy. At
+      home, my meals ___ by my grandmother, and she always uses natural ingredients. Right now, I ___ to sleep at
+      least seven hours every night.
+    huecos:
+      - respuestas: [choose]
+        pista: choose
+      - respuestas: [are prepared]
+        pista: prepare
+      - respuestas: [am trying]
+        pista: try
+
+  # fuente: PR foto-154601-1 Texto 1 items 1-4
+  - tipo: completar
+    id: gramatica-textos-010
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      Patricia Henderson, a teacher from Newcastle, ___ the biggest shock of her life yesterday while she ___ dinner
+      for her family. When she put her hand into a bag of salad, she ___ something large and moving. "I ___
+      afraid of snakes," she said.
+    huecos:
+      - respuestas: [got]
+        pista: get
+      - respuestas: [was preparing]
+        pista: prepare
+      - respuestas: [felt]
+        pista: feel
+      - respuestas: [have always been]
+        pista: always / be
+
+  # fuente: PR foto-154601-1 Texto 1 items 5-8
+  - tipo: completar
+    id: gramatica-textos-011
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      "The snake just ___ at me. I couldn't move." A spokesperson for the supermarket where she ___ the salad
+      earlier that day told reporters they ___ no idea how the creature ___ into the bag.
+    huecos:
+      - respuestas: [stared, was staring]
+        pista: stare
+      - respuestas: [had bought]
+        pista: buy
+      - respuestas: [had]
+        pista: have
+      - respuestas: [had got, had gotten]
+        pista: get
+    nota: Estilo indirecto en pasado; la compra y la entrada de la serpiente son anteriores, por eso past perfect.
+
+  # fuente: PR foto-154601-1 Texto 2 items 1-4
+  - tipo: completar
+    id: gramatica-textos-012
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      It's a sad fact that people ___ from hotels. Recently I interviewed the manager of a large hotel, and he ___ me
+      that all kinds of things ___. He said that a person's room ___ as soon as they left it.
+    huecos:
+      - respuestas: [steal]
+        pista: steal
+      - respuestas: [told]
+        pista: tell
+      - respuestas: [were constantly being stolen, were constantly stolen]
+        pista: constantly / steal
+      - respuestas: [was checked]
+        pista: check
+
+  # fuente: PR foto-154601-1/0 Texto 2 items 5-8
+  - tipo: completar
+    id: gramatica-textos-013
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      The manager advised the staff not to make a fuss unless someone ___ off with a wardrobe. Then he told me a
+      story about a snobbish lady who ___ out. Just as she ___, the phone rang. The cashier told her that a hotel
+      bathrobe ___ missing from her room.
+    huecos:
+      - respuestas: [walked, walks]
+        pista: walk
+      - respuestas: [had recently checked out, had checked out recently]
+        pista: recently / check
+      - respuestas: [was leaving, left]
+        pista: leave
+      - respuestas: [was]
+        pista: be
+
+  # fuente: PR foto-154601-0 Texto 3 items 1-3
+  - tipo: completar
+    id: gramatica-textos-014
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      Dear Scott, I ___ here on Mars for a week, and the hotel is fantastic. It's the hotel that ___ the Best Space
+      Hotel competition two years ago. I ___ Mars was so amazing! I would have travelled before.
+    huecos:
+      - respuestas: [have been]
+        pista: be
+      - respuestas: [won]
+        pista: win
+      - respuestas: [didn't know, hadn't known]
+        pista: not know
+
+  # fuente: PR foto-154601-0 Texto 3 items 5-7
+  - tipo: completar
+    id: gramatica-textos-015
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      Mars is definitely not a planet for anyone who ___ hot weather. There's a woman who ___ trips in the
+      evenings. The gardens around the hotel have plants that ___ from hundreds of different planets by especially
+      trained gardeners.
+    huecos:
+      - respuestas: [doesn't like]
+        pista: not like
+      - respuestas: [organizes, organises]
+        pista: organize
+      - respuestas: [have been collected, were collected]
+        pista: collect
+
+  # fuente: HW foto-154603-1 Tenses a 1-4
+  - tipo: completar
+    id: gramatica-textos-016
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      This happened to me one summer five years ago. I ___ very excited because I ___ a car the week before. It ___
+      air conditioning, but that was not a problem because it was my first car! My friend Penny ___ to visit a
+      beautiful little village in the mountains, so I told her that I'd drive her there the following day.
+    huecos:
+      - respuestas: [felt]
+        pista: feel
+      - respuestas: [had bought]
+        pista: buy
+      - respuestas: [didn't have]
+        pista: not have
+      - respuestas: [had always wanted]
+        pista: always / want
+
+  # fuente: HW foto-154603-1 Tenses a 8-10
+  - tipo: completar
+    id: gramatica-textos-017
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      I crashed the car. Nobody was hurt but the police saw everything and I ___ ! Apparently, you are supposed to
+      stop if there is a bee inside the car. I ___ again since then! I promise I ___ a bike for the rest of my life.
+    huecos:
+      - respuestas: [was arrested]
+        pista: arrest
+      - respuestas: [have never driven]
+        pista: never / drive
+      - respuestas: [will ride, am going to ride]
+        pista: ride
+
+  # fuente: HW foto-154603-1 Tenses b 1-3
+  - tipo: completar
+    id: gramatica-textos-018
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      My friend Kyle is incredibly interesting. Nowadays, he ___ at Google, his dream job. In fact, right now, he ___
+      a new application. However, in the past, he ___ such a glamorous job.
+    huecos:
+      - respuestas: [works]
+        pista: work
+      - respuestas: [is designing]
+        pista: design
+      - respuestas: [didn't have]
+        pista: not have
+
+  # fuente: HW foto-154603-0 Tenses b 8-10
+  - tipo: completar
+    id: gramatica-textos-019
+    etiqueta: Examen
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      Kyle applied for a job at some tech companies. They interviewed him and he ___ a position. He ___ there for 4
+      years now. He really likes it but he has a plan for next year. He ___ a year off to travel around the world.
+    huecos:
+      - respuestas: [was offered]
+        pista: offer
+      - respuestas: [has been working, has worked]
+        pista: work
+      - respuestas: [is going to take, is taking]
+        pista: take
+
+  # fuente: M17 Gatsby 1-4
+  - tipo: completar
+    id: gramatica-textos-020
+    etiqueta: Mock 2017
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      The Great Gatsby is an adaptation of F. Scott Fitzgerald's novel. The film ___ and ___ by Baz Luhrmann. The
+      official website says: "The filmmaker ___ his own distinctive visual interpretation of the classic story,
+      bringing the period to life in a way that we ___ before."
+    huecos:
+      - respuestas: [was co-written]
+        pista: co-write
+      - respuestas: [directed, was directed]
+        pista: direct
+      - respuestas: [has created]
+        pista: create
+      - respuestas: [have never seen]
+        pista: never / see
+
+  # fuente: M17 Gatsby 7-10
+  - tipo: completar
+    id: gramatica-textos-021
+    etiqueta: Mock 2017
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      The Great Gatsby was filmed in New York, where the novel ___. Filming ___ on September 5, 2011. The shoot
+      finished on December 22, 2011, and additional scenes ___ in January, 2012.
+    huecos:
+      - respuestas: [takes place, took place]
+        pista: take place
+      - respuestas: [began]
+        pista: begin
+      - respuestas: [were shot]
+        pista: shoot
+
+  # texto nuevo
+  - tipo: completar
+    id: gramatica-textos-022
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      My cousin Lucas ___ in Mendoza since 2019. Last month he ___ to manager, and at the moment he ___ two new
+      employees. His new office ___, so he is working at home this week.
+    huecos:
+      - respuestas: [has lived, has been living]
+        pista: live
+      - respuestas: [was promoted]
+        pista: promote
+      - respuestas: [is training]
+        pista: train
+      - respuestas: [has just been painted]
+        pista: just / paint
+
+  # texto nuevo
+  - tipo: completar
+    id: gramatica-textos-023
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      When we arrived at the stadium, the match ___. While we were looking for our seats, the home team scored, and
+      everybody ___ . The winning goal ___ in the last minute by a young player from Rosario.
+    huecos:
+      - respuestas: [had already started, had started already]
+        pista: already / start
+      - respuestas: [shouted, was shouting]
+        pista: shout
+      - respuestas: [was scored]
+        pista: score
+
+  # texto nuevo
+  - tipo: completar
+    id: gramatica-textos-024
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      Next winter my family ___ to Bariloche. We ___ a cabin near the lake, and my brother ___ ski lessons every
+      morning. I'm sure we ___ a great time.
+    huecos:
+      - respuestas: [is going, is going to go, will go]
+        pista: go
+      - respuestas: [have already booked, have booked]
+        pista: already / book
+      - respuestas: [is taking, is going to take, will take]
+        pista: take
+      - respuestas: [will have, are going to have]
+        pista: have
+
+  # texto nuevo
+  - tipo: completar
+    id: gramatica-textos-025
+    consigna: Complete the text with the correct tense or voice of the verbs in brackets.
+    texto: >-
+      The Eiffel Tower ___ by millions of people every year. It ___ for the 1889 World's Fair and, at first, many
+      Parisians hated it. Since then, it ___ one of the most famous monuments in the world, and the lights ___ every
+      evening.
+    huecos:
+      - respuestas: [is visited]
+        pista: visit
+      - respuestas: [was built]
+        pista: build
+      - respuestas: [has become]
+        pista: become
+      - respuestas: [are switched on]
+        pista: switch on

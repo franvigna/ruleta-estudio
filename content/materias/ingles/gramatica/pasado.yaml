@@ -1,0 +1,228 @@
+tema: gramatica-pasado
+ejercicios:
+  - tipo: completar
+    id: gramatica-pasado-001
+    consigna: Put the verb in the correct past tense.
+    texto: We ___ a film when the lights went out.
+    huecos:
+      - respuestas: [were watching]
+        pista: watch
+    nota: Accion en progreso interrumpida por otra (went out), past continuous.
+
+  - tipo: completar
+    id: gramatica-pasado-002
+    consigna: Put the verb in the correct past tense.
+    texto: While I ___ for the bus, it started to rain.
+    huecos:
+      - respuestas: [was waiting]
+        pista: wait
+    nota: While + accion larga en progreso, past continuous.
+
+  - tipo: completar
+    id: gramatica-pasado-003
+    consigna: Put the verb in the correct past tense.
+    texto: When I got to the station, the train ___ .
+    huecos:
+      - respuestas: [had already left, had left]
+        pista: already / leave
+    nota: El tren salio antes de que yo llegara, past perfect.
+
+  - tipo: completar
+    id: gramatica-pasado-004
+    consigna: Put the verbs in the correct past tense.
+    texto: Last Sunday we ___ my aunt and ___ lunch with her.
+    huecos:
+      - respuestas: [visited]
+        pista: visit
+      - respuestas: [had]
+        pista: have
+    nota: Acciones terminadas en secuencia, past simple.
+
+  - tipo: completar
+    id: gramatica-pasado-005
+    consigna: Put the verbs in the correct past tense.
+    texto: She ___ to the party because she ___ ill.
+    huecos:
+      - respuestas: [didn't go, did not go]
+        pista: not go
+      - respuestas: [was]
+        pista: be
+    nota: Past simple.
+
+  - tipo: completar
+    id: gramatica-pasado-006
+    consigna: Put the verb in the correct past tense.
+    texto: Just as he ___ the door, the phone rang.
+    huecos:
+      - respuestas: [was opening]
+        pista: open
+    nota: Just as + accion en progreso, past continuous.
+
+  - tipo: completar
+    id: gramatica-pasado-007
+    consigna: Put the verbs in the correct past tense.
+    texto: I ___ really tired yesterday because I ___ the night before.
+    huecos:
+      - respuestas: [was]
+        pista: be
+      - respuestas: [hadn't slept, had not slept]
+        pista: not sleep
+    nota: La noche anterior es previa al momento del que se habla, past perfect.
+
+  - tipo: completar
+    id: gramatica-pasado-008
+    consigna: Complete with the correct form. Use a habit in the past.
+    texto: When I was little, I ___ in the park every afternoon.
+    huecos:
+      - respuestas: [used to play, would play, played]
+        pista: play
+    nota: Habito pasado, used to / would (tambien past simple).
+
+  - tipo: completar
+    id: gramatica-pasado-009
+    consigna: Complete with the correct form. Use a state in the past.
+    texto: We ___ in a small flat when I was little, but now we have a big house.
+    huecos:
+      - respuestas: [used to live, lived]
+        pista: live
+    nota: Para estados pasados se usa used to (o past simple), nunca would.
+
+  - tipo: completar
+    id: gramatica-pasado-010
+    consigna: Put the verb in the correct past tense.
+    texto: He didn't recognise her because she ___ a lot.
+    huecos:
+      - respuestas: [had changed]
+        pista: change
+    nota: El cambio fue anterior a no reconocerla, past perfect.
+
+  - tipo: completar
+    id: gramatica-pasado-011
+    consigna: Put the verb in the correct past tense.
+    texto: At eight o'clock yesterday evening, I ___ my homework.
+    huecos:
+      - respuestas: [was doing]
+        pista: do
+    nota: Accion en progreso en un momento concreto del pasado, past continuous.
+
+  - tipo: completar
+    id: gramatica-pasado-012
+    consigna: Put the verb in the correct past tense.
+    texto: By the time we arrived at the cinema, the film ___ .
+    huecos:
+      - respuestas: [had started, had already started]
+        pista: start
+    nota: By the time + accion anterior, past perfect.
+
+  - tipo: completar
+    id: gramatica-pasado-013
+    consigna: Complete with the correct form.
+    texto: I ___ like coffee, but now I love it.
+    huecos:
+      - respuestas: [didn't use to, did not use to, used not to]
+        pista: not use to
+    nota: En negativas e interrogativas se escribe use to (sin d).
+
+  - tipo: completar
+    id: gramatica-pasado-014
+    consigna: Put the verb in the correct past tense.
+    texto: I was angry because my brother ___ my laptop.
+    huecos:
+      - respuestas: [had broken]
+        pista: break
+    nota: Primero se rompio la laptop, despues me enoje, past perfect.
+
+  - tipo: completar
+    id: gramatica-pasado-015
+    consigna: Put the verb in the correct past tense.
+    texto: When the teacher came in, the students ___ , so she asked them to be quiet.
+    huecos:
+      - respuestas: [were talking, were chatting]
+        pista: talk
+    nota: Accion en progreso cuando llego la profesora, past continuous.
+
+  - tipo: completar
+    id: gramatica-pasado-016
+    consigna: Put the verbs in the correct past tense.
+    texto: I ___ Tom yesterday while I ___ home.
+    huecos:
+      - respuestas: [saw]
+        pista: see
+      - respuestas: [was walking]
+        pista: walk
+    nota: Accion corta (past simple) dentro de una accion larga (past continuous).
+
+  - tipo: completar
+    id: gramatica-pasado-017
+    consigna: Complete with the correct form. Use a habit in the past.
+    texto: When I was ten, my dad ___ us fishing every Sunday.
+    huecos:
+      - respuestas: [used to take, would take, took]
+        pista: take
+    nota: Habito pasado, used to / would.
+
+  - tipo: completar
+    id: gramatica-pasado-018
+    consigna: Put the verb in the correct past tense.
+    texto: By the time the police arrived, the thief ___ away.
+    huecos:
+      - respuestas: [had run, had already run]
+        pista: run
+    nota: By the time + accion anterior, past perfect.
+
+  - tipo: completar
+    id: gramatica-pasado-019
+    consigna: Put the verbs in the correct past tense.
+    texto: "A: What ___ you ___ when I called you? You didn't answer. B: I was in the shower."
+    huecos:
+      - respuestas: [were]
+      - respuestas: [doing]
+        pista: do
+    nota: Accion en progreso en el momento de la llamada, past continuous.
+
+  - tipo: completar
+    id: gramatica-pasado-020
+    consigna: Put the verb in the correct past tense.
+    texto: My grandfather ___ a taxi driver, but he retired in 1998.
+    huecos:
+      - respuestas: [was, used to be]
+        pista: be
+    nota: Estado pasado, was / used to be.
+
+  - tipo: completar
+    id: gramatica-pasado-021
+    consigna: Put the verb in the correct past tense.
+    texto: I couldn't open the door because I ___ my key.
+    huecos:
+      - respuestas: [had lost]
+        pista: lose
+    nota: Perder la llave es anterior a no poder abrir, past perfect.
+
+  - tipo: completar
+    id: gramatica-pasado-022
+    consigna: Put the verb in the correct past tense.
+    texto: It ___ when we left home, so we took an umbrella.
+    huecos:
+      - respuestas: [was raining]
+        pista: rain
+    nota: Situacion en progreso cuando salimos, past continuous.
+
+  - tipo: completar
+    id: gramatica-pasado-023
+    consigna: Put the verb in the correct past tense.
+    texto: She was starving at 5 pm because she ___ anything all day.
+    huecos:
+      - respuestas: [hadn't eaten, had not eaten]
+        pista: not eat
+    nota: Todo el dia hasta las 5 pm, anterior a ese momento, past perfect.
+
+  - tipo: completar
+    id: gramatica-pasado-024
+    consigna: Complete with the correct forms.
+    texto: We ___ a car when I was young. We ___ everywhere by bus.
+    huecos:
+      - respuestas: [didn't have, did not have]
+        pista: not have
+      - respuestas: [used to go, would go, went]
+        pista: go
+    nota: Estado pasado (had) y habito pasado (used to / would).

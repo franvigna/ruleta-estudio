@@ -1,0 +1,143 @@
+tema: preposiciones-dependientes
+ejercicios:
+  - tipo: completar
+    id: preposiciones-dependientes-001
+    etiqueta: Examen
+    consigna: Complete with a preposition.
+    texto: My father invested all his money ___ dollars.
+    huecos:
+      - respuestas: [in]
+    nota: "invest in. Error frecuente: invest on."
+  - tipo: completar
+    id: preposiciones-dependientes-002
+    etiqueta: Examen
+    consigna: Complete with a preposition.
+    texto: Young couples today live ___ two salaries.
+    huecos:
+      - respuestas: [on]
+  - tipo: completar
+    id: preposiciones-dependientes-003
+    etiqueta: Examen
+    consigna: Complete with a preposition.
+    texto: I have never lent money ___ friends.
+    huecos:
+      - respuestas: [to]
+  - tipo: completar
+    id: preposiciones-dependientes-004
+    etiqueta: Examen
+    consigna: Complete with a preposition.
+    texto: My girlfriend spends a lot of money ___ make-up.
+    huecos:
+      - respuestas: [on]
+  - tipo: completar
+    id: preposiciones-dependientes-005
+    etiqueta: Examen
+    consigna: Complete with a preposition.
+    texto: My boyfriend went to the party all dressed ___ black.
+    huecos:
+      - respuestas: [in]
+  - tipo: completar
+    id: preposiciones-dependientes-006
+    etiqueta: Examen
+    consigna: Complete with a preposition.
+    texto: Would you like to pay ___ credit card?
+    huecos:
+      - respuestas: [by, with]
+    nota: "En el examen la respuesta es by (pay by credit card / by cash)."
+  - tipo: completar
+    id: preposiciones-dependientes-007
+    consigna: Complete with a preposition.
+    texto: Our company wants to invest ___ solar energy.
+    huecos:
+      - respuestas: [in]
+  - tipo: completar
+    id: preposiciones-dependientes-008
+    consigna: Complete with prepositions.
+    texto: Marcos apologized ___ Lucia ___ forgetting her birthday.
+    huecos:
+      - respuestas: [to]
+      - respuestas: [for]
+  - tipo: completar
+    id: preposiciones-dependientes-009
+    consigna: Complete with a preposition.
+    texto: Mariano spends too much money ___ video games.
+    huecos:
+      - respuestas: [on]
+  - tipo: completar
+    id: preposiciones-dependientes-010
+    consigna: Complete with a preposition.
+    texto: Whether we go to the beach or not depends ___ the weather.
+    huecos:
+      - respuestas: [on, upon]
+  - tipo: completar
+    id: preposiciones-dependientes-011
+    consigna: Complete with a preposition.
+    texto: That blue bag belongs ___ my sister.
+    huecos:
+      - respuestas: [to]
+  - tipo: completar
+    id: preposiciones-dependientes-012
+    consigna: Complete with a preposition.
+    texto: We're really looking forward ___ the holidays.
+    huecos:
+      - respuestas: [to]
+  - tipo: completar
+    id: preposiciones-dependientes-013
+    consigna: Complete with a preposition.
+    texto: The whole class laughed ___ his joke.
+    huecos:
+      - respuestas: [at]
+  - tipo: completar
+    id: preposiciones-dependientes-014
+    consigna: Complete with a preposition.
+    texto: I'll pay ___ the tickets if you pay for the drinks.
+    huecos:
+      - respuestas: [for]
+  - tipo: completar
+    id: preposiciones-dependientes-015
+    consigna: Complete with a preposition.
+    texto: This song reminds me ___ my school days.
+    huecos:
+      - respuestas: [of]
+  - tipo: completar
+    id: preposiciones-dependientes-016
+    consigna: Complete with a preposition.
+    texto: She is very good ___ playing the piano.
+    huecos:
+      - respuestas: [at]
+  - tipo: completar
+    id: preposiciones-dependientes-017
+    consigna: Complete with a preposition.
+    texto: My little brother is afraid ___ dogs.
+    huecos:
+      - respuestas: [of]
+  - tipo: completar
+    id: preposiciones-dependientes-018
+    consigna: Complete with a preposition.
+    texto: I'm very keen ___ tennis. I play three times a week.
+    huecos:
+      - respuestas: [on]
+  - tipo: completar
+    id: preposiciones-dependientes-019
+    consigna: Complete with a preposition.
+    texto: Buenos Aires is famous ___ its steak and its tango.
+    huecos:
+      - respuestas: [for]
+  - tipo: completar
+    id: preposiciones-dependientes-020
+    consigna: Complete with a preposition.
+    texto: Her brother is married ___ a doctor.
+    huecos:
+      - respuestas: [to]
+  - tipo: completar
+    id: preposiciones-dependientes-021
+    consigna: Complete with a preposition.
+    texto: We arrived ___ the airport two hours early.
+    huecos:
+      - respuestas: [at]
+  - tipo: completar
+    id: preposiciones-dependientes-022
+    consigna: Complete with a preposition.
+    texto: My dad is very worried ___ the exam results.
+    huecos:
+      - respuestas: [about]

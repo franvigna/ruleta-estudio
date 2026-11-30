@@ -1,0 +1,189 @@
+tema: gramatica-presente-futuro
+ejercicios:
+  - tipo: completar
+    id: gramatica-presente-futuro-001
+    consigna: Put the verb in the correct form.
+    texto: My sister ___ in a bank. She starts at eight every morning.
+    huecos:
+      - respuestas: [works]
+        pista: work
+    nota: Rutina y hecho habitual, present simple.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-002
+    consigna: Put the verb in the correct form.
+    texto: Be quiet! The baby ___ .
+    huecos:
+      - respuestas: [is sleeping]
+        pista: sleep
+    nota: Accion que pasa ahora mismo, present continuous.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-003
+    consigna: Put the verb in the correct form.
+    texto: Sorry, I ___ this exercise. Can you help me?
+    huecos:
+      - respuestas: [don't understand, do not understand]
+        pista: not understand
+    nota: Understand es un non-action verb, no se usa en continuous.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-004
+    consigna: Put the verb in the correct form.
+    texto: "A: Why are you wearing a suit? B: I ___ a job interview this afternoon."
+    huecos:
+      - respuestas: [am having, am going to have, have]
+        pista: have
+    nota: Plan ya arreglado, present continuous (o going to). Tambien vale have (tener una cita/entrevista).
+
+  - tipo: completar
+    id: gramatica-presente-futuro-005
+    consigna: Put the verb in the correct form.
+    texto: Look at those black clouds! It ___ .
+    huecos:
+      - respuestas: [is going to rain]
+        pista: rain
+    nota: Prediccion basada en evidencia que se ve ahora, going to.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-006
+    consigna: Put the verb in the correct form.
+    texto: "A: There's no bread at home. B: Oh, I ___ to the shop and get some."
+    huecos:
+      - respuestas: [will go]
+        pista: go
+    nota: Decision tomada en el momento de hablar, will.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-007
+    consigna: Put the verb in the correct form.
+    texto: Don't worry, I promise I ___ anyone your secret.
+    huecos:
+      - respuestas: [won't tell, will not tell]
+        pista: not tell
+    nota: Promesa, will / won't.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-008
+    consigna: Put the verb in the correct form.
+    texto: We ___ my grandparents on Sunday. We bought the train tickets yesterday.
+    huecos:
+      - respuestas: [are seeing, are going to see, are visiting, are going to visit]
+        pista: see
+    nota: Plan ya arreglado (compramos los pasajes), present continuous o going to.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-009
+    consigna: Put the verbs in the correct form.
+    texto: Maria ___ meat. She ___ a vegetarian.
+    huecos:
+      - respuestas: [doesn't eat, does not eat]
+        pista: not eat
+      - respuestas: [is]
+        pista: be
+    nota: Hecho permanente, present simple.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-010
+    consigna: Put the verbs in the correct form.
+    texto: Tom usually ___ to work, but this week he ___ the bus because his car is at the garage.
+    huecos:
+      - respuestas: [drives]
+        pista: drive
+      - respuestas: [is taking]
+        pista: take
+    nota: Habito (present simple) contra situacion temporal (present continuous).
+
+  - tipo: completar
+    id: gramatica-presente-futuro-011
+    consigna: Put the verb in the correct form.
+    texto: This soup ___ delicious! What's in it?
+    huecos:
+      - respuestas: [tastes]
+        pista: taste
+    nota: Taste (como sensacion) es non-action verb, no se usa en continuous.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-012
+    consigna: Put the verb in the correct form.
+    texto: "A: What ___ tonight? B: Nothing special. Maybe I'll watch a film."
+    huecos:
+      - respuestas: [are you doing, are you going to do]
+        pista: you / do
+    nota: Se pregunta por planes. B todavia no decidio, pero la pregunta usa present continuous o going to.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-013
+    consigna: Put the verb in the correct form.
+    texto: Sorry, I can't talk now. I ___ and the traffic is terrible.
+    huecos:
+      - respuestas: [am driving]
+        pista: drive
+    nota: Accion en progreso ahora.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-014
+    consigna: Put the verbs in the correct form.
+    texto: I ___ about my exam, so please don't talk to me. Honestly, I ___ it is going to be very difficult.
+    huecos:
+      - respuestas: [am thinking]
+        pista: think
+      - respuestas: [think]
+        pista: think
+    nota: Think = "pensar en algo" (accion, continuous); think = "opinar" (non-action, simple).
+
+  - tipo: completar
+    id: gramatica-presente-futuro-015
+    consigna: Put the verb in the correct form.
+    texto: Sorry, I can't come on Friday. I ___ my aunt in Rosario. We booked the hotel already.
+    huecos:
+      - respuestas: [am visiting, am going to visit]
+        pista: visit
+    nota: Un plan arreglado no se expresa con present simple.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-016
+    consigna: Put the verb in the correct form.
+    texto: "Don't worry about the heavy bag. I ___ it for you."
+    huecos:
+      - respuestas: [will carry]
+        pista: carry
+    nota: Oferta espontanea, will.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-017
+    consigna: Put the verb in the correct form.
+    texto: My brother ___ a shower right now, so he can't answer the phone.
+    huecos:
+      - respuestas: [is having]
+        pista: have
+    nota: Have como "tomar (una ducha)" es accion y admite continuous; have = "tener" no.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-018
+    consigna: Put the verb in the correct form.
+    texto: "I've decided! Next year I ___ medicine at university."
+    huecos:
+      - respuestas: [am going to study, am studying]
+        pista: study
+    nota: Intencion ya decidida, going to (o present continuous si esta arreglado).
+
+  - tipo: completar
+    id: gramatica-presente-futuro-019
+    consigna: Put the verbs in the correct form.
+    texto: Look! That man ___ a lot of bags. He ___ very tired.
+    huecos:
+      - respuestas: [is carrying]
+        pista: carry
+      - respuestas: [seems]
+        pista: seem
+    nota: Carry es accion en progreso; seem es non-action, no se usa en continuous.
+
+  - tipo: completar
+    id: gramatica-presente-futuro-020
+    consigna: Put the verb in the correct form.
+    texto: In 2050 I'm sure most people ___ from home.
+    huecos:
+      - respuestas: [will work, are going to work, will be working]
+        pista: work
+    nota: Prediccion general sobre el futuro lejano, will (o going to).

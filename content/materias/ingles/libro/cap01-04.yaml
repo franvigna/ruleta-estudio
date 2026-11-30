@@ -1,0 +1,95 @@
+tema: libro-cap01-04
+ejercicios:
+  - tipo: comprension
+    id: libro-cap01-04-001
+    fuente: Chapter 1 - Summer in the city
+    pregunta: Who is Nat Marley and what does he do for a living? What was his job before?
+    respuestaModelo: Nat Marley is a private investigator with his own agency in New York. Before that he served for fifteen years in the New York Police Department (NYPD).
+  - tipo: comprension
+    id: libro-cap01-04-002
+    fuente: Chapter 1 - Summer in the city
+    pregunta: Why does Nat prefer being a private investigator even though he doesn't make much money?
+    respuestaModelo: Because he is his own boss and doesn't have to take orders from anybody.
+    fragmento: "Although I don't make that much money, I'm my own boss and I don't have to take orders from anybody."
+  - tipo: comprension
+    id: libro-cap01-04-003
+    fuente: Chapter 1 - Summer in the city
+    pregunta: What is unusual about the coat Annie is wearing, and why does she refuse to take it off?
+    respuestaModelo: It is an expensive-looking winter coat and it is mid-July. Annie found it in the trash and says a winter coat is valuable, so she keeps it in sunshine or snow.
+  - tipo: comprension
+    id: libro-cap01-04-004
+    fuente: Chapter 1 - Summer in the city
+    pregunta: What happens to Annie at Grand Central Station and how does Nat help her?
+    respuestaModelo: Annie has a heart attack and collapses, with no pulse and not breathing. Nat uses his police training to give her mouth-to-mouth breathing and chest compressions, with the help of a man who had taken a first aid course, until her pulse comes back and the ambulance arrives.
+  - tipo: comprension
+    id: libro-cap01-04-005
+    fuente: Chapter 1 - Summer in the city
+    pregunta: How does Nat manage to get into the emergency room at Bellevue Hospital to see Annie?
+    respuestaModelo: The receptionist says only family is allowed, so Nat says Annie is more like family to him than his own wife. The receptionist calls the emergency room and they are allowed to visit.
+  - tipo: comprension
+    id: libro-cap01-04-006
+    fuente: Chapter 1 - Summer in the city
+    pregunta: What does Annie ask Nat to do when he visits her in the hospital, and why?
+    respuestaModelo: She asks him to find her a lawyer because she wants to make a will. She says she may not have much time left, because she has had heart trouble for years.
+  - tipo: comprension
+    id: libro-cap01-04-007
+    fuente: Chapter 2 - Central Park West
+    pregunta: How does Mrs Whittaker find out about Nat Marley, and what does she say in her letter?
+    respuestaModelo: She reads about him in the Daily News story about saving Annie. In her letter she says she needs a professional for a special service, that she never leaves her apartment, and that he can visit any afternoon between 12:00 and 1:00.
+  - tipo: comprension
+    id: libro-cap01-04-008
+    fuente: Chapter 2 - Central Park West
+    pregunta: What does Mrs Whittaker mean when she says that Martha is "almost part of the furniture"? How does Martha react?
+    respuestaModelo: She means that Martha has been with the family for so many years that she is always there and is taken for granted, like an object in the room. Martha doesn't like it, and glass is heard breaking in the kitchen.
+    fragmento: "She's been with the family for years. She's almost part of the furniture."
+  - tipo: comprension
+    id: libro-cap01-04-009
+    fuente: Chapter 2 - Central Park West
+    pregunta: Who lives in Mrs Whittaker's apartment, and where are her children?
+    respuestaModelo: She lives there only with Martha, who does everything for her. Her husband is dead, her son Charlie lives in Albany and her daughter Betty lives in Syracuse.
+  - tipo: comprension
+    id: libro-cap01-04-010
+    fuente: Chapter 2 - Central Park West
+    pregunta: Why does Mrs Whittaker keep calling Nat "Tom"?
+    respuestaModelo: Because Nat looks like her dead husband, Tom Whittaker.
+    fragmento: "You know, you look so much like my poor dead husband."
+  - tipo: comprension
+    id: libro-cap01-04-011
+    fuente: Chapter 3 - The will
+    pregunta: What exactly does Mrs Whittaker want Nat to do, and what is his fee?
+    respuestaModelo: She wants him to find a good lawyer she can trust and bring him to her apartment, because of her will. His fee is one thousand dollars a day plus expenses.
+  - tipo: comprension
+    id: libro-cap01-04-012
+    fuente: Chapter 3 - The will
+    pregunta: Why does Stella think there is something strange about Mrs Whittaker?
+    respuestaModelo: Stella wonders why Mrs Whittaker has no family lawyer when she has a family, and she saw no photos of the children, only wedding photos and pictures of the husband. She also finds it odd that Mrs Whittaker calls Nat "Tom".
+  - tipo: comprension
+    id: libro-cap01-04-013
+    fuente: Chapter 3 - The will
+    pregunta: What problem does the lawyer Wilma Patterson tell Nat about after talking to Mrs Whittaker?
+    respuestaModelo: Mrs Whittaker wants to leave everything to Nat, so her son and daughter will not get a cent. Wilma has tried to talk her out of it, but a lawyer has to follow the client's instructions.
+  - tipo: comprension
+    id: libro-cap01-04-014
+    fuente: Chapter 3 - The will
+    pregunta: Why does Mrs Whittaker decide to leave her money to Nat?
+    respuestaModelo: Because she read about him in the papers and he reminds her of her late husband Tom, so she thinks he is the best person to leave everything to.
+  - tipo: comprension
+    id: libro-cap01-04-015
+    fuente: Chapter 3 - The will
+    pregunta: What clues in the chapter show how Martha feels about the visitors and about the will? What do you think she might do?
+    respuestaModelo: She looks angry, she shows the visitors in without a word, there is the sound of more glass breaking in the kitchen when Wilma talks about the will, and at the end she gives Mrs Whittaker a long dark look, so she was probably listening and doesn't like it. (Opinion) She might try to stop Nat from inheriting the money, because she is strong and seems to resent him.
+  - tipo: comprension
+    id: libro-cap01-04-016
+    fuente: Chapter 4 - Beneath the city streets
+    pregunta: What does Nat ask Ed Winchester, and what does Ed tell him about Tom Whittaker?
+    respuestaModelo: Nat asks what Ed knows about the Whittaker family. Ed says Tom Whittaker started one of the first regular air services between New York and Chicago in the 1920s, the business became very successful in the 1950s and 1960s, then he sold it, and the family has lots of money.
+  - tipo: comprension
+    id: libro-cap01-04-017
+    fuente: Chapter 4 - Beneath the city streets
+    pregunta: Where does Leona take Nat, and why do she and her friends live there?
+    respuestaModelo: She takes him to an old unused subway station under the streets near 103rd Street and Lexington, where a group of homeless people live. They say it is cool in summer, warm in winter, they pay no rent, and it is safer than the street because everyone knows each other.
+  - tipo: comprension
+    id: libro-cap01-04-018
+    fuente: Chapter 4 - Beneath the city streets
+    pregunta: What does Annie tell Nat about her son Jackie, and what does she want Nat to do?
+    respuestaModelo: Jackie was born in 1954 and she hasn't seen him in twenty years, since she visited him in Riker's Island jail in 1979, where he said he never wanted to see her again. She wants Nat to find him and bring him to her. He has a tattoo of an eagle on his left arm and may be working as a cab driver on the Lower East Side.

@@ -1,0 +1,195 @@
+tema: vocabulario-phrasal-word
+ejercicios:
+  - tipo: unir
+    id: vocabulario-phrasal-word-001
+    consigna: "Match the phrasal verbs with their meanings."
+    pares:
+      - { izquierda: "give up", derecha: "stop doing something" }
+      - { izquierda: "look after", derecha: "take care of" }
+      - { izquierda: "take after", derecha: "look or behave like an older relative" }
+      - { izquierda: "pay back", derecha: "return money you owe" }
+      - { izquierda: "look forward to", derecha: "feel happy about something that will happen" }
+      - { izquierda: "cut down on", derecha: "eat, drink or use less of something" }
+      - { izquierda: "get on with", derecha: "have a good relationship with" }
+      - { izquierda: "eat out", derecha: "have a meal in a restaurant" }
+    cantidad: 5
+  - tipo: unir
+    id: vocabulario-phrasal-word-002
+    consigna: "Match the phrasal verbs about travel with their meanings."
+    pares:
+      - { izquierda: "set off", derecha: "start a journey" }
+      - { izquierda: "pick up", derecha: "collect someone in a car" }
+      - { izquierda: "drop off", derecha: "take someone to a place and leave them there" }
+      - { izquierda: "end up", derecha: "finally be in a place you did not plan to go" }
+      - { izquierda: "run out of", derecha: "have none left" }
+      - { izquierda: "look out", derecha: "be careful because there is danger" }
+    cantidad: 5
+  - tipo: unir
+    id: vocabulario-phrasal-word-003
+    consigna: "Match the phrasal verbs with their meanings."
+    pares:
+      - { izquierda: "put off", derecha: "delay until later" }
+      - { izquierda: "turn down", derecha: "refuse an offer" }
+      - { izquierda: "find out", derecha: "discover information" }
+      - { izquierda: "carry on", derecha: "continue" }
+      - { izquierda: "look up", derecha: "search for information in a dictionary or book" }
+      - { izquierda: "fill in", derecha: "complete a form" }
+      - { izquierda: "throw away", derecha: "put something in the bin" }
+      - { izquierda: "give back", derecha: "return something to its owner" }
+    cantidad: 5
+  - tipo: unir
+    id: vocabulario-phrasal-word-004
+    consigna: "Match the phrasal verbs with their meanings."
+    pares:
+      - { izquierda: "take off", derecha: "leave the ground (a plane)" }
+      - { izquierda: "check in", derecha: "register at an airport or hotel" }
+      - { izquierda: "try on", derecha: "put on clothes to see if they fit" }
+      - { izquierda: "grow up", derecha: "become an adult" }
+      - { izquierda: "hang out", derecha: "spend time with friends" }
+      - { izquierda: "bring up", derecha: "look after a child until he or she is an adult" }
+      - { izquierda: "break down", derecha: "stop working (a car or machine)" }
+      - { izquierda: "take out", derecha: "get money from a cash machine" }
+    cantidad: 5
+  - tipo: unir
+    id: vocabulario-phrasal-word-005
+    consigna: "Match the verbs with their nouns."
+    pares:
+      - { izquierda: "demonstrate", derecha: "demonstration" }
+      - { izquierda: "explain", derecha: "explanation" }
+      - { izquierda: "compensate", derecha: "compensation" }
+      - { izquierda: "improve", derecha: "improvement" }
+      - { izquierda: "consider", derecha: "consideration" }
+      - { izquierda: "attach", derecha: "attachment" }
+      - { izquierda: "treat", derecha: "treatment" }
+      - { izquierda: "manage", derecha: "management" }
+    cantidad: 5
+  - tipo: unir
+    id: vocabulario-phrasal-word-006
+    consigna: "Match the verbs with their nouns."
+    pares:
+      - { izquierda: "promote", derecha: "promotion" }
+      - { izquierda: "apply", derecha: "application" }
+      - { izquierda: "retire", derecha: "retirement" }
+      - { izquierda: "employ", derecha: "employment" }
+      - { izquierda: "qualify", derecha: "qualification" }
+      - { izquierda: "resign", derecha: "resignation" }
+    cantidad: 5
+  - tipo: unir
+    id: vocabulario-phrasal-word-007
+    consigna: "Match the words with the person who does the job."
+    pares:
+      - { izquierda: "science", derecha: "scientist" }
+      - { izquierda: "law", derecha: "lawyer" }
+      - { izquierda: "music", derecha: "musician" }
+      - { izquierda: "pharmacy", derecha: "pharmacist" }
+      - { izquierda: "farm", derecha: "farmer" }
+      - { izquierda: "translate", derecha: "translator" }
+    cantidad: 5
+  - tipo: unir
+    id: vocabulario-phrasal-word-008
+    consigna: "Match the adjectives with their opposites."
+    pares:
+      - { izquierda: "kind", derecha: "unkind" }
+      - { izquierda: "honest", derecha: "dishonest" }
+      - { izquierda: "reliable", derecha: "unreliable" }
+      - { izquierda: "organized", derecha: "disorganized" }
+      - { izquierda: "responsible", derecha: "irresponsible" }
+      - { izquierda: "mature", derecha: "immature" }
+      - { izquierda: "secure", derecha: "insecure" }
+      - { izquierda: "polite", derecha: "impolite" }
+    cantidad: 5
+    nota: "Prefijos de oposicion: un-, in-, dis-; in- cambia a im- (antes de m, p) e ir- (antes de r)."
+  - tipo: unir
+    id: vocabulario-phrasal-word-009
+    consigna: "Match the nouns with their adjectives."
+    pares:
+      - { izquierda: "luck", derecha: "lucky" }
+      - { izquierda: "fortune", derecha: "fortunate" }
+      - { izquierda: "comfort", derecha: "comfortable" }
+      - { izquierda: "care", derecha: "careful" }
+      - { izquierda: "patience", derecha: "patient" }
+      - { izquierda: "sun", derecha: "sunny" }
+      - { izquierda: "passion", derecha: "passionate" }
+      - { izquierda: "danger", derecha: "dangerous" }
+    cantidad: 5
+  - tipo: unir
+    id: vocabulario-phrasal-word-010
+    consigna: "Match the normal adjectives with the strong adjectives."
+    pares:
+      - { izquierda: "tired", derecha: "exhausted" }
+      - { izquierda: "hungry", derecha: "starving" }
+      - { izquierda: "cold", derecha: "freezing" }
+      - { izquierda: "big", derecha: "enormous" }
+      - { izquierda: "tasty", derecha: "delicious" }
+      - { izquierda: "small", derecha: "tiny" }
+      - { izquierda: "bad", derecha: "awful" }
+      - { izquierda: "funny", derecha: "hilarious" }
+    cantidad: 5
+    nota: "Los adjetivos fuertes no se usan con very: \"very tired\" pero \"absolutely exhausted\"."
+  - tipo: unir
+    id: vocabulario-phrasal-word-011
+    consigna: "Match the descriptions with the -ed / -ing adjectives."
+    pares:
+      - { izquierda: "feeling that nothing is interesting", derecha: "bored" }
+      - { izquierda: "making you feel that nothing is interesting", derecha: "boring" }
+      - { izquierda: "feeling happy and enthusiastic about something", derecha: "excited" }
+      - { izquierda: "making you feel happy and enthusiastic", derecha: "exciting" }
+      - { izquierda: "needing rest after doing a lot", derecha: "tired" }
+      - { izquierda: "making you need rest because it takes a lot of effort", derecha: "tiring" }
+    cantidad: 5
+    nota: "-ed describe como se siente la persona; -ing describe lo que causa el sentimiento."
+  - tipo: definicion
+    id: vocabulario-phrasal-word-012
+    definicion: "Noun from the verb \"agree\". (a________)"
+    respuestas: ["agreement"]
+    ejemplo: "After a long discussion, they finally reached an ___."
+  - tipo: definicion
+    id: vocabulario-phrasal-word-013
+    definicion: "Noun from the verb \"argue\". (a_______)"
+    respuestas: ["argument"]
+    ejemplo: "My brother and I had an ___ about who should wash the dishes."
+  - tipo: definicion
+    id: vocabulario-phrasal-word-014
+    definicion: "Noun from the verb \"complain\". (c________)"
+    respuestas: ["complaint"]
+    ejemplo: "She made a ___ to the manager about the noisy room."
+  - tipo: definicion
+    id: vocabulario-phrasal-word-015
+    definicion: "Noun from the verb \"choose\". (c_____)"
+    respuestas: ["choice"]
+    ejemplo: "There are two options and I have to make a ___ today."
+  - tipo: definicion
+    id: vocabulario-phrasal-word-016
+    definicion: "Noun from the verb \"succeed\". (s______)"
+    respuestas: ["success"]
+    ejemplo: "The concert was a great ___."
+  - tipo: definicion
+    id: vocabulario-phrasal-word-017
+    definicion: "Adjective from \"help\": someone who gives help easily. (h______)"
+    respuestas: ["helpful"]
+    ejemplo: "Thank you for being so ___. I could not have done it alone."
+  - tipo: definicion
+    id: vocabulario-phrasal-word-018
+    definicion: "Adverb from \"care\" with the opposite meaning, without paying attention. (c_________)"
+    respuestas: ["carelessly"]
+    ejemplo: "She packed her bags quickly and ___ and left her passport at home."
+  - tipo: definicion
+    id: vocabulario-phrasal-word-019
+    definicion: "Adjective: the opposite of \"lucky\". (u______)"
+    respuestas: ["unlucky", "unfortunate"]
+    ejemplo: "He lost his wallet and missed the bus. What an ___ day!"
+  - tipo: definicion
+    id: vocabulario-phrasal-word-020
+    definicion: "Adjective: the opposite of \"patient\". (i________)"
+    respuestas: ["impatient"]
+    ejemplo: "Jack is very ___. He hates waiting in queues."
+  - tipo: definicion
+    id: vocabulario-phrasal-word-021
+    definicion: "Adverb meaning \"sadly, it is a pity that\". (u____________)"
+    respuestas: ["unfortunately", "unluckily"]
+    ejemplo: "The beach was beautiful but, ___, it rained every day."
+  - tipo: definicion
+    id: vocabulario-phrasal-word-022
+    definicion: "A person who puts money into a business to make a profit. (i_______)"
+    respuestas: ["investor"]
+    ejemplo: "The company is looking for a new ___."

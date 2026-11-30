@@ -1,0 +1,146 @@
+tema: orales-temas
+ejercicios:
+  - tipo: oral
+    id: orales-temas-001
+    pregunta: What kind of food do you usually eat at home, and do you like cooking?
+    puntosClave:
+      - "Vocabulario de comida y cocina: bake, fry, boil, grill, ingredients, recipe"
+      - "Presente simple y adverbios de frecuencia (usually, never, once a week)"
+      - "Cuantificadores: a lot of, not much, a few"
+      - "Dar una razon personal (because...)"
+    respuestaModelo: "At home we usually eat simple Argentine food, like pasta, grilled meat and salad. I don't cook very often, but I can make a good omelette and sometimes I bake a cake at the weekend. I like cooking when I have enough time, because it helps me relax. My mother is a much better cook than me, so I often ask her for her recipes. I'd like to learn how to make healthier dishes."
+  - tipo: oral
+    id: orales-temas-002
+    pregunta: Tell me about your family. Are you close to your relatives?
+    puntosClave:
+      - "Vocabulario de familia: sibling, cousin, grandparents, in-laws, get on well with"
+      - "Presente simple para describir y comparar (older than, as ... as)"
+      - "Un ejemplo personal (una reunion familiar, una costumbre)"
+      - "Conectores: but, although, so"
+    respuestaModelo: "I have a small family: my parents, my older brother and me. We get on very well, although we sometimes argue about silly things. My grandparents live in another city, so we only see them at Christmas, but we phone them every Sunday. I'm closer to my brother than to my cousins, because we share the same hobbies. Family is very important to me, and we always have lunch together on Sundays."
+  - tipo: oral
+    id: orales-temas-003
+    pregunta: What do you think you will be doing in ten years' time?
+    puntosClave:
+      - "Futuros: will para predicciones, going to para planes, present continuous para arreglos"
+      - "Vocabulario de planes: career, get married, move abroad, settle down"
+      - "Expresar probabilidad: I'll probably, I might, I hope to"
+      - "Una razon o una duda (I'm not sure, it depends on...)"
+    respuestaModelo: "In ten years I think I'll be working as an engineer, and I hope I'll be living in my own flat. I'm going to finish university first, and then I'm going to look for a good job. I might move abroad for a year, but I'm not sure yet because it depends on my family. I'll probably have a partner by then, but I don't think I'll have children. Who knows? Life changes a lot."
+  - tipo: oral
+    id: orales-temas-004
+    pregunta: Do you think money is important for happiness? How do you usually spend your money?
+    puntosClave:
+      - "Vocabulario de dinero: save, spend, afford, borrow, lend, earn, wages"
+      - "Present perfect para experiencias o hechos recientes (I've saved, I've spent)"
+      - "Dar una opinion con I think / In my opinion"
+      - "Contrastar ideas (but, however)"
+    respuestaModelo: "In my opinion, money is important, but it isn't the only thing that makes people happy. I earn a little money from a part-time job, and I usually spend it on clothes and going out with friends. This year I've saved some money because I want to buy a new phone. I think you need enough money to live comfortably, but friends and family matter more. I've never borrowed money from anybody, and I try not to waste it."
+  - tipo: oral
+    id: orales-temas-005
+    pregunta: What are the most interesting things you have done in your life? Is there something you haven't done yet that you'd like to do?
+    puntosClave:
+      - "Present perfect para experiencias (have been, have never, ever)"
+      - "Past simple para dar detalles (when, where, who with)"
+      - "Present perfect con yet / already / still para lo no hecho"
+      - "Vocabulario de viajes y experiencias"
+    respuestaModelo: "I've done a few interesting things. For example, I've been to Brazil twice, and I went to Rio last summer with my cousins. We swam in the sea and visited some beautiful beaches. I've never been to Europe, and I haven't seen snow yet. I'd really like to visit London one day, because I've been learning English for years."
+  - tipo: oral
+    id: orales-temas-006
+    pregunta: How often do you use your phone, and what do you use it for? Have you ever had a problem with a phone call?
+    puntosClave:
+      - "Vocabulario de telefonos: ring, hang up, call back, leave a message, battery, signal"
+      - "Presente simple con adverbios de frecuencia"
+      - "Phrasal verbs de telefono: pick up, hang up, switch off, call back"
+      - "Contar un problema en pasado simple"
+    respuestaModelo: "I use my phone every day, mostly for messages, music and social media. I don't make many phone calls, because I prefer to send voice messages. Once I was waiting for an important call, but my battery died and I couldn't pick up. I had to call back from my friend's phone, and I felt very embarrassed. Now I always check the battery before I leave home."
+  - tipo: oral
+    id: orales-temas-007
+    pregunta: How do you feel when you have to speak in public? What is your opinion about social media?
+    puntosClave:
+      - "Adjetivos de sentimientos: nervous, embarrassed, relaxed, excited, worried"
+      - "Adjetivos -ed / -ing (I'm bored / it's boring)"
+      - "Expresar opinion: I think, in my opinion, I believe"
+      - "Dar una razon con because"
+    respuestaModelo: "I feel quite nervous when I have to speak in public, and I get embarrassed if I make a mistake. After a few minutes I usually feel more relaxed. About social media, I think it's useful for keeping in touch with friends, but it can be a waste of time. In my opinion, young people spend too many hours online, and that makes them feel worried and tired. I try to use it only in the evening."
+  - tipo: oral
+    id: orales-temas-008
+    pregunta: Do you play or watch any sports? Which one is your favourite and why?
+    puntosClave:
+      - "Vocabulario de deportes: play, go, do, team, match, score, win, lose, coach"
+      - "Distinguir play / go / do con deportes"
+      - "Presente simple y frecuencia"
+      - "Una razon y un recuerdo personal (past simple)"
+    respuestaModelo: "My favourite sport is football, and I play it with my friends every Saturday. I also go running twice a week because I want to stay fit. I support River, and I watch their matches on TV whenever I can. Last year I went to the stadium for the first time, and the atmosphere was incredible. I like team sports because you make friends and learn to work with other people."
+  - tipo: oral
+    id: orales-temas-009
+    pregunta: How were things different when you were a child? What do you do now that you didn't use to do?
+    puntosClave:
+      - "Used to / would para habitos pasados"
+      - "Present simple o continuous para habitos actuales"
+      - "Contraste past vs present (now, these days, when I was little)"
+      - "Vocabulario de rutinas y juegos"
+    respuestaModelo: "When I was a child, I used to play outside every afternoon, and we would ride our bikes until it got dark. I didn't use to have a phone, so I spent a lot of time with my friends in the street. These days I stay at home more, and I use my computer for studying and for fun. I also go to bed later than before. I miss those afternoons, because life was simpler."
+  - tipo: oral
+    id: orales-temas-010
+    pregunta: What makes a good friend? Tell me about your best friend.
+    puntosClave:
+      - "Vocabulario de relaciones: get on with, fall out, trust, keep in touch, have in common"
+      - "Adjetivos de personalidad: loyal, generous, funny, reliable"
+      - "Presente simple y presente perfect (we've known each other since...)"
+      - "Un ejemplo concreto"
+    respuestaModelo: "For me, a good friend is someone you can trust and who listens to you. My best friend is called Martina, and we've known each other since primary school. We have a lot in common, and we get on very well, although we fell out once because of a silly misunderstanding. She is loyal and funny, and she always helps me when I have a problem. Even when we're busy, we keep in touch every day."
+  - tipo: oral
+    id: orales-temas-011
+    pregunta: What kind of films do you like? Describe a film you saw recently.
+    puntosClave:
+      - "Vocabulario de cine: plot, cast, scene, director, special effects, thriller, comedy"
+      - "Past simple para contar la trama"
+      - "Opinion con adjetivos (gripping, boring, moving)"
+      - "Recomendar o no recomendar (I'd recommend it)"
+    respuestaModelo: "I like thrillers and science fiction because the plots are exciting. Last weekend I saw a film about a group of astronauts who got lost in space. The special effects were amazing, and the cast was really good. The ending was a bit predictable, but I enjoyed it anyway. I'd recommend it to anyone who likes action films."
+  - tipo: oral
+    id: orales-temas-012
+    pregunta: What do you think about education in your country? What are you studying and why?
+    puntosClave:
+      - "Vocabulario de educacion: subject, exam, degree, course, pass, fail, homework, tutor"
+      - "Presente continuo para lo que estudia ahora"
+      - "Opinion con razones (I think..., because...)"
+      - "Present perfect o used to para comparar con antes"
+    respuestaModelo: "I'm studying English at an institute, and I'm also finishing secondary school. I chose English because I think it's very useful for getting a good job. In my opinion, education in Argentina is good, but classes are sometimes too big. Teachers should give students more practical activities, not only exams. I've always liked studying, but I find maths difficult."
+  - tipo: oral
+    id: orales-temas-013
+    pregunta: What job would you like to do in the future? What do you think is important in a job?
+    puntosClave:
+      - "Vocabulario de trabajo: salary, boss, colleagues, full-time, apply for, resign"
+      - "I'd like to / I want to + verbo, I'd rather"
+      - "Expresar prioridades (the most important thing is...)"
+      - "Futuro o planes (going to, hope to)"
+    respuestaModelo: "I'd like to be a doctor because I want to help people. It's a difficult career, so I'm going to study hard for many years. For me, the most important things in a job are interesting tasks and good colleagues. A high salary is nice, but I wouldn't take a job that I hated. I think I'd rather work in a hospital than in a private office."
+  - tipo: oral
+    id: orales-temas-014
+    pregunta: Do you enjoy shopping? Do you prefer shopping online or in shops?
+    puntosClave:
+      - "Vocabulario de compras: bargain, receipt, refund, sale, try on, fit, cash, credit card"
+      - "Comparar (cheaper than, more convenient than)"
+      - "Presente simple y adverbios de frecuencia"
+      - "Una experiencia en pasado simple"
+    respuestaModelo: "I enjoy shopping for clothes, but I don't like going to crowded shopping centres. I prefer shopping online because it's more convenient and often cheaper than going to the shops. However, I always try on shoes in a shop, because they sometimes don't fit when you order them online. Last month I bought a jacket in the sale, and it was a real bargain. I usually pay by credit card."
+  - tipo: oral
+    id: orales-temas-015
+    pregunta: Talk about a person who has influenced you. Compare how your life is now with your life five years ago.
+    puntosClave:
+      - "Past simple para contar lo que hizo esa persona"
+      - "Present perfect para cambios hasta hoy (I've become, I've learnt)"
+      - "Comparativos y vocabulario de personalidad"
+      - "Used to para el contraste con el pasado"
+    respuestaModelo: "My uncle has influenced me a lot. He used to work in a bank, but he left his job and started his own business. He taught me that you should follow your dreams. Five years ago I was shy and I couldn't speak English at all. Now I'm more confident, and I've learnt a lot of new things. I think I've changed for the better."
+  - tipo: oral
+    id: orales-temas-016
+    pregunta: Describe a typical weekend. What do you usually do, and what would you like to do differently?
+    puntosClave:
+      - "Presente simple, frecuencia y expresiones de tiempo"
+      - "Vocabulario de ocio: go out, meet up, relax, stay in"
+      - "I'd like to / I wish para lo que cambiaria"
+      - "Conectores: first, then, after that, in the end"
+    respuestaModelo: "On Saturdays I usually play football in the morning, and then I have lunch with my family. In the evening I often go out with my friends or watch a film at home. On Sundays I stay in and do my homework, which isn't very exciting. I'd like to have more free time for hobbies, like drawing. I wish weekends were longer!"

@@ -1,0 +1,284 @@
+tema: rewrites-reported-preguntas
+ejercicios:
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-001
+    etiqueta: Examen
+    oracion: "Why are you so sad, Alice? Kate wanted to know."
+    comienzo: Kate asked
+    palabraClave: ASKED
+    respuestasModelo:
+      - Kate asked Alice why she was so sad.
+      - Kate asked why Alice was so sad.
+    nota: "En la pregunta indirecta el orden es sujeto + verbo (why she was), sin inversion ni auxiliar."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-002
+    etiqueta: Examen
+    oracion: "'Why didn't you tell me the truth?', her father said."
+    comienzo: Her father asked
+    palabraClave: ASKED
+    respuestasModelo:
+      - Her father asked her why she hadn't told him the truth.
+      - Her father asked why she hadn't told him the truth.
+    nota: "Orden de afirmacion y backshift (didn't tell pasa a hadn't told). Error comun: asked why hadn't she."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-003
+    etiqueta: Examen
+    oracion: "'Are you going to the gym next Saturday?', she told me."
+    comienzo: She asked me
+    palabraClave: ASKED
+    respuestasModelo:
+      - She asked me if I was going to the gym the following Saturday.
+      - She asked me whether I was going to the gym the following Saturday.
+      - She asked me if I was going to the gym the next Saturday.
+      - She asked me whether I was going to the gym the next Saturday.
+    nota: "Las preguntas de si/no usan if o whether, sin auxiliar invertido. Next Saturday pasa a the following Saturday / the next Saturday."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-004
+    etiqueta: Examen
+    oracion: "'What's your surname, John?' the teacher wanted to know."
+    comienzo: The teacher asked
+    palabraClave: ASKED
+    respuestasModelo:
+      - The teacher asked John what his surname was.
+      - The teacher asked what John's surname was.
+    nota: "Orden sujeto + verbo (what his surname was). your pasa a his."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-005
+    etiqueta: Examen
+    oracion: "'Where did you put the car keys, Sarah?' her husband said."
+    comienzo: Her husband asked
+    palabraClave: ASKED
+    respuestasModelo:
+      - Her husband asked Sarah where she had put the car keys.
+      - Her husband asked her where she had put the car keys.
+      - Her husband asked where she had put the car keys.
+      - Her husband asked where Sarah had put the car keys.
+    nota: "Past simple pasa a past perfect y no hay inversion (where she had put, no where had you put)."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-006
+    etiqueta: Examen
+    oracion: "'Can you look after my dog while I'm away, Richard?' Lucy said."
+    comienzo: Lucy asked Richard
+    palabraClave: ASKED
+    respuestasModelo:
+      - Lucy asked Richard if he could look after her dog while she was away.
+      - Lucy asked Richard whether he could look after her dog while she was away.
+      - Lucy asked Richard to look after her dog while she was away.
+    nota: "Es un pedido: sirve la pregunta indirecta con if/whether (can pasa a could) o asked + to."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-007
+    etiqueta: Examen
+    oracion: "'Why didn't you go to the cinema with us?' Jack said to Emma."
+    comienzo: Jack asked Emma
+    palabraClave: ASKED
+    respuestasModelo:
+      - Jack asked Emma why she hadn't gone to the cinema with them.
+    nota: "us pasa a them y el past simple pasa a past perfect."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-008
+    etiqueta: Examen
+    oracion: "'What time did you see the old man leave?' Meg wanted to know."
+    comienzo: Meg asked
+    palabraClave: ASKED
+    respuestasModelo:
+      - Meg asked me what time I had seen the old man leave.
+      - Meg asked what time I had seen the old man leave.
+      - Meg asked him what time he had seen the old man leave.
+      - Meg asked her what time she had seen the old man leave.
+    nota: "Orden de afirmacion y past perfect. El pronombre depende de a quien le pregunta Meg."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-009
+    etiqueta: Examen
+    oracion: "'How much do you earn, Ted?', Jason said."
+    comienzo: Jason asked
+    palabraClave: ASKED
+    respuestasModelo:
+      - Jason asked Ted how much he earned.
+      - Jason asked how much Ted earned.
+    nota: "Sin do/does en la pregunta indirecta y backshift: do you earn pasa a he earned."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-010
+    etiqueta: Examen
+    oracion: "'Did you buy a new phone?' my best friend wanted to know."
+    comienzo: My best friend asked
+    palabraClave: ASKED
+    respuestasModelo:
+      - My best friend asked me if I had bought a new phone.
+      - My best friend asked me whether I had bought a new phone.
+      - My best friend asked if I had bought a new phone.
+      - My best friend asked whether I had bought a new phone.
+    nota: "Pregunta de si/no: if o whether + past perfect."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-011
+    etiqueta: Examen
+    oracion: "'Where did you go on holiday, Tim?' Sarah said."
+    comienzo: Sarah asked
+    palabraClave: ASKED
+    respuestasModelo:
+      - Sarah asked Tim where he had gone on holiday.
+      - Sarah asked where Tim had gone on holiday.
+    nota: "Orden sujeto + verbo y past perfect (where he had gone)."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-012
+    oracion: "'Do you like living in Buenos Aires?' my cousin asked me."
+    comienzo: My cousin asked me
+    palabraClave: ASKED
+    respuestasModelo:
+      - My cousin asked me if I liked living in Buenos Aires.
+      - My cousin asked me whether I liked living in Buenos Aires.
+    nota: "Sin do/does. Do you like pasa a if I liked."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-013
+    oracion: "'Where is the nearest bank, please?' the tourist asked the policeman."
+    comienzo: The tourist asked the policeman
+    palabraClave: ASKED
+    respuestasModelo:
+      - The tourist asked the policeman where the nearest bank was.
+    nota: "Orden de afirmacion: where the bank was, no where was the bank."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-014
+    oracion: "'Have you finished your homework, Lucas?' his mother said."
+    comienzo: His mother asked
+    palabraClave: ASKED
+    respuestasModelo:
+      - His mother asked Lucas if he had finished his homework.
+      - His mother asked Lucas whether he had finished his homework.
+      - His mother asked if Lucas had finished his homework.
+      - His mother asked whether Lucas had finished his homework.
+    nota: "Present perfect pasa a past perfect. Pregunta de si/no con if o whether."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-015
+    oracion: "'What are you doing this weekend, Ana?' Pablo said."
+    comienzo: Pablo asked
+    palabraClave: ASKED
+    respuestasModelo:
+      - Pablo asked Ana what she was doing that weekend.
+      - Pablo asked what Ana was doing that weekend.
+    nota: "Present continuous pasa a past continuous. this weekend pasa a that weekend."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-016
+    oracion: "'Can you speak French?' the interviewer asked Carla."
+    comienzo: The interviewer asked Carla
+    palabraClave: ASKED
+    respuestasModelo:
+      - The interviewer asked Carla if she could speak French.
+      - The interviewer asked Carla whether she could speak French.
+    nota: "can pasa a could. Pregunta de si/no con if o whether."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-017
+    oracion: "'Why did you leave your last job?' my new boss wanted to know."
+    comienzo: My new boss asked me
+    palabraClave: ASKED
+    respuestasModelo:
+      - My new boss asked me why I had left my last job.
+      - My new boss asked me why I had left my previous job.
+    nota: "Sin did. Past simple pasa a past perfect (why I had left)."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-018
+    oracion: "'How long have you lived here, Mr Smith?' the journalist said."
+    comienzo: The journalist asked Mr Smith
+    palabraClave: ASKED
+    respuestasModelo:
+      - The journalist asked Mr Smith how long he had lived there.
+    nota: "Present perfect pasa a past perfect. here pasa a there. you pasa a he."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-019
+    oracion: "'Is it going to rain tomorrow?' my grandfather asked."
+    comienzo: My grandfather asked
+    palabraClave: ASKED
+    respuestasModelo:
+      - My grandfather asked if it was going to rain the next day.
+      - My grandfather asked whether it was going to rain the next day.
+      - My grandfather asked if it was going to rain the following day.
+      - My grandfather asked whether it was going to rain the following day.
+      - My grandfather asked me if it was going to rain the next day.
+      - My grandfather asked me whether it was going to rain the next day.
+      - My grandfather asked me if it was going to rain the following day.
+      - My grandfather asked me whether it was going to rain the following day.
+    nota: "is going to pasa a was going to. tomorrow pasa a the next day / the following day."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-020
+    oracion: "'Who did you go to the concert with?' Tom asked Julia."
+    comienzo: Tom asked Julia
+    palabraClave: ASKED
+    respuestasModelo:
+      - Tom asked Julia who she had gone to the concert with.
+      - Tom asked Julia with whom she had gone to the concert.
+    nota: "Orden de afirmacion y past perfect (who she had gone with)."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-021
+    oracion: "'Do your parents speak English?' the teacher asked Martin."
+    comienzo: The teacher asked Martin
+    palabraClave: ASKED
+    respuestasModelo:
+      - The teacher asked Martin if his parents spoke English.
+      - The teacher asked Martin whether his parents spoke English.
+    nota: "Sin do/does. your pasa a his."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-022
+    oracion: "'Which bus goes to the airport?' the woman asked the driver."
+    comienzo: The woman asked the driver
+    palabraClave: ASKED
+    respuestasModelo:
+      - The woman asked the driver which bus went to the airport.
+    nota: "Cuando la palabra interrogativa es el sujeto, el orden no cambia: which bus went (goes pasa a went)."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-023
+    oracion: "'Are you waiting for someone?' the waiter asked us."
+    comienzo: The waiter asked us
+    palabraClave: ASKED
+    respuestasModelo:
+      - The waiter asked us if we were waiting for someone.
+      - The waiter asked us whether we were waiting for someone.
+    nota: "Present continuous pasa a past continuous. you pasa a we."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-024
+    oracion: "'How often do you play tennis, Sofia?' Diego wanted to know."
+    comienzo: Diego asked
+    palabraClave: ASKED
+    respuestasModelo:
+      - Diego asked Sofia how often she played tennis.
+      - Diego asked how often Sofia played tennis.
+    nota: "Sin do/does: how often she played tennis."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-025
+    oracion: "'Did you enjoy the trip to Bariloche?' my teacher said to me."
+    comienzo: My teacher asked me
+    palabraClave: ASKED
+    respuestasModelo:
+      - My teacher asked me if I had enjoyed the trip to Bariloche.
+      - My teacher asked me whether I had enjoyed the trip to Bariloche.
+    nota: "Pregunta de si/no: if o whether + past perfect."
+
+  - tipo: reescribir
+    id: rewrites-reported-preguntas-026
+    oracion: "'When will the film start?' I asked the receptionist."
+    comienzo: I asked the receptionist
+    palabraClave: ASKED
+    respuestasModelo:
+      - I asked the receptionist when the film would start.
+    nota: "will pasa a would. Orden de afirmacion."

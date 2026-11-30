@@ -1,0 +1,210 @@
+tema: rewrites-time-clauses
+ejercicios:
+  - tipo: reescribir
+    id: rewrites-time-clauses-001
+    etiqueta: Examen
+    oracion: I will arrive at the hotel and I will call you.
+    comienzo: I will call you
+    palabraClave: AS SOON AS
+    respuestasModelo:
+      - I will call you as soon as I arrive at the hotel.
+      - I will call you as soon as I have arrived at the hotel.
+      - As soon as I arrive at the hotel, I will call you.
+      - As soon as I have arrived at the hotel, I will call you.
+    nota: Despues de as soon as se usa presente (o present perfect), nunca will.
+  - tipo: reescribir
+    id: rewrites-time-clauses-002
+    etiqueta: Examen
+    oracion: I will go to the supermarket and then I will go to the gym.
+    comienzo: Before I go to the gym
+    palabraClave: BEFORE
+    respuestasModelo:
+      - Before I go to the gym, I will go to the supermarket.
+      - I will go to the supermarket before I go to the gym.
+      - I will go to the supermarket before going to the gym.
+      - Before going to the gym, I will go to the supermarket.
+    nota: La accion que ocurre primero (supermercado) va en la principal; before introduce la segunda accion.
+  - tipo: reescribir
+    id: rewrites-time-clauses-003
+    etiqueta: Examen
+    oracion: Sophia studied. Then, she went to bed.
+    comienzo: After Sophia
+    palabraClave: AFTER
+    respuestasModelo:
+      - After Sophia had studied, she went to bed.
+      - After Sophia studied, she went to bed.
+      - Sophia went to bed after she had studied.
+      - Sophia went to bed after she studied.
+      - After studying, Sophia went to bed.
+      - Sophia went to bed after studying.
+    nota: Con after la accion anterior puede ir en past perfect o en pasado simple, porque after ya marca el orden.
+  - tipo: reescribir
+    id: rewrites-time-clauses-004
+    etiqueta: Examen
+    oracion: Mark will call his girlfriend. Then, he will take a shower.
+    comienzo: As soon as Mark calls his girlfriend
+    palabraClave: AS SOON AS
+    respuestasModelo:
+      - As soon as Mark calls his girlfriend, he will take a shower.
+      - As soon as Mark has called his girlfriend, he will take a shower.
+      - Mark will take a shower as soon as he calls his girlfriend.
+      - Mark will take a shower as soon as he has called his girlfriend.
+    nota: Clausula con as soon as en presente; la principal lleva will.
+  - tipo: reescribir
+    id: rewrites-time-clauses-005
+    etiqueta: Examen
+    oracion: Tom went to a party. Then, he drove home.
+    comienzo: Before Tom drove home
+    palabraClave: BEFORE
+    respuestasModelo:
+      - Before Tom drove home, he went to a party.
+      - Before Tom drove home, he had gone to a party.
+      - Tom went to a party before he drove home.
+      - Tom went to a party before driving home.
+      - Before driving home, Tom went to a party.
+    nota: Before va con la accion que ocurre despues.
+  - tipo: reescribir
+    id: rewrites-time-clauses-006
+    etiqueta: Mock 2017
+    oracion: Meg will soon finish her university. Then, she will go on a world tour.
+    comienzo: After Meg finishes university
+    palabraClave: AFTER
+    respuestasModelo:
+      - After Meg finishes university, she will go on a world tour.
+      - After Meg has finished university, she will go on a world tour.
+      - Meg will go on a world tour after she finishes university.
+      - Meg will go on a world tour after she has finished university.
+    nota: Despues de after en futuro se usa presente o present perfect, no will.
+  - tipo: reescribir
+    id: rewrites-time-clauses-007
+    oracion: I will finish my homework. Then I will watch a film.
+    comienzo: I will watch a film
+    palabraClave: AS SOON AS
+    respuestasModelo:
+      - I will watch a film as soon as I finish my homework.
+      - I will watch a film as soon as I have finished my homework.
+      - As soon as I finish my homework, I will watch a film.
+      - As soon as I have finished my homework, I will watch a film.
+    nota: Presente o present perfect despues de as soon as.
+  - tipo: reescribir
+    id: rewrites-time-clauses-008
+    oracion: Lucia will get her exam results. Then she will tell her parents.
+    comienzo: When Lucia gets her exam results
+    palabraClave: WHEN
+    respuestasModelo:
+      - When Lucia gets her exam results, she will tell her parents.
+      - When Lucia has got her exam results, she will tell her parents.
+      - When Lucia has gotten her exam results, she will tell her parents.
+      - Lucia will tell her parents when she gets her exam results.
+      - Lucia will tell her parents when she has got her exam results.
+    nota: When para futuro lleva presente en su clausula.
+  - tipo: reescribir
+    id: rewrites-time-clauses-009
+    oracion: We will wait here. Our guide will arrive.
+    comienzo: We will wait here
+    palabraClave: UNTIL
+    respuestasModelo:
+      - We will wait here until our guide arrives.
+      - We will wait here until our guide has arrived.
+      - Until our guide arrives, we will wait here.
+      - Until our guide has arrived, we will wait here.
+    nota: Until marca hasta cuando dura la accion; despues va presente.
+  - tipo: reescribir
+    id: rewrites-time-clauses-010
+    oracion: I will finish this report. Then I will go to bed.
+    comienzo: I won't go to bed
+    palabraClave: UNTIL
+    respuestasModelo:
+      - I won't go to bed until I finish this report.
+      - I will not go to bed until I finish this report.
+      - I won't go to bed until I have finished this report.
+      - I will not go to bed until I have finished this report.
+    nota: La principal es negativa; la clausula con until queda afirmativa en presente.
+  - tipo: reescribir
+    id: rewrites-time-clauses-011
+    oracion: We will have dinner. Then we will go to the cinema.
+    comienzo: We will have dinner
+    palabraClave: BEFORE
+    respuestasModelo:
+      - We will have dinner before we go to the cinema.
+      - We will have dinner before going to the cinema.
+      - Before we go to the cinema, we will have dinner.
+      - Before going to the cinema, we will have dinner.
+    nota: Before va con la accion que ocurre despues; presente en esa clausula.
+  - tipo: reescribir
+    id: rewrites-time-clauses-012
+    oracion: Sara will arrive in Mendoza. She will send you a message.
+    comienzo: Sara will send you a message
+    palabraClave: AS SOON AS
+    respuestasModelo:
+      - Sara will send you a message as soon as she arrives in Mendoza.
+      - Sara will send you a message as soon as she has arrived in Mendoza.
+      - As soon as Sara arrives in Mendoza, she will send you a message.
+      - As soon as Sara has arrived in Mendoza, she will send you a message.
+  - tipo: reescribir
+    id: rewrites-time-clauses-013
+    oracion: Ana will do the shopping. Then she will cook dinner.
+    comienzo: Ana will do the shopping
+    palabraClave: BEFORE
+    respuestasModelo:
+      - Ana will do the shopping before she cooks dinner.
+      - Ana will do the shopping before cooking dinner.
+      - Before Ana cooks dinner, she will do the shopping.
+      - Before cooking dinner, Ana will do the shopping.
+    nota: Se mantiene el orden de los hechos; before introduce el segundo.
+  - tipo: reescribir
+    id: rewrites-time-clauses-014
+    oracion: Tom will finish his course. Then he will look for a job in Rosario.
+    comienzo: After Tom finishes his course
+    palabraClave: AFTER
+    respuestasModelo:
+      - After Tom finishes his course, he will look for a job in Rosario.
+      - After Tom has finished his course, he will look for a job in Rosario.
+      - Tom will look for a job in Rosario after he finishes his course.
+      - Tom will look for a job in Rosario after he has finished his course.
+  - tipo: reescribir
+    id: rewrites-time-clauses-015
+    oracion: I will be 18 next year. Then I will learn to drive.
+    comienzo: I will learn to drive
+    palabraClave: WHEN
+    respuestasModelo:
+      - I will learn to drive when I am 18.
+      - I will learn to drive when I turn 18.
+      - When I am 18, I will learn to drive.
+      - When I turn 18, I will learn to drive.
+    nota: Presente despues de when aunque hable del futuro.
+  - tipo: reescribir
+    id: rewrites-time-clauses-016
+    oracion: Carla finished her exam. Then she went out with her friends.
+    comienzo: After Carla
+    palabraClave: AFTER
+    respuestasModelo:
+      - After Carla had finished her exam, she went out with her friends.
+      - After Carla finished her exam, she went out with her friends.
+      - Carla went out with her friends after she had finished her exam.
+      - Carla went out with her friends after she finished her exam.
+      - After finishing her exam, Carla went out with her friends.
+      - Carla went out with her friends after finishing her exam.
+    nota: Past perfect o pasado simple son correctos con after; el past perfect remarca que la accion fue anterior.
+  - tipo: reescribir
+    id: rewrites-time-clauses-017
+    oracion: Pablo read the instructions. Then he used the machine.
+    comienzo: After Pablo
+    palabraClave: AFTER
+    respuestasModelo:
+      - After Pablo had read the instructions, he used the machine.
+      - After Pablo read the instructions, he used the machine.
+      - Pablo used the machine after he had read the instructions.
+      - Pablo used the machine after he read the instructions.
+      - After reading the instructions, Pablo used the machine.
+      - Pablo used the machine after reading the instructions.
+  - tipo: reescribir
+    id: rewrites-time-clauses-018
+    oracion: We will say goodbye to everyone. Then we will leave the party.
+    comienzo: We will say goodbye to everyone
+    palabraClave: BEFORE
+    respuestasModelo:
+      - We will say goodbye to everyone before we leave the party.
+      - We will say goodbye to everyone before leaving the party.
+      - Before we leave the party, we will say goodbye to everyone.
+      - Before leaving the party, we will say goodbye to everyone.

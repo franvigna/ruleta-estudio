@@ -1,0 +1,222 @@
+tema: gramatica-present-perfect
+ejercicios:
+  - tipo: completar
+    id: gramatica-present-perfect-001
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: I ___ my homework already, so I can watch TV now.
+    huecos:
+      - respuestas: [have finished, have done]
+        pista: finish
+    nota: Already + resultado presente, present perfect.
+
+  - tipo: completar
+    id: gramatica-present-perfect-002
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: "A: Is Ana at home? B: No, she ___ out."
+    huecos:
+      - respuestas: [has just gone, has gone]
+        pista: just / go
+    nota: Just + present perfect, accion recien terminada.
+
+  - tipo: completar
+    id: gramatica-present-perfect-003
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: We ___ the new Batman film yet. Is it good?
+    huecos:
+      - respuestas: [haven't seen, have not seen]
+        pista: not see
+    nota: Yet en negativas y preguntas, present perfect.
+
+  - tipo: completar
+    id: gramatica-present-perfect-004
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: ___ you ever ___ to Brazil?
+    huecos:
+      - respuestas: [Have]
+      - respuestas: [been]
+        pista: be
+    nota: Ever pregunta por experiencias de toda la vida, present perfect.
+
+  - tipo: completar
+    id: gramatica-present-perfect-005
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: My grandfather ___ in this house since 1975.
+    huecos:
+      - respuestas: [has lived, has been living]
+        pista: live
+    nota: Since + punto de partida, present perfect (simple o continuous).
+
+  - tipo: completar
+    id: gramatica-present-perfect-006
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: They ___ married in 2015.
+    huecos:
+      - respuestas: [got]
+        pista: get
+    nota: Hay un momento terminado en el pasado (2015), past simple.
+
+  - tipo: completar
+    id: gramatica-present-perfect-007
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: Last summer we ___ to Mar del Plata for two weeks.
+    huecos:
+      - respuestas: [went]
+        pista: go
+    nota: Last summer es un tiempo terminado, past simple.
+
+  - tipo: completar
+    id: gramatica-present-perfect-008
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: She ___ in this company for ten years. She loves her job.
+    huecos:
+      - respuestas: [has worked, has been working]
+        pista: work
+    nota: Accion que empezo en el pasado y sigue ahora (for + periodo), present perfect.
+
+  - tipo: completar
+    id: gramatica-present-perfect-009
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: I ___ sushi. Is it nice?
+    huecos:
+      - respuestas: [have never tried]
+        pista: never / try
+    nota: Never + present perfect, experiencia hasta ahora.
+
+  - tipo: completar
+    id: gramatica-present-perfect-010
+    consigna: Put the verb in the correct tense.
+    texto: My hands are dirty because I ___ in the garden all morning.
+    huecos:
+      - respuestas: [have been working]
+        pista: work
+    nota: Present perfect continuous, se enfatiza la actividad y su duracion con un resultado visible ahora.
+
+  - tipo: completar
+    id: gramatica-present-perfect-011
+    consigna: Put the verb in the correct tense.
+    texto: "A: Why are your eyes red? B: I ___ ."
+    huecos:
+      - respuestas: [have been crying]
+        pista: cry
+    nota: Actividad reciente con resultado visible, present perfect continuous.
+
+  - tipo: completar
+    id: gramatica-present-perfect-012
+    consigna: Put the verb in the correct tense.
+    texto: How long ___ you ___ for the bus?
+    huecos:
+      - respuestas: [have]
+      - respuestas: [been waiting, waited]
+        pista: wait
+    nota: How long + accion que sigue hasta ahora, present perfect (preferentemente continuous).
+
+  - tipo: completar
+    id: gramatica-present-perfect-013
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: The company ___ a new branch in Cordoba. It's very good news for the town.
+    huecos:
+      - respuestas: [has recently opened, has opened]
+        pista: recently / open
+    nota: Recently con relevancia actual usa present perfect (error frecuente del examen).
+
+  - tipo: completar
+    id: gramatica-present-perfect-014
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: When ___ you ___ that jacket? It's lovely.
+    huecos:
+      - respuestas: [did]
+      - respuestas: [buy]
+        pista: buy
+    nota: When pregunta por un momento puntual, siempre past simple.
+
+  - tipo: completar
+    id: gramatica-present-perfect-015
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: I ___ my keys last night, but this morning I found them under the sofa.
+    huecos:
+      - respuestas: [lost]
+        pista: lose
+    nota: Last night es pasado terminado, y ademas el resultado ya no existe.
+
+  - tipo: completar
+    id: gramatica-present-perfect-016
+    consigna: Put the verb in the correct tense.
+    texto: He's very tired because he ___ football for three hours.
+    huecos:
+      - respuestas: [has been playing, has played]
+        pista: play
+    nota: Preferentemente present perfect continuous (actividad con duracion y resultado presente).
+
+  - tipo: completar
+    id: gramatica-present-perfect-017
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: I ___ my best friend since primary school.
+    huecos:
+      - respuestas: [have known]
+        pista: know
+    nota: Know es non-action verb, no admite continuous.
+
+  - tipo: completar
+    id: gramatica-present-perfect-018
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: We ___ a holiday for two years. We really need one.
+    huecos:
+      - respuestas: [haven't had, have not had]
+        pista: not have
+    nota: For + periodo que llega hasta ahora, present perfect.
+
+  - tipo: completar
+    id: gramatica-present-perfect-019
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: Mozart ___ more than 600 pieces of music.
+    huecos:
+      - respuestas: [wrote]
+        pista: write
+    nota: La persona ya murio, su vida es un periodo terminado, past simple.
+
+  - tipo: completar
+    id: gramatica-present-perfect-020
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: Oh no! I ___ my wallet at home, so I can't pay for the tickets.
+    huecos:
+      - respuestas: [have left, left]
+        pista: leave
+    nota: Accion pasada con resultado presente (no puedo pagar), present perfect. Left tambien es correcto en uso informal.
+
+  - tipo: completar
+    id: gramatica-present-perfect-021
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: "A: Have you seen Marta? B: Yes, I ___ her five minutes ago."
+    huecos:
+      - respuestas: [saw]
+        pista: see
+    nota: Ago exige past simple.
+
+  - tipo: completar
+    id: gramatica-present-perfect-022
+    consigna: Put the verbs in the correct tense.
+    texto: She ___ English for three years, but she ___ the final exam yet.
+    huecos:
+      - respuestas: [has studied, has been studying]
+        pista: study
+      - respuestas: [hasn't passed, has not passed]
+        pista: not pass
+    nota: For + periodo hasta ahora y yet, present perfect.
+
+  - tipo: completar
+    id: gramatica-present-perfect-023
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: I ___ too much money this month, so I can't go out this weekend.
+    huecos:
+      - respuestas: [have spent]
+        pista: spend
+    nota: Este mes todavia no termino y hay resultado presente (error frecuente del examen).
+
+  - tipo: completar
+    id: gramatica-present-perfect-024
+    consigna: Put the verb in the present perfect or the past simple.
+    texto: Ever since I was a child, my grandmother ___ that honesty is the best policy.
+    huecos:
+      - respuestas: [has always said]
+        pista: always / say
+    nota: Always + periodo que llega hasta ahora (ever since), present perfect (error frecuente del examen).

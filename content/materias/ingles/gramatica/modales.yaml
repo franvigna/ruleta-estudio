@@ -1,0 +1,168 @@
+tema: gramatica-modales
+ejercicios:
+  - tipo: completar
+    id: gramatica-modales-001
+    consigna: Complete with a modal verb or expression.
+    texto: You ___ wear a seat belt in a car. It's the law.
+    huecos:
+      - respuestas: [must, have to, need to, have got to]
+    nota: Obligacion.
+
+  - tipo: completar
+    id: gramatica-modales-002
+    consigna: Complete with a modal verb or expression.
+    texto: You ___ park here. It's forbidden.
+    huecos:
+      - respuestas: [mustn't, must not, can't, cannot, are not allowed to]
+    nota: Prohibicion, mustn't.
+
+  - tipo: completar
+    id: gramatica-modales-003
+    consigna: Complete with a modal verb or expression.
+    texto: It's Sunday, so we ___ get up early.
+    huecos:
+      - respuestas: [don't have to, do not have to, needn't, don't need to]
+    nota: Ausencia de obligacion, don't have to. Mustn't seria prohibicion.
+
+  - tipo: completar
+    id: gramatica-modales-004
+    consigna: Complete with a modal verb.
+    texto: You look terrible. You ___ go to bed early tonight.
+    huecos:
+      - respuestas: [should, ought to, had better, must]
+    nota: Consejo, should. Tambien valen ought to, had better o must (consejo fuerte).
+
+  - tipo: completar
+    id: gramatica-modales-005
+    consigna: Complete with a modal verb or expression.
+    texto: When I was a child, I ___ go to bed at nine o'clock. My parents were strict.
+    huecos:
+      - respuestas: [had to]
+    nota: Obligacion en pasado, had to.
+
+  - tipo: completar
+    id: gramatica-modales-006
+    consigna: Put can in the correct form.
+    texto: She ___ swim when she was four years old.
+    huecos:
+      - respuestas: [could, was able to]
+        pista: can
+    nota: Habilidad en pasado, could.
+
+  - tipo: completar
+    id: gramatica-modales-007
+    consigna: Put can in the correct form.
+    texto: I ___ come to the party last Saturday because I was working.
+    huecos:
+      - respuestas: [couldn't, could not, wasn't able to, was not able to]
+        pista: not can
+    nota: Imposibilidad en pasado.
+
+  - tipo: completar
+    id: gramatica-modales-008
+    consigna: Complete with a modal verb.
+    texto: He ___ be at home. His car isn't outside and the lights are off.
+    huecos:
+      - respuestas: [can't, cannot, couldn't]
+    nota: Deduccion negativa (estoy seguro de que no esta), can't.
+
+  - tipo: completar
+    id: gramatica-modales-009
+    consigna: Complete with a modal verb.
+    texto: I don't know where Pablo is. He ___ be at the gym or at his mother's house.
+    huecos:
+      - respuestas: [might, may, could]
+    nota: Posibilidad, no hay certeza.
+
+  - tipo: completar
+    id: gramatica-modales-010
+    consigna: Complete with a modal verb.
+    texto: Their lights are off and it's two in the morning. I'm sure they ___ be asleep.
+    huecos:
+      - respuestas: [must]
+    nota: Deduccion afirmativa con seguridad, must.
+
+  - tipo: completar
+    id: gramatica-modales-011
+    consigna: Complete with a modal verb.
+    texto: You ___ drive if you have been drinking alcohol.
+    huecos:
+      - respuestas: [mustn't, must not, shouldn't, should not, can't, cannot, aren't allowed to, are not allowed to]
+    nota: Prohibicion o consejo fuerte.
+
+  - tipo: completar
+    id: gramatica-modales-012
+    consigna: Complete with the correct form.
+    texto: In New York, you will ___ to learn more English.
+    huecos:
+      - respuestas: [be able]
+        pista: can
+    etiqueta: Mock 2017
+    nota: Despues de will, can no se usa; se usa be able to.
+
+  - tipo: completar
+    id: gramatica-modales-013
+    consigna: Complete with the correct form.
+    texto: I have never ___ to ride a bike. I'm too scared.
+    huecos:
+      - respuestas: [been able]
+        pista: be able
+    nota: Con el present perfect, be able to (can no tiene participio).
+
+  - tipo: completar
+    id: gramatica-modales-014
+    consigna: Complete with a modal expression.
+    texto: You ___ pay to get into the museum. It's free.
+    huecos:
+      - respuestas: [don't have to, do not have to, needn't, don't need to]
+    nota: Ausencia de obligacion.
+
+  - tipo: completar
+    id: gramatica-modales-015
+    consigna: Complete with a modal verb.
+    texto: Students ___ use their phones in the exam. It's against the rules.
+    huecos:
+      - respuestas: [mustn't, must not, can't, cannot, aren't allowed to, are not allowed to]
+    nota: Prohibicion.
+
+  - tipo: completar
+    id: gramatica-modales-016
+    consigna: Complete with a modal expression.
+    texto: We ___ hurry. The film doesn't start for another hour.
+    huecos:
+      - respuestas: [don't have to, do not have to, needn't, don't need to]
+    nota: Ausencia de obligacion.
+
+  - tipo: completar
+    id: gramatica-modales-017
+    consigna: Complete with a modal verb.
+    texto: I think you ___ talk to your boss about the problem.
+    huecos:
+      - respuestas: [should, ought to, had better]
+    nota: Consejo.
+
+  - tipo: completar
+    id: gramatica-modales-018
+    consigna: Complete with a modal verb.
+    texto: He ___ be forty. He looks about twenty-five.
+    huecos:
+      - respuestas: [can't, cannot, couldn't]
+    nota: Deduccion negativa.
+
+  - tipo: completar
+    id: gramatica-modales-019
+    consigna: Complete with the correct form.
+    texto: "A: ___ you swim when you were five? B: Yes, my dad taught me."
+    huecos:
+      - respuestas: [Could]
+        pista: can
+    nota: Habilidad en pasado, pregunta con could.
+
+  - tipo: completar
+    id: gramatica-modales-020
+    consigna: Complete with the correct form.
+    texto: Yesterday we ___ wait an hour for the bus.
+    huecos:
+      - respuestas: [had to]
+        pista: have to
+    nota: Obligacion en pasado, had to.

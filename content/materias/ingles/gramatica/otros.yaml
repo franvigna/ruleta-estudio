@@ -1,0 +1,126 @@
+tema: gramatica-otros
+ejercicios:
+  - tipo: completar
+    id: gramatica-otros-001
+    consigna: Complete with the comparative form.
+    texto: My new phone is much ___ than my old one.
+    huecos:
+      - respuestas: [better]
+        pista: good
+
+  - tipo: completar
+    id: gramatica-otros-002
+    consigna: Complete with one word in each gap.
+    texto: Cycling isn't ___ dangerous ___ people think.
+    huecos:
+      - respuestas: [as, so]
+      - respuestas: [as]
+
+  - tipo: completar
+    id: gramatica-otros-003
+    consigna: Complete with the superlative form.
+    texto: That was ___ film I've ever seen.
+    huecos:
+      - respuestas: [the worst]
+        pista: bad
+
+  - tipo: completar
+    id: gramatica-otros-004
+    consigna: Complete with the comparative form.
+    texto: It's a bit ___ today than yesterday, so take a coat.
+    huecos:
+      - respuestas: [colder]
+        pista: cold
+
+  - tipo: completar
+    id: gramatica-otros-005
+    consigna: Complete with a, an, or the.
+    texto: What ___ beautiful day!
+    huecos:
+      - respuestas: [a]
+    nota: What a + adjetivo + sustantivo singular.
+
+  - tipo: completar
+    id: gramatica-otros-006
+    consigna: Complete with a, an, or the.
+    texto: She wants to be ___ engineer, like her father.
+    huecos:
+      - respuestas: [an]
+    nota: an antes de sonido vocalico.
+
+  - tipo: completar
+    id: gramatica-otros-007
+    consigna: Complete with a, an, or the.
+    texto: We had ___ great holiday. ___ hotel was next to the beach.
+    huecos:
+      - respuestas: [a]
+      - respuestas: [the, The]
+    nota: a a la primera mencion, the cuando ya se conoce.
+
+  - tipo: completar
+    id: gramatica-otros-008
+    consigna: Complete with much or many.
+    texto: I can't sleep. There's too ___ noise in the street.
+    huecos:
+      - respuestas: [much]
+    nota: noise es incontable, por eso much.
+
+  - tipo: completar
+    id: gramatica-otros-009
+    consigna: Complete with one word.
+    texto: Is the water hot ___ to make tea?
+    huecos:
+      - respuestas: [enough]
+    nota: enough va despues del adjetivo.
+
+  - tipo: completar
+    id: gramatica-otros-010
+    consigna: Complete with few, a few, little or a little.
+    texto: Hurry up! There's very ___ time left.
+    huecos:
+      - respuestas: [little]
+
+  - tipo: completar
+    id: gramatica-otros-011
+    consigna: Complete with few, a few, little or a little.
+    texto: Let's have a coffee. I've still got ___ minutes before my class.
+    huecos:
+      - respuestas: [a few]
+    nota: minutes es contable y el sentido es positivo.
+
+  - tipo: completar
+    id: gramatica-otros-012
+    consigna: Complete with a question tag.
+    texto: You live near the station, ___?
+    huecos:
+      - respuestas: ["don't you"]
+
+  - tipo: completar
+    id: gramatica-otros-013
+    consigna: Complete with a question tag.
+    texto: She hasn't called you yet, ___?
+    huecos:
+      - respuestas: [has she]
+    nota: Frase negativa, tag afirmativo con el mismo auxiliar.
+
+  - tipo: completar
+    id: gramatica-otros-014
+    consigna: Complete with a question tag.
+    texto: Your parents are really kind, ___?
+    huecos:
+      - respuestas: ["aren't they"]
+
+  - tipo: completar
+    id: gramatica-otros-015
+    consigna: Complete with a question tag.
+    texto: You won't be late, ___?
+    huecos:
+      - respuestas: [will you]
+
+  - tipo: completar
+    id: gramatica-otros-016
+    consigna: Complete with the superlative form.
+    texto: Lake Nahuel Huapi is one of ___ places in Argentina.
+    huecos:
+      - respuestas: [the most beautiful]
+        pista: beautiful

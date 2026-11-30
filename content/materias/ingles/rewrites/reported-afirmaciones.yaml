@@ -1,0 +1,262 @@
+tema: rewrites-reported-afirmaciones
+ejercicios:
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-001
+    etiqueta: Examen
+    oracion: "'I am very happy because I have passed my exam.'"
+    comienzo: My friend said
+    palabraClave: MY FRIEND SAID
+    respuestasModelo:
+      - My friend said she was very happy because she had passed her exam.
+      - My friend said that she was very happy because she had passed her exam.
+      - My friend said he was very happy because he had passed his exam.
+      - My friend said that he was very happy because he had passed his exam.
+    nota: "am pasa a was y have passed pasa a had passed. I pasa a she/he y my a her/his."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-002
+    etiqueta: Examen
+    oracion: "'Mr Brown is finishing the meeting in 5 minutes.'"
+    comienzo: The secretary said
+    palabraClave: THE SECRETARY SAID
+    respuestasModelo:
+      - The secretary said Mr Brown was finishing the meeting in 5 minutes.
+      - The secretary said that Mr Brown was finishing the meeting in 5 minutes.
+      - The secretary said Mr Brown was finishing the meeting in five minutes.
+      - The secretary said that Mr Brown was finishing the meeting in five minutes.
+    nota: "Present continuous pasa a past continuous."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-003
+    etiqueta: Examen
+    oracion: "'I made a mistake in the final exam,' Meg said to me."
+    comienzo: Meg told me
+    palabraClave: TOLD
+    respuestasModelo:
+      - Meg told me she had made a mistake in the final exam.
+      - Meg told me that she had made a mistake in the final exam.
+    nota: "told lleva objeto (told me). Past simple pasa a past perfect (had made)."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-004
+    etiqueta: Examen
+    oracion: "'I've left my homework at home,' Mary said to the teacher."
+    comienzo: Mary told the teacher
+    palabraClave: TOLD
+    respuestasModelo:
+      - Mary told the teacher she had left her homework at home.
+      - Mary told the teacher that she had left her homework at home.
+    nota: "my pasa a her y have left pasa a had left. Error comun: dejar my."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-005
+    etiqueta: Examen
+    oracion: "'I can buy you lunch if you want,' Martin said."
+    comienzo: Martin told me
+    palabraClave: TOLD
+    respuestasModelo:
+      - Martin told me he could buy me lunch if I wanted.
+      - Martin told me that he could buy me lunch if I wanted.
+      - Martin told me he could buy me lunch if I wanted to.
+      - Martin told me that he could buy me lunch if I wanted to.
+    nota: "can pasa a could. you pasa a me / I, porque quien reporta es la persona a la que le hablaron."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-006
+    etiqueta: Examen
+    oracion: "'I was able to travel to Europe last year,' Daniel mentioned."
+    comienzo: Daniel said
+    palabraClave: SAID
+    respuestasModelo:
+      - Daniel said he had been able to travel to Europe the year before.
+      - Daniel said that he had been able to travel to Europe the year before.
+      - Daniel said he had been able to travel to Europe the previous year.
+      - Daniel said that he had been able to travel to Europe the previous year.
+    nota: "was able to pasa a had been able to. last year pasa a the year before / the previous year."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-007
+    etiqueta: Examen
+    oracion: "'I'm sorry I didn't go to your graduation ceremony,' Patricia said."
+    comienzo: Patricia said
+    palabraClave: SAID
+    respuestasModelo:
+      - Patricia said she was sorry she hadn't gone to my graduation ceremony.
+      - Patricia said that she was sorry that she hadn't gone to my graduation ceremony.
+      - Patricia said that she was sorry she hadn't gone to my graduation ceremony.
+      - Patricia said she was sorry that she hadn't gone to my graduation ceremony.
+    nota: "your pasa a my porque quien reporta es la persona a la que le hablaron."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-008
+    etiqueta: Examen
+    oracion: "'Sharon spends a couple of hours every day talking to the neighbours.' Jenny said to Jack."
+    comienzo: Jenny told Jack
+    palabraClave: TOLD
+    respuestasModelo:
+      - Jenny told Jack Sharon spent a couple of hours every day talking to the neighbours.
+      - Jenny told Jack that Sharon spent a couple of hours every day talking to the neighbours.
+      - Jenny told Jack Sharon spends a couple of hours every day talking to the neighbours.
+      - Jenny told Jack that Sharon spends a couple of hours every day talking to the neighbours.
+    nota: "Si el hecho sigue siendo verdad, el backshift es opcional."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-009
+    oracion: "'I'm going to visit my grandparents tomorrow,' Lucia said to me."
+    comienzo: Lucia told me
+    palabraClave: TOLD
+    respuestasModelo:
+      - Lucia told me she was going to visit her grandparents the next day.
+      - Lucia told me that she was going to visit her grandparents the next day.
+      - Lucia told me she was going to visit her grandparents the following day.
+      - Lucia told me that she was going to visit her grandparents the following day.
+      - Lucia told me she was going to visit her grandparents the day after.
+      - Lucia told me that she was going to visit her grandparents the day after.
+    nota: "tomorrow pasa a the next day / the following day. my pasa a her."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-010
+    oracion: "'We have lived in Rosario for ten years,' the Lopez family said."
+    comienzo: The Lopez family said
+    palabraClave: SAID
+    respuestasModelo:
+      - The Lopez family said they had lived in Rosario for ten years.
+      - The Lopez family said that they had lived in Rosario for ten years.
+      - The Lopez family said they have lived in Rosario for ten years.
+      - The Lopez family said that they have lived in Rosario for ten years.
+    nota: "Present perfect pasa a past perfect. we pasa a they. Si siguen viviendo alli, el backshift es opcional."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-011
+    oracion: "'I will help you with the project,' Nico said to Carla."
+    comienzo: Nico told Carla
+    palabraClave: TOLD
+    respuestasModelo:
+      - Nico told Carla he would help her with the project.
+      - Nico told Carla that he would help her with the project.
+    nota: "will pasa a would. I pasa a he y you pasa a her."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-012
+    oracion: "'I don't like spicy food,' Ben told us."
+    comienzo: Ben told us
+    palabraClave: TOLD
+    respuestasModelo:
+      - Ben told us he didn't like spicy food.
+      - Ben told us that he didn't like spicy food.
+      - Ben told us he doesn't like spicy food.
+      - Ben told us that he doesn't like spicy food.
+    nota: "Es un gusto que sigue vigente, por eso el backshift es opcional."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-013
+    oracion: "'Don't touch the oven,' the mother said to the children."
+    comienzo: The mother told the children
+    palabraClave: TOLD
+    respuestasModelo:
+      - The mother told the children not to touch the oven.
+    nota: "Las ordenes se reportan con told + objeto + (not) to + verbo."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-014
+    oracion: "'Please close the window, Sam,' Helen said."
+    comienzo: Helen asked Sam
+    palabraClave: ASKED
+    respuestasModelo:
+      - Helen asked Sam to close the window.
+    nota: "Los pedidos se reportan con asked + objeto + to + verbo."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-015
+    oracion: "'I am studying for my exams at the moment,' Marta said."
+    comienzo: Marta said
+    palabraClave: SAID
+    respuestasModelo:
+      - Marta said she was studying for her exams at that moment.
+      - Marta said that she was studying for her exams at that moment.
+      - Marta said she was studying for her exams at the time.
+      - Marta said that she was studying for her exams at the time.
+      - Marta said she was studying for her exams then.
+      - Marta said that she was studying for her exams then.
+    nota: "Present continuous pasa a past continuous. at the moment pasa a at that moment / then."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-016
+    oracion: "'I bought this jacket yesterday,' Diego told me."
+    comienzo: Diego told me
+    palabraClave: TOLD
+    respuestasModelo:
+      - Diego told me he had bought that jacket the day before.
+      - Diego told me that he had bought that jacket the day before.
+      - Diego told me he had bought that jacket the previous day.
+      - Diego told me that he had bought that jacket the previous day.
+    nota: "yesterday pasa a the day before / the previous day. this pasa a that."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-017
+    oracion: "'I have never been to London,' my friend said to me."
+    comienzo: My friend told me
+    palabraClave: TOLD
+    respuestasModelo:
+      - My friend told me she had never been to London.
+      - My friend told me that she had never been to London.
+      - My friend told me he had never been to London.
+      - My friend told me that he had never been to London.
+    nota: "Present perfect pasa a past perfect."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-018
+    oracion: "'You must wear a helmet,' the instructor said to us."
+    comienzo: The instructor told us
+    palabraClave: TOLD
+    respuestasModelo:
+      - The instructor told us we had to wear a helmet.
+      - The instructor told us that we had to wear a helmet.
+      - The instructor told us we must wear a helmet.
+      - The instructor told us that we must wear a helmet.
+    nota: "must pasa a had to (must tambien se acepta). you pasa a we."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-019
+    oracion: "'I was watching TV when the lights went out,' my brother said."
+    comienzo: My brother said
+    palabraClave: SAID
+    respuestasModelo:
+      - My brother said he had been watching TV when the lights had gone out.
+      - My brother said that he had been watching TV when the lights had gone out.
+      - My brother said he had been watching TV when the lights went out.
+      - My brother said that he had been watching TV when the lights went out.
+    nota: "Past continuous pasa a past perfect continuous. El segundo verbo puede quedar en past simple."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-020
+    oracion: "'Wait for me outside, Tomas,' Laura said."
+    comienzo: Laura told Tomas
+    palabraClave: TOLD
+    respuestasModelo:
+      - Laura told Tomas to wait for her outside.
+    nota: "me pasa a her. Las ordenes llevan told + to + verbo."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-021
+    oracion: "'I can't come to the party tonight,' Paula said to Mark."
+    comienzo: Paula told Mark
+    palabraClave: TOLD
+    respuestasModelo:
+      - Paula told Mark she couldn't come to the party that night.
+      - Paula told Mark that she couldn't come to the party that night.
+    nota: "can't pasa a couldn't. tonight pasa a that night."
+
+  - tipo: reescribir
+    id: rewrites-reported-afirmaciones-022
+    oracion: "'We are leaving for Mendoza next week,' my neighbours said."
+    comienzo: My neighbours said
+    palabraClave: SAID
+    respuestasModelo:
+      - My neighbours said they were leaving for Mendoza the following week.
+      - My neighbours said that they were leaving for Mendoza the following week.
+      - My neighbours said they were leaving for Mendoza the next week.
+      - My neighbours said that they were leaving for Mendoza the next week.
+      - My neighbours said they were leaving for Mendoza the week after.
+      - My neighbours said that they were leaving for Mendoza the week after.
+    nota: "next week pasa a the following week."

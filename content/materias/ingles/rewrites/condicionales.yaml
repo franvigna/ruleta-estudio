@@ -1,0 +1,316 @@
+tema: rewrites-condicionales
+ejercicios:
+  - tipo: reescribir
+    id: rewrites-condicionales-001
+    etiqueta: Examen
+    oracion: I have to study tomorrow so I can't go out.
+    comienzo: If I
+    palabraClave: IF
+    respuestasModelo:
+      - If I didn't have to study tomorrow, I could go out.
+      - If I didn't have to study tomorrow, I would go out.
+      - If I didn't have to study tomorrow, I might go out.
+      - If I didn't have to study tomorrow, I would be able to go out.
+    nota: "Situacion presente irreal, second conditional (if + past simple, would/could + verbo). Nunca will en la clausula if."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-002
+    etiqueta: Examen
+    oracion: I don't have much free time; that's why I don't see my friends very often.
+    comienzo: If I
+    palabraClave: IF
+    respuestasModelo:
+      - If I had more free time, I would see my friends more often.
+      - If I had more free time, I could see my friends more often.
+    nota: "Second conditional: if + past simple, would + verbo. Don't have much pasa a had more, y very often pasa a more often (correccion del profesor)."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-003
+    etiqueta: Examen
+    oracion: When I am bored, I usually watch Netflix.
+    comienzo: If I
+    palabraClave: IF
+    respuestasModelo:
+      - If I am bored, I usually watch Netflix.
+      - If I am bored, I watch Netflix.
+      - If I'm bored, I usually watch Netflix.
+      - If I'm bored, I watch Netflix.
+    nota: "Es un habito, zero conditional (if + presente, presente)."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-004
+    etiqueta: Examen
+    oracion: I can't get a good job because I don't speak fluent English.
+    comienzo: If I
+    palabraClave: IF
+    respuestasModelo:
+      - If I spoke fluent English, I could get a good job.
+      - If I spoke fluent English, I would get a good job.
+      - If I spoke fluent English, I would be able to get a good job.
+    nota: "Second conditional. El verbo negativo pasa a afirmativo en la clausula if."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-005
+    etiqueta: Examen
+    oracion: Tom is saving to buy a new computer. He thinks he will have enough money next month.
+    comienzo: If Tom
+    palabraClave: IF
+    respuestasModelo:
+      - If Tom has enough money next month, he will buy a new computer.
+      - If Tom has enough money next month, he'll buy a new computer.
+      - If Tom has enough money next month, he will be able to buy a new computer.
+    nota: "Es una posibilidad real a futuro, first conditional (if + presente, will + verbo)."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-006
+    etiqueta: Examen
+    oracion: He never has any money because he spends too much.
+    comienzo: If he
+    palabraClave: IF
+    respuestasModelo:
+      - If he didn't spend so much, he would have some money.
+      - If he didn't spend so much, he would have more money.
+      - If he didn't spend too much, he would have some money.
+      - If he didn't spend too much, he would have more money.
+      - If he didn't spend so much, he would have money.
+    nota: "Second conditional: la causa afirmativa pasa a negativa en la clausula if."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-007
+    etiqueta: Examen
+    oracion: He always misses the bus because he constantly oversleeps.
+    comienzo: If he
+    palabraClave: IF
+    respuestasModelo:
+      - If he didn't constantly oversleep, he wouldn't miss the bus.
+      - If he didn't constantly oversleep, he wouldn't always miss the bus.
+      - If he didn't oversleep so often, he wouldn't miss the bus.
+    nota: "Second conditional: ambos verbos se invierten (afirmativo a negativo y al reves)."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-008
+    etiqueta: Examen
+    oracion: Jack works very hard. He has no time to spend with his family.
+    comienzo: If Jack
+    palabraClave: IF
+    respuestasModelo:
+      - If Jack didn't work so hard, he would have time to spend with his family.
+      - If Jack didn't work very hard, he would have time to spend with his family.
+      - If Jack didn't work so hard, he could spend time with his family.
+      - If Jack didn't work so hard, he would have some time to spend with his family.
+    nota: "Second conditional. Has no time pasa a would have time (no doble negacion)."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-009
+    etiqueta: Examen
+    oracion: They lose all the matches because they aren't motivated.
+    comienzo: If they
+    palabraClave: IF
+    respuestasModelo:
+      - If they were motivated, they wouldn't lose all the matches.
+      - If they were motivated, they would not lose all the matches.
+      - If they were motivated, they wouldn't lose every match.
+    nota: "Second conditional. Con they el verbo to be va en were."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-010
+    etiqueta: Examen
+    oracion: John would like to sleep more but he works too hard.
+    comienzo: If John
+    palabraClave: IF
+    respuestasModelo:
+      - If John didn't work so hard, he would sleep more.
+      - If John didn't work too hard, he would sleep more.
+      - If John didn't work so hard, he could sleep more.
+      - If John didn't work too hard, he could sleep more.
+      - If John didn't work so hard, he would be able to sleep more.
+    nota: "Second conditional: la clausula if va en past simple."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-011
+    etiqueta: Examen
+    oracion: She wants to get a pet but her parents don't like them.
+    comienzo: If her parents
+    palabraClave: IF
+    respuestasModelo:
+      - If her parents liked pets, she would get a pet.
+      - If her parents liked them, she would get a pet.
+      - If her parents liked pets, she could get a pet.
+      - If her parents liked them, she could get a pet.
+    nota: "Second conditional: don't like pasa a liked."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-012
+    etiqueta: Examen
+    oracion: The Joneses play loud music. They don't get on well with their next-door neighbour.
+    comienzo: If the Joneses
+    palabraClave: IF
+    respuestasModelo:
+      - If the Joneses didn't play loud music, they would get on well with their next-door neighbour.
+      - If the Joneses didn't play loud music, they would get on better with their next-door neighbour.
+    nota: "Second conditional. Los dos verbos se invierten, sin will."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-013
+    oracion: I don't have a car, so I take the bus to work.
+    comienzo: If I
+    palabraClave: IF
+    respuestasModelo:
+      - If I had a car, I wouldn't take the bus to work.
+      - If I had a car, I would drive to work.
+      - If I had a car, I wouldn't have to take the bus to work.
+      - If I had a car, I wouldn't take the bus.
+    nota: "Second conditional: if + past simple, would + verbo."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-014
+    oracion: Carlos can't buy that guitar because it's too expensive.
+    comienzo: If that guitar
+    palabraClave: IF
+    respuestasModelo:
+      - If that guitar weren't so expensive, Carlos could buy it.
+      - If that guitar wasn't so expensive, Carlos could buy it.
+      - If that guitar weren't so expensive, Carlos would buy it.
+      - If that guitar wasn't so expensive, Carlos would buy it.
+      - If that guitar weren't too expensive, Carlos could buy it.
+      - If that guitar wasn't too expensive, Carlos could buy it.
+      - If that guitar weren't too expensive, Carlos would buy it.
+      - If that guitar wasn't too expensive, Carlos would buy it.
+    nota: "Second conditional. Con it se usa weren't (o wasn't)."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-015
+    oracion: We don't go to the beach very often because it's far from our house.
+    comienzo: If the beach
+    palabraClave: IF
+    respuestasModelo:
+      - If the beach weren't so far from our house, we would go more often.
+      - If the beach wasn't so far from our house, we would go more often.
+      - If the beach weren't so far from our house, we would go to the beach more often.
+      - If the beach wasn't so far from our house, we would go to the beach more often.
+      - If the beach weren't so far from our house, we would go there more often.
+      - If the beach wasn't so far from our house, we would go there more often.
+      - If the beach were closer to our house, we would go more often.
+      - If the beach was closer to our house, we would go more often.
+    nota: "Second conditional con to be: weren't (o wasn't)."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-016
+    oracion: I'm not good at maths, so I don't help my brother with his homework.
+    comienzo: If I
+    palabraClave: IF
+    respuestasModelo:
+      - If I were good at maths, I would help my brother with his homework.
+      - If I was good at maths, I would help my brother with his homework.
+      - If I were good at maths, I could help my brother with his homework.
+      - If I was good at maths, I could help my brother with his homework.
+    nota: "Second conditional: I were (o I was) good at maths."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-017
+    oracion: Ana doesn't sleep well because she drinks coffee at night.
+    comienzo: If Ana
+    palabraClave: IF
+    respuestasModelo:
+      - If Ana didn't drink coffee at night, she would sleep well.
+      - If Ana didn't drink coffee at night, she would sleep better.
+    nota: "Second conditional."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-018
+    oracion: I live far from my school, so I get up very early.
+    comienzo: If I
+    palabraClave: IF
+    respuestasModelo:
+      - If I didn't live far from my school, I wouldn't get up so early.
+      - If I didn't live so far from my school, I wouldn't get up so early.
+      - If I didn't live far from my school, I wouldn't get up very early.
+      - If I lived closer to my school, I wouldn't get up so early.
+      - If I lived closer to my school, I wouldn't get up very early.
+    nota: "Second conditional: los dos verbos se invierten."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-019
+    oracion: Martin doesn't know the answer, so he can't help us.
+    comienzo: If Martin
+    palabraClave: IF
+    respuestasModelo:
+      - If Martin knew the answer, he could help us.
+      - If Martin knew the answer, he would help us.
+      - If Martin knew the answer, he would be able to help us.
+    nota: "Second conditional: don't know pasa a knew."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-020
+    oracion: Study hard or you will fail the test.
+    comienzo: If you
+    palabraClave: IF
+    respuestasModelo:
+      - If you don't study hard, you will fail the test.
+      - If you don't study hard, you'll fail the test.
+    nota: "First conditional: if + presente simple, will + verbo."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-021
+    oracion: Maybe it will rain tomorrow, and then we will stay at home.
+    comienzo: If it
+    palabraClave: IF
+    respuestasModelo:
+      - If it rains tomorrow, we will stay at home.
+      - If it rains tomorrow, we'll stay at home.
+      - If it rains tomorrow, we will stay home.
+      - If it rains tomorrow, we'll stay home.
+    nota: "First conditional: despues de if va presente (rains), nunca will."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-022
+    oracion: Water boils when it reaches 100 degrees.
+    comienzo: If water
+    palabraClave: IF
+    respuestasModelo:
+      - If water reaches 100 degrees, it boils.
+      - If water reaches 100 degrees Celsius, it boils.
+    nota: "Es una verdad general, zero conditional (if + presente, presente)."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-023
+    oracion: Call me tonight and I will tell you the news.
+    comienzo: If you
+    palabraClave: IF
+    respuestasModelo:
+      - If you call me tonight, I will tell you the news.
+      - If you call me tonight, I'll tell you the news.
+    nota: "First conditional."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-024
+    oracion: I didn't study, so I failed the exam.
+    comienzo: If I
+    palabraClave: IF
+    respuestasModelo:
+      - If I had studied, I wouldn't have failed the exam.
+      - If I had studied, I would have passed the exam.
+      - If I had studied, I would not have failed the exam.
+    nota: "Pasado irreal, third conditional (if + past perfect, would have + participio)."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-025
+    oracion: We missed the train because we left home late.
+    comienzo: If we
+    palabraClave: IF
+    respuestasModelo:
+      - If we hadn't left home late, we wouldn't have missed the train.
+      - If we hadn't left home late, we would have caught the train.
+      - If we hadn't left home so late, we wouldn't have missed the train.
+      - If we hadn't left home so late, we would have caught the train.
+    nota: "Third conditional: if + past perfect, would have + participio."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-026
+    oracion: Lucia doesn't call her grandmother very often because she is always busy.
+    comienzo: If Lucia
+    palabraClave: IF
+    respuestasModelo:
+      - If Lucia weren't always busy, she would call her grandmother more often.
+      - If Lucia wasn't always busy, she would call her grandmother more often.
+    nota: "Second conditional con to be: weren't (o wasn't). Doesn't call very often pasa a would call more often."

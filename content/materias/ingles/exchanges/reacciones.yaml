@@ -1,0 +1,131 @@
+tema: exchanges-reacciones
+ejercicios:
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-001
+    etiqueta: Examen
+    enunciado: "A: I've just been promoted. B: ___"
+    opciones: ["How fantastic!", "Never mind.", "What a pity!"]
+    correcta: 0
+    explicacion: "Un ascenso es una buena noticia, se reacciona con How fantastic!"
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-002
+    etiqueta: Examen
+    enunciado: "A: I'm not going to arrive in time. B: ___"
+    opciones: ["How fantastic!", "Yes, great idea!", "Never mind."]
+    correcta: 2
+    explicacion: "Never mind = no importa, para restarle importancia a un problema."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-003
+    etiqueta: Examen
+    enunciado: "A: Did you like the conference? B: ___"
+    opciones: ["It won't happen again.", "Not really. It was too long.", "What a pity!"]
+    correcta: 1
+    explicacion: "Es una pregunta sobre tu opinion; Not really es una respuesta negativa suave."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-004
+    etiqueta: Examen
+    enunciado: "A: It's the third time you've been late! B: ___"
+    opciones: ["Never mind.", "How fantastic!", "It won't happen again."]
+    correcta: 2
+    explicacion: "Ante un reproche, el que llego tarde promete que no se repetira."
+    nota: "En el examen decia you are late; lo natural es you've been late (present perfect con the third time)."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-005
+    etiqueta: Examen
+    enunciado: "A: I have won a trip to the Caribbean! B: ___"
+    opciones: ["Never mind.", "I don't believe it! How fantastic!", "It won't happen again."]
+    correcta: 1
+    explicacion: "Noticia sorprendente y buena: I don't believe it! How fantastic!"
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-006
+    etiqueta: Examen
+    enunciado: "A: Sorry, I have forgotten to bring the wine. B: ___"
+    opciones: ["How fantastic!", "Yes, I did.", "Never mind."]
+    correcta: 2
+    explicacion: "Ante una disculpa por algo menor se responde Never mind."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-007
+    etiqueta: Examen
+    enunciado: "A: I've had an interview with the president. B: ___"
+    opciones: ["Not at all!", "You are kidding! When was it?", "Yes, I did."]
+    correcta: 1
+    explicacion: "Reaccion de sorpresa a una noticia inesperada: You are kidding!"
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-008
+    etiqueta: Examen
+    enunciado: "A: Sorry! I haven't bought you a present! B: ___"
+    opciones: ["Not really.", "Never mind.", "How fantastic!"]
+    correcta: 1
+    explicacion: "Never mind responde a una disculpa."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-009
+    enunciado: "A: I've lost my phone. B: ___"
+    opciones: ["How fantastic!", "That's great news!", "Oh no! Where did you leave it?"]
+    correcta: 2
+    explicacion: "Perder el telefono es una mala noticia: Oh no!"
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-010
+    enunciado: "A: Dave's got a new car. B: ___"
+    opciones: ["Never mind.", "Really? What kind?", "What a pity!"]
+    correcta: 1
+    explicacion: "Really? muestra interes ante una noticia."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-011
+    enunciado: "A: We're getting married! B: ___"
+    opciones: ["That's great news! Congratulations!", "What a pity!", "Never mind."]
+    correcta: 0
+    explicacion: "Casarse es una buena noticia."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-012
+    enunciado: "A: I didn't get the job. B: ___"
+    opciones: ["That's great news!", "What a pity! You'll find another one.", "Not really."]
+    correcta: 1
+    explicacion: "Para una mala noticia se usa What a pity!"
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-013
+    enunciado: "A: I'm going travelling around Asia for a year! B: ___"
+    opciones: ["What a pity!", "Never mind.", "How fantastic! Lucky you."]
+    correcta: 2
+    explicacion: "Es una noticia buena y emocionante."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-014
+    enunciado: "A: Guess what? I've left my wallet at home again! B: ___"
+    opciones: ["I don't believe it!", "How fantastic!", "That's great news!"]
+    correcta: 0
+    explicacion: "I don't believe it! expresa sorpresa y fastidio ante una mala noticia."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-015
+    enunciado: "A: Sorry for shouting at you yesterday. I was tired. B: ___"
+    opciones: ["That's OK. Don't worry about it.", "How fantastic!", "It won't happen again."]
+    correcta: 0
+    explicacion: "Se acepta la disculpa restandole importancia."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-016
+    enunciado: "A: I've got a dentist appointment at five, so I can't come to the cinema. B: ___"
+    opciones: ["How fantastic!", "What a pity!", "Yes, great idea!"]
+    correcta: 1
+    explicacion: "What a pity! expresa lastima por un plan que se cae."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-017
+    enunciado: "A: I think classical music is great for a romantic meal. B: ___"
+    opciones: ["I agree. It's really relaxing.", "I don't agree. It's really relaxing.", "To be honest, I haven't asked her."]
+    correcta: 0
+    explicacion: "I agree + una razon coherente. La segunda opcion se contradice."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-018
+    enunciado: "A: What do you think of heavy metal? B: ___"
+    opciones: ["Not at all, go ahead.", "Personally, I think it's a bit loud.", "It won't happen again."]
+    correcta: 1
+    explicacion: "Para dar una opinion: Personally, I think..."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-019
+    enunciado: "A: I've heard that footballers make a lot of money. B: ___"
+    opciones: ["Yes, great idea!", "I don't think that's right. Only a few of them earn a lot.", "I'm sorry, it won't happen again."]
+    correcta: 1
+    explicacion: "Para expresar desacuerdo: I don't think that's right."
+  - tipo: opcion-multiple
+    id: exchanges-reacciones-020
+    enunciado: "A: I won the lottery yesterday! B: ___"
+    opciones: ["Never mind.", "It won't happen again.", "No way! Are you serious?"]
+    correcta: 2
+    explicacion: "No way! tambien expresa incredulidad ante una noticia sorprendente."

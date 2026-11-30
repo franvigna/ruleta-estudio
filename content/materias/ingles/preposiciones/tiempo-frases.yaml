@@ -1,0 +1,140 @@
+tema: preposiciones-tiempo-frases
+ejercicios:
+  - tipo: completar
+    id: preposiciones-tiempo-frases-001
+    etiqueta: Examen
+    consigna: Complete with for, since, yet or another word.
+    texto: He has been working here ___ 4 years.
+    huecos:
+      - respuestas: [for]
+    nota: "for + periodo de tiempo; since + punto de partida."
+  - tipo: completar
+    id: preposiciones-tiempo-frases-002
+    etiqueta: Examen
+    consigna: Complete with for, since, yet or another word.
+    texto: I haven't been to the cinema ___ ages.
+    huecos:
+      - respuestas: [for, in]
+    nota: "for ages = por mucho tiempo (en negativas tambien in ages). Error frecuente: during."
+  - tipo: completar
+    id: preposiciones-tiempo-frases-003
+    etiqueta: Examen
+    consigna: Complete with for, since, yet or another word.
+    texto: Bella hasn't finished the test ___.
+    huecos:
+      - respuestas: [yet]
+  - tipo: completar
+    id: preposiciones-tiempo-frases-004
+    etiqueta: Examen
+    consigna: Complete with for, since, yet or another word.
+    texto: Richard has known Kim ___ ages.
+    huecos:
+      - respuestas: [for]
+  - tipo: completar
+    id: preposiciones-tiempo-frases-005
+    etiqueta: Examen
+    consigna: Complete with for, since, yet or another word.
+    texto: I haven't heard from him ___ last Christmas.
+    huecos:
+      - respuestas: [since]
+  - tipo: completar
+    id: preposiciones-tiempo-frases-006
+    consigna: Complete with for, since, yet or another word.
+    texto: Lucas has lived in Rosario ___ 2018.
+    huecos:
+      - respuestas: [since]
+  - tipo: completar
+    id: preposiciones-tiempo-frases-007
+    consigna: Complete with for, since, yet or another word.
+    texto: We've been waiting for the bus ___ twenty minutes.
+    huecos:
+      - respuestas: [for]
+  - tipo: completar
+    id: preposiciones-tiempo-frases-008
+    consigna: Complete with for, since, yet or another word.
+    texto: I haven't seen Ana ___ Monday.
+    huecos:
+      - respuestas: [since]
+  - tipo: completar
+    id: preposiciones-tiempo-frases-009
+    consigna: Complete with for, since, ago or another word.
+    texto: She started working here three years ___.
+    huecos:
+      - respuestas: [ago]
+    nota: "ago va despues del periodo y se usa con pasado simple."
+  - tipo: completar
+    id: preposiciones-tiempo-frases-010
+    consigna: Complete with for, during, since or another word.
+    texto: My phone rang ___ the film, so I turned it off.
+    huecos:
+      - respuestas: [during]
+    nota: "during + sustantivo (un evento) = mientras dura."
+  - tipo: completar
+    id: preposiciones-tiempo-frases-011
+    consigna: Complete with for, since, yet or another word.
+    texto: I haven't finished my homework ___.
+    huecos:
+      - respuestas: [yet]
+  - tipo: completar
+    id: preposiciones-tiempo-frases-012
+    consigna: Complete with an adverb.
+    texto: "A: Shall we order the pizza? B: No, I've ___ ordered it. It's coming!"
+    huecos:
+      - respuestas: [already, just]
+  - tipo: completar
+    id: preposiciones-tiempo-frases-013
+    consigna: Complete with in, on or at.
+    texto: The film starts ___ 9 pm.
+    huecos:
+      - respuestas: [at]
+  - tipo: completar
+    id: preposiciones-tiempo-frases-014
+    consigna: Complete with in, on or at.
+    texto: My birthday is ___ 14 March.
+    huecos:
+      - respuestas: [on]
+  - tipo: completar
+    id: preposiciones-tiempo-frases-015
+    consigna: Complete with in, on or at.
+    texto: We usually go to the beach ___ January.
+    huecos:
+      - respuestas: [in]
+  - tipo: completar
+    id: preposiciones-tiempo-frases-016
+    consigna: Complete with in, on or at.
+    texto: We always eat something after work ___ Fridays.
+    huecos:
+      - respuestas: [on]
+    nota: "on + dia de la semana (error corregido en un writing)."
+  - tipo: completar
+    id: preposiciones-tiempo-frases-017
+    consigna: Complete with in, on or at.
+    texto: I never have breakfast ___ the morning. I'm not hungry.
+    huecos:
+      - respuestas: [in]
+  - tipo: completar
+    id: preposiciones-tiempo-frases-018
+    consigna: Complete with a preposition.
+    texto: He's trying to cut down ___ sugar.
+    huecos:
+      - respuestas: [on]
+    nota: "cut down on (no cut down of / cut down in)."
+  - tipo: completar
+    id: preposiciones-tiempo-frases-019
+    consigna: Complete with a preposition.
+    texto: Do you get on ___ your new classmates?
+    huecos:
+      - respuestas: [with]
+  - tipo: completar
+    id: preposiciones-tiempo-frases-020
+    consigna: Complete with a preposition.
+    texto: I look forward ___ hearing from you.
+    huecos:
+      - respuestas: [to]
+    nota: "look forward to + -ing (cierre de cartas y emails)."
+  - tipo: completar
+    id: preposiciones-tiempo-frases-021
+    consigna: Complete with until, before or after.
+    texto: I'm staying at home ___ I finish my homework. Then I'm going out.
+    huecos:
+      - respuestas: [until, till]

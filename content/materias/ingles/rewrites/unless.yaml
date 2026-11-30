@@ -1,0 +1,168 @@
+tema: rewrites-unless
+ejercicios:
+  - tipo: reescribir
+    id: rewrites-unless-001
+    etiqueta: Examen
+    oracion: I will not go to the club if you don't come with me.
+    comienzo: I will not go to the club
+    palabraClave: UNLESS
+    respuestasModelo:
+      - I will not go to the club unless you come with me.
+      - I won't go to the club unless you come with me.
+    nota: "unless ya es negativo (= if not): el verbo que sigue va en afirmativo."
+
+  - tipo: reescribir
+    id: rewrites-unless-002
+    etiqueta: Examen
+    oracion: If Caroline finishes the report early, she will be able to leave early.
+    comienzo: Unless Caroline
+    palabraClave: UNLESS
+    respuestasModelo:
+      - Unless Caroline finishes the report early, she won't be able to leave early.
+      - Unless Caroline finishes the report early, she will not be able to leave early.
+    nota: "Con unless, la principal pasa a negativa y la clausula unless va afirmativa."
+
+  - tipo: reescribir
+    id: rewrites-unless-003
+    etiqueta: Examen
+    oracion: If my best friend gets that job, he will buy a larger house.
+    comienzo: Unless my best friend
+    palabraClave: UNLESS
+    respuestasModelo:
+      - Unless my best friend gets that job, he won't buy a larger house.
+      - Unless my best friend gets that job, he will not buy a larger house.
+    nota: "Con unless, la principal pasa a negativa."
+
+  - tipo: reescribir
+    id: rewrites-unless-004
+    etiqueta: Examen
+    oracion: We will miss the bus if we don't hurry to the bus stop.
+    comienzo: We will miss the bus
+    palabraClave: UNLESS
+    respuestasModelo:
+      - We will miss the bus unless we hurry to the bus stop.
+      - We'll miss the bus unless we hurry to the bus stop.
+    nota: "unless + afirmativo (no unless we don't hurry)."
+
+  - tipo: reescribir
+    id: rewrites-unless-005
+    oracion: You can't enter the museum if you don't have a ticket.
+    comienzo: You can't enter the museum
+    palabraClave: UNLESS
+    respuestasModelo:
+      - You can't enter the museum unless you have a ticket.
+      - You cannot enter the museum unless you have a ticket.
+    nota: "unless + afirmativo."
+
+  - tipo: reescribir
+    id: rewrites-unless-006
+    oracion: If you don't leave now, you will be late for school.
+    comienzo: Unless you
+    palabraClave: UNLESS
+    respuestasModelo:
+      - Unless you leave now, you will be late for school.
+      - Unless you leave now, you'll be late for school.
+    nota: "Aca la principal se mantiene afirmativa: el if era negativo."
+
+  - tipo: reescribir
+    id: rewrites-unless-007
+    oracion: Sofia won't come to the party if you don't invite her.
+    comienzo: Sofia won't come to the party
+    palabraClave: UNLESS
+    respuestasModelo:
+      - Sofia won't come to the party unless you invite her.
+      - Sofia will not come to the party unless you invite her.
+    nota: "unless + afirmativo."
+
+  - tipo: reescribir
+    id: rewrites-unless-008
+    oracion: If it doesn't stop raining, we won't play football.
+    comienzo: Unless it
+    palabraClave: UNLESS
+    respuestasModelo:
+      - Unless it stops raining, we won't play football.
+      - Unless it stops raining, we will not play football.
+    nota: "Despues de unless va presente afirmativo (stops raining)."
+
+  - tipo: reescribir
+    id: rewrites-unless-009
+    oracion: The plants will die if you don't water them.
+    comienzo: The plants will die
+    palabraClave: UNLESS
+    respuestasModelo:
+      - The plants will die unless you water them.
+    nota: "unless + afirmativo."
+
+  - tipo: reescribir
+    id: rewrites-unless-010
+    oracion: If she doesn't apologize, I won't speak to her again.
+    comienzo: Unless she
+    palabraClave: UNLESS
+    respuestasModelo:
+      - Unless she apologizes, I won't speak to her again.
+      - Unless she apologises, I won't speak to her again.
+      - Unless she apologizes, I will not speak to her again.
+      - Unless she apologises, I will not speak to her again.
+    nota: "Despues de unless va presente afirmativo (apologizes)."
+
+  - tipo: reescribir
+    id: rewrites-unless-011
+    oracion: He won't pass the driving test if he doesn't practise more.
+    comienzo: He won't pass the driving test
+    palabraClave: UNLESS
+    respuestasModelo:
+      - He won't pass the driving test unless he practises more.
+      - He won't pass the driving test unless he practices more.
+      - He will not pass the driving test unless he practises more.
+      - He will not pass the driving test unless he practices more.
+    nota: "unless + afirmativo (practises)."
+
+  - tipo: reescribir
+    id: rewrites-unless-012
+    oracion: If the weather doesn't improve, the match will be cancelled.
+    comienzo: Unless the weather
+    palabraClave: UNLESS
+    respuestasModelo:
+      - Unless the weather improves, the match will be cancelled.
+      - Unless the weather improves, the match will be canceled.
+    nota: "Despues de unless va presente afirmativo (improves)."
+
+  - tipo: reescribir
+    id: rewrites-unless-013
+    oracion: Your phone won't work if you don't charge it.
+    comienzo: Your phone won't work
+    palabraClave: UNLESS
+    respuestasModelo:
+      - Your phone won't work unless you charge it.
+      - Your phone will not work unless you charge it.
+    nota: "unless + afirmativo."
+
+  - tipo: reescribir
+    id: rewrites-unless-014
+    oracion: If you don't eat breakfast, you'll feel tired all morning.
+    comienzo: Unless you
+    palabraClave: UNLESS
+    respuestasModelo:
+      - Unless you eat breakfast, you'll feel tired all morning.
+      - Unless you eat breakfast, you will feel tired all morning.
+    nota: "La principal queda igual (afirmativa); solo cambia el if negativo."
+
+  - tipo: reescribir
+    id: rewrites-unless-015
+    oracion: Lucas will not get the job if he doesn't speak good English.
+    comienzo: Lucas will not get the job
+    palabraClave: UNLESS
+    respuestasModelo:
+      - Lucas will not get the job unless he speaks good English.
+      - Lucas won't get the job unless he speaks good English.
+    nota: "unless + afirmativo (speaks)."
+
+  - tipo: reescribir
+    id: rewrites-unless-016
+    oracion: If I don't hear from you, I'll call you at six.
+    comienzo: Unless I
+    palabraClave: UNLESS
+    respuestasModelo:
+      - Unless I hear from you, I'll call you at six.
+      - Unless I hear from you, I will call you at six.
+    nota: "La principal se mantiene afirmativa."

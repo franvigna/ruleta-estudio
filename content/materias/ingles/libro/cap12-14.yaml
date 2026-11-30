@@ -1,0 +1,85 @@
+tema: libro-cap12-14
+ejercicios:
+  - tipo: comprension
+    id: libro-cap12-14-001
+    fuente: Chapter 12 - Atlantic City
+    pregunta: What does Nat see when he stops by Bellevue Hospital at sunrise, and what does the nurse tell him?
+    respuestaModelo: He sees Annie and Jackie asleep, with Jackie sitting by the bed and Annie's hand in his. The nurse says Jackie hasn't left her, and that there is nothing more they can do and Annie could die that day or the next.
+  - tipo: comprension
+    id: libro-cap12-14-002
+    fuente: Chapter 12 - Atlantic City
+    pregunta: What is the result of Mrs Whittaker's autopsy, and why is it a problem for Nat?
+    respuestaModelo: The police say she died of a heart attack, and the drug tests are not ready yet. If the drug level is normal, Nat cannot show that Martha murdered her, unless Martha admits it.
+  - tipo: comprension
+    id: libro-cap12-14-003
+    fuente: Chapter 12 - Atlantic City
+    pregunta: How do Nat and Joe find Martha in Atlantic City?
+    respuestaModelo: They look inside the casinos one after another and find her at the roulette tables of the Golden Palace, after visiting five others. She is sitting between two old ladies with piles of casino chips, betting on 7, 14, 21 and 28.
+  - tipo: comprension
+    id: libro-cap12-14-004
+    fuente: Chapter 12 - Atlantic City
+    pregunta: How does Nat get Martha to confess to the murder?
+    respuestaModelo: He pushes her chips onto the floor, and when a man from the casino comes, Nat shows his license and says in front of everyone that she is using stolen money and murdered her employer, and that he knows about the money and the pills, just like in her detective book. Martha says "Aren't you the clever one!" and admits everything in front of the whole table.
+  - tipo: comprension
+    id: libro-cap12-14-005
+    fuente: Chapter 12 - Atlantic City
+    pregunta: According to Martha, how did she kill Mrs Whittaker and why?
+    respuestaModelo: She put a couple of extra sleeping pills in Mrs Whittaker's hot chocolate, then put a pillow over her head. She says it was Mrs Whittaker's own fault because she left her out of the will.
+    fragmento: "It was her own fault. She left me out of the will!"
+  - tipo: comprension
+    id: libro-cap12-14-006
+    fuente: Chapter 12 - Atlantic City
+    pregunta: How does Martha behave when the police take her away? What does this show about her?
+    respuestaModelo: She is not sorry at all and seems to be enjoying it, and she asks the lieutenant if he is going to lock her up in a cell. (Opinion) It shows that she is cold and does not feel guilty, and that she likes playing a part as if she were in one of her stories.
+  - tipo: comprension
+    id: libro-cap12-14-007
+    fuente: Chapter 12 - Atlantic City
+    pregunta: What happens to Annie at the hospital, and how does Nat react?
+    respuestaModelo: Annie dies in the early morning, soon after 2:30 AM, with Jackie holding her hand, after Nat and Joe have waited at the hospital all night. Nat has tears in his eyes, though he says he got something in his eye, and he says he will miss the morning chats with Annie at Grand Central.
+  - tipo: comprension
+    id: libro-cap12-14-008
+    fuente: Chapter 13 - Rain
+    pregunta: Why does Captain Oldenberg come to Nat's office, and what do the police offer Jackie?
+    respuestaModelo: Oldenberg wants Jackie's help to put Wiseman in jail, and he asks Nat to set up a meeting because Jackie trusts him. In return, the police promise Jackie a new life with a clean record.
+  - tipo: comprension
+    id: libro-cap12-14-009
+    fuente: Chapter 13 - Rain
+    pregunta: Why do the police think Martha will probably be tried for stealing and not for murder?
+    respuestaModelo: There is no problem proving she stole the money, because the checkbook and credit cards were in her handbag. But the autopsy and drug test don't prove murder, so it is still a natural death, and Martha seems to live in a dream world of detective stories, so nobody can tell if she is telling the truth.
+  - tipo: comprension
+    id: libro-cap12-14-010
+    fuente: Chapter 13 - Rain
+    pregunta: When the air conditioning is finally installed, Nat says "What's this? Siberia?" What does he mean?
+    respuestaModelo: He means that the office is freezing cold, because the new air conditioning is working too well. Siberia is a very cold place.
+    fragmento: "As I stepped inside the office at East 43rd Street, I could feel ice in the air."
+  - tipo: comprension
+    id: libro-cap12-14-011
+    fuente: Chapter 13 - Rain
+    pregunta: What happens at Wilma's office about the money Mrs Whittaker left Nat, and about his fee?
+    respuestaModelo: Nat signs papers so that everything Mrs Whittaker left him goes to Charlie Whittaker and his sister Betty Osborne in equal shares. Wilma also gives Nat an envelope full of money from Charlie for his fee, and it is more than enough.
+  - tipo: comprension
+    id: libro-cap12-14-012
+    fuente: Chapter 13 - Rain
+    pregunta: What is inside Annie's metal box, and what does it show about Jackie's father?
+    respuestaModelo: There is a letter from Annie to Jackie, a note, stock certificates and old family photographs. The note and the stock certificates are from Tom Whittaker, so Tom was Jackie's father and Charlie and Betty are Jackie's half-brother and half-sister.
+  - tipo: comprension
+    id: libro-cap12-14-013
+    fuente: Chapter 13 - Rain
+    pregunta: What extra part did Annie add to her will, and what does Jackie decide after looking through the box?
+    respuestaModelo: If Jackie had not come, the money from the sale of the stock would have gone to help homeless women. Jackie decides to find out the value of the stock to pay the hospital bills and Nat, to meet his half-brother and half-sister, and to help Oldenberg against Wiseman to make a clean break from his past.
+  - tipo: comprension
+    id: libro-cap12-14-014
+    fuente: Chapter 14 - The Annie Clayton Center
+    pregunta: What does Martha say in her letter from prison?
+    respuestaModelo: She says she has had more fun in the last two months than in the last twenty years, that she likes jail because everyone looks after her, and that she gets along well with her cellmate, who is in prison for murder.
+  - tipo: comprension
+    id: libro-cap12-14-015
+    fuente: Chapter 14 - The Annie Clayton Center
+    pregunta: What is the Annie Clayton Center, and why did Jackie, Charlie and Betty create it?
+    respuestaModelo: It is a building on 125th Street in Harlem with comfortable rooms for homeless women of any color or religion. It is in memory of their mothers. After Jackie met Ellie and Leona, his mother's old friends, he had the idea of using her money to help people like them; he talked it over with Charlie and Betty, and they put their money together.
+  - tipo: comprension
+    id: libro-cap12-14-016
+    fuente: Chapter 14 - The Annie Clayton Center
+    pregunta: Why does Nat still have "mixed feelings" at the end? Do you agree with him?
+    respuestaModelo: He thinks the Center is the best thing he has seen in the city, but Annie lived on the streets when she had enough money for a place to live, so she suffered when she didn't have to. (Opinion) I agree, because the Center helps others, but it is sad that Annie never enjoyed what she had.
+    fragmento: "If only she'd known the value of that stock. She could have enjoyed life before death."

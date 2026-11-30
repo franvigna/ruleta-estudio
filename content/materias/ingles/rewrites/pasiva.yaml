@@ -1,0 +1,223 @@
+tema: rewrites-pasiva
+ejercicios:
+  - tipo: reescribir
+    id: rewrites-pasiva-001
+    etiqueta: Examen
+    oracion: They are repairing the streets in the city centre.
+    comienzo: The streets
+    palabraClave: BEING
+    respuestasModelo:
+      - The streets in the city centre are being repaired.
+      - In the city centre the streets are being repaired.
+    nota: Pasiva continua presente, is / are being + participio.
+  - tipo: reescribir
+    id: rewrites-pasiva-002
+    etiqueta: Examen
+    oracion: An excellent technician repaired my laptop yesterday.
+    comienzo: My laptop
+    palabraClave: BY
+    respuestasModelo:
+      - My laptop was repaired by an excellent technician yesterday.
+      - My laptop was repaired yesterday by an excellent technician.
+      - Yesterday my laptop was repaired by an excellent technician.
+  - tipo: reescribir
+    id: rewrites-pasiva-003
+    etiqueta: Examen
+    oracion: They are shooting the film in Patagonia.
+    comienzo: The film
+    palabraClave: SHOT
+    respuestasModelo:
+      - The film is being shot in Patagonia.
+      - In Patagonia the film is being shot.
+    nota: Pasiva continua; shoot - shot - shot. Patagonia va sin the (el examen decia "the Patagonia").
+  - tipo: reescribir
+    id: rewrites-pasiva-004
+    etiqueta: Examen
+    oracion: Brazil has won the FIFA World Cup five times.
+    comienzo: The FIFA World Cup
+    palabraClave: BY
+    respuestasModelo:
+      - The FIFA World Cup has been won five times by Brazil.
+      - The FIFA World Cup has been won by Brazil five times.
+    nota: Present perfect pasivo, has / have been + participio.
+  - tipo: reescribir
+    id: rewrites-pasiva-005
+    etiqueta: Examen
+    oracion: I'm staying in a hotel because they're redecorating my house.
+    comienzo: I'm staying in a hotel because
+    palabraClave: REDECORATED
+    respuestasModelo:
+      - I'm staying in a hotel because my house is being redecorated.
+      - My house is being redecorated, so I'm staying in a hotel.
+      - My house is being redecorated so I'm staying in a hotel.
+    nota: Se pasa a continua pasiva; el agente (they) no hace falta.
+  - tipo: reescribir
+    id: rewrites-pasiva-006
+    etiqueta: Examen
+    oracion: A crazy man killed the whole family.
+    comienzo: The whole family
+    palabraClave: BY
+    respuestasModelo:
+      - The whole family was killed by a crazy man.
+  - tipo: reescribir
+    id: rewrites-pasiva-007
+    etiqueta: Examen
+    oracion: Our company employs the best engineers.
+    comienzo: The best engineers
+    palabraClave: BY
+    respuestasModelo:
+      - The best engineers are employed by our company.
+    nota: Sujeto plural, entonces are.
+  - tipo: reescribir
+    id: rewrites-pasiva-008
+    etiqueta: Examen
+    oracion: They are building a new shopping centre in my area.
+    comienzo: A new shopping centre
+    palabraClave: IS
+    respuestasModelo:
+      - A new shopping centre is being built in my area.
+      - In my area a new shopping centre is being built.
+  - tipo: reescribir
+    id: rewrites-pasiva-009
+    etiqueta: Examen
+    oracion: My parents are painting the new house tomorrow.
+    comienzo: The new house
+    palabraClave: IS
+    respuestasModelo:
+      - The new house is being painted tomorrow.
+      - The new house is being painted by my parents tomorrow.
+      - The new house is being painted tomorrow by my parents.
+      - Tomorrow the new house is being painted by my parents.
+    nota: El presente continuo (aunque hable de futuro) se pasa a is being.
+  - tipo: reescribir
+    id: rewrites-pasiva-010
+    etiqueta: Mock 2017
+    oracion: Lewis Carroll wrote "Alice in Wonderland".
+    comienzo: '"Alice in Wonderland"'
+    palabraClave: BY
+    respuestasModelo:
+      - '"Alice in Wonderland" was written by Lewis Carroll.'
+    nota: El mock escribia "Lewis Carol"; el nombre correcto es Lewis Carroll.
+  - tipo: reescribir
+    id: rewrites-pasiva-011
+    oracion: They are cleaning the school gym this morning.
+    comienzo: The school gym
+    palabraClave: BEING
+    respuestasModelo:
+      - The school gym is being cleaned this morning.
+      - This morning the school gym is being cleaned.
+  - tipo: reescribir
+    id: rewrites-pasiva-012
+    oracion: The police were questioning the two men when I arrived.
+    comienzo: The two men
+    palabraClave: BEING
+    respuestasModelo:
+      - The two men were being questioned by the police when I arrived.
+      - The two men were being questioned when I arrived.
+    nota: Pasiva continua pasada, was / were being + participio.
+  - tipo: reescribir
+    id: rewrites-pasiva-013
+    oracion: Someone is following us.
+    comienzo: We are
+    palabraClave: BEING
+    respuestasModelo:
+      - We are being followed.
+      - We are being followed by someone.
+    nota: El agente indefinido (someone) se puede omitir.
+  - tipo: reescribir
+    id: rewrites-pasiva-014
+    oracion: A famous chef is cooking our dinner tonight.
+    comienzo: Our dinner
+    palabraClave: BEING
+    respuestasModelo:
+      - Our dinner is being cooked by a famous chef tonight.
+      - Our dinner is being cooked tonight by a famous chef.
+      - Tonight our dinner is being cooked by a famous chef.
+  - tipo: reescribir
+    id: rewrites-pasiva-015
+    oracion: The workers were repairing the bridge all last week.
+    comienzo: The bridge
+    palabraClave: BEING
+    respuestasModelo:
+      - The bridge was being repaired by the workers all last week.
+      - The bridge was being repaired all last week.
+      - The bridge was being repaired all last week by the workers.
+    nota: Bridge es singular, entonces was being.
+  - tipo: reescribir
+    id: rewrites-pasiva-016
+    oracion: Are they building a new metro line in Cordoba?
+    comienzo: Is a new metro line
+    palabraClave: BEING
+    respuestasModelo:
+      - Is a new metro line being built in Cordoba?
+      - Is a new metro line being built in Córdoba?
+    nota: En preguntas se invierte el auxiliar is y el sujeto.
+  - tipo: reescribir
+    id: rewrites-pasiva-017
+    oracion: Millions of tourists visit the Iguazu Falls every year.
+    comienzo: The Iguazu Falls
+    palabraClave: BY
+    respuestasModelo:
+      - The Iguazu Falls are visited by millions of tourists every year.
+      - The Iguazu Falls are visited every year by millions of tourists.
+  - tipo: reescribir
+    id: rewrites-pasiva-018
+    oracion: Mario's grandfather built this house in 1950.
+    comienzo: This house
+    palabraClave: BY
+    respuestasModelo:
+      - This house was built by Mario's grandfather in 1950.
+      - This house was built in 1950 by Mario's grandfather.
+  - tipo: reescribir
+    id: rewrites-pasiva-019
+    oracion: Somebody has stolen my bike!
+    comienzo: My bike
+    palabraClave: BEEN
+    respuestasModelo:
+      - My bike has been stolen.
+      - My bike has been stolen by somebody.
+    nota: Present perfect pasivo, has been + participio.
+  - tipo: reescribir
+    id: rewrites-pasiva-020
+    oracion: The mayor will open the new library next week.
+    comienzo: The new library
+    palabraClave: BY
+    respuestasModelo:
+      - The new library will be opened by the mayor next week.
+      - The new library will be opened next week by the mayor.
+    nota: Futuro pasivo, will be + participio.
+  - tipo: reescribir
+    id: rewrites-pasiva-021
+    oracion: You must send the form before Friday.
+    comienzo: The form
+    palabraClave: BE
+    respuestasModelo:
+      - The form must be sent before Friday.
+    nota: Modal pasivo, must be + participio.
+  - tipo: reescribir
+    id: rewrites-pasiva-022
+    oracion: They didn't invite Tomas to the wedding.
+    comienzo: Tomas
+    palabraClave: WASN'T
+    respuestasModelo:
+      - Tomas wasn't invited to the wedding.
+      - Tomas was not invited to the wedding.
+  - tipo: reescribir
+    id: rewrites-pasiva-023
+    oracion: When we arrived, someone had already eaten all the cake.
+    comienzo: When we arrived
+    palabraClave: HAD
+    respuestasModelo:
+      - When we arrived, all the cake had already been eaten.
+      - When we arrived, all the cake had been eaten.
+      - When we arrived, all the cake had already been eaten by someone.
+    nota: Past perfect pasivo, had been + participio.
+  - tipo: reescribir
+    id: rewrites-pasiva-024
+    oracion: They gave Lucia a prize for her project.
+    comienzo: Lucia was given
+    palabraClave: WAS
+    respuestasModelo:
+      - Lucia was given a prize for her project.
+      - A prize was given to Lucia for her project.
+    nota: Con verbos de dos objetos (give) la persona suele ser el sujeto de la pasiva.

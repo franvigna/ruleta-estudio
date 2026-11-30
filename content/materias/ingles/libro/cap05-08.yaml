@@ -1,0 +1,93 @@
+tema: libro-cap05-08
+ejercicios:
+  - tipo: comprension
+    id: libro-cap05-08-001
+    fuente: Chapter 5 - Inside information
+    pregunta: What did Ed Winchester find out about Tom Whittaker's career?
+    respuestaModelo: Tom Whittaker was a U.S. Air Service pilot who was shot down in France in the First World War but made it home. Afterwards he bought two ex-air service planes and flew people around the city, and in the late 1920s he started an airline with flights to Washington and Chicago. In the late 1960s he sold Whittaker Air to Pan Am.
+  - tipo: comprension
+    id: libro-cap05-08-002
+    fuente: Chapter 5 - Inside information
+    pregunta: What kind of man was Tom Whittaker, and what was his marriage like?
+    respuestaModelo: He worked hard and played hard, and he was quite a ladies' man who played around with other women even after he was married. It was not a happy marriage, and he and Mrs Whittaker probably stayed together for the children. After selling the business he spent his time on City Island, drinking and fishing, and he died in 1974.
+  - tipo: comprension
+    id: libro-cap05-08-003
+    fuente: Chapter 5 - Inside information
+    pregunta: Why does Nat show Bob the doorman a fifty-dollar bill, and what does Bob tell him?
+    respuestaModelo: Bob says he shouldn't talk about Mrs Whittaker, so Nat pays him to get him to talk. Bob says that in five years the only visitors were her son and daughter, only three or four times, and the last time was over two years ago, when they left angry and the daughter was in tears.
+  - tipo: comprension
+    id: libro-cap05-08-004
+    fuente: Chapter 6 - East Village
+    pregunta: Who does Nat call at the police to help him look for Jackie, and what do they find out?
+    respuestaModelo: He calls Captain Oldenberg, who asks Lieutenant Brandstein to do it. Brandstein finds that Jackie Clayton is not in jail anywhere in the U.S.A.
+  - tipo: comprension
+    id: libro-cap05-08-005
+    fuente: Chapter 6 - East Village
+    pregunta: In Vazac's Bar, Nat asks the bartender "Do you talk to money?" What does he mean, and what does the bartender tell him?
+    respuestaModelo: He means that he will pay the bartender for the information, since the bartender refuses to talk to cops or private eyes. The bartender says Jackie has money that doesn't come from driving a cab, because he buys what people steal, and tells Nat to try Wiseman Cabs on Avenue A.
+    fragmento: "Nice friendly place you got here. A guy could feel very welcome. Do you talk to money?"
+  - tipo: comprension
+    id: libro-cap05-08-006
+    fuente: Chapter 6 - East Village
+    pregunta: Why does Nat think there is something strange about Wiseman Cabs?
+    respuestaModelo: The man at the desk refuses to hire out a cab for the day, so it is clear they don't want customers and must be in another line of business. Wiseman also says he is looking for Jackie too, stops as if he has said too much, and angrily tells Nat to get out.
+  - tipo: comprension
+    id: libro-cap05-08-007
+    fuente: Chapter 6 - East Village
+    pregunta: How does Joe Blaney get into Mrs Whittaker's apartment?
+    respuestaModelo: He buys flowers at a friend's flower shop and writes a note saying they are from Nat Marley, then borrows the shop coat and pretends to be the delivery man. As soon as he says the flowers are from Mr Marley, Mrs Whittaker starts talking. He has coffee and cake with her, gets her talking about her family and takes Charlie's phone numbers from the address book.
+  - tipo: comprension
+    id: libro-cap05-08-008
+    fuente: Chapter 6 - East Village
+    pregunta: According to Wilma, why did Charlie Whittaker and his family stop visiting his mother?
+    respuestaModelo: It became too painful because Mrs Whittaker kept talking about her late husband as if he were a god, when in fact Tom never had time for his children and was like a stranger to them.
+  - tipo: comprension
+    id: libro-cap05-08-009
+    fuente: Chapter 7 - Developments
+    pregunta: What does Joe see while he is watching Wiseman Cabs?
+    respuestaModelo: Cab drivers keep going into the office carrying one suitcase and coming out with a different one, and driving away, without carrying any passengers. Joe takes a whole roll of photos.
+  - tipo: comprension
+    id: libro-cap05-08-010
+    fuente: Chapter 7 - Developments
+    pregunta: What does the old Daily News story show Nat about Wiseman and Jackie?
+    respuestaModelo: The headline says Ernst Weissmann and Jackie Clayton were found not guilty of buying and selling stolen property five years before. Nat compares the photos and sees that Wiseman is the same man as Weissmann, who has probably changed his name.
+  - tipo: comprension
+    id: libro-cap05-08-011
+    fuente: Chapter 7 - Developments
+    pregunta: Why does Nat finally agree to buy air conditioning for the office? How does he feel about it?
+    respuestaModelo: Stella wants it because it is too hot to work, and Nat decides it is worth it to keep her happy, since two units cost under seven hundred dollars (699). He feels very sad about spending the money, as if he had lost a close friend.
+  - tipo: comprension
+    id: libro-cap05-08-012
+    fuente: Chapter 7 - Developments
+    pregunta: Why is Nat worried when Dr. Fischer phones, and how does he feel afterwards?
+    respuestaModelo: Dr. Fischer says Annie's condition is getting much worse and she is only just conscious. Nat feels sad for the people who have to live on the streets and angry at the society that put them there, and he is afraid Annie will die without seeing Jackie.
+  - tipo: comprension
+    id: libro-cap05-08-013
+    fuente: Chapter 8 - A death in the family
+    pregunta: What does Nat try to do to keep cool at night, and where does he end up sleeping?
+    respuestaModelo: He puts a fan behind a bowl of ice, but it only helps until the ice melts. He can't sleep, so at about 3:00 AM he goes to his office, opens the windows, turns on the fans and sleeps there until Stella finds him at 8:00 AM.
+  - tipo: comprension
+    id: libro-cap05-08-014
+    fuente: Chapter 8 - A death in the family
+    pregunta: Who phones Nat with the news about Mrs Whittaker, and how does she sound?
+    respuestaModelo: Martha phones, giving her name as Miss Bianchi. She says Mrs Whittaker is dead, but she sounds calm and unworried, and when Nat arrives she is smiling.
+  - tipo: comprension
+    id: libro-cap05-08-015
+    fuente: Chapter 8 - A death in the family
+    pregunta: What makes Nat suspicious of Martha in the apartment?
+    respuestaModelo: She is too cheerful and seems to enjoy it, she didn't call a doctor, and she says she didn't touch anything but the hot chocolate cup has been washed.
+  - tipo: comprension
+    id: libro-cap05-08-016
+    fuente: Chapter 8 - A death in the family
+    pregunta: What does Dr. Hughes conclude about Mrs Whittaker's death, and why?
+    respuestaModelo: He says it was a natural death, because she was an old lady with a heart condition and he had been expecting it, so he makes out a death certificate. When Nat asks him to check the sleeping pills, he says there seem to be about the right number.
+  - tipo: comprension
+    id: libro-cap05-08-017
+    fuente: Chapter 8 - A death in the family
+    pregunta: Why does Nat send Martha to buy chocolate chip cookies?
+    respuestaModelo: He wants to get her out of the apartment for about ten minutes so that she can't listen to what the doctor says, because he finds her too cheerful and strange.
+  - tipo: comprension
+    id: libro-cap05-08-018
+    fuente: Chapter 8 - A death in the family
+    pregunta: Do you think Mrs Whittaker died naturally? Give reasons from the story.
+    respuestaModelo: (Opinion) The doctor says it was natural, because she was old and had a heart problem. But I think Martha may be involved, because she gave Mrs Whittaker her pills and hot chocolate, she washed the cup but said she hadn't touched anything, she seemed happy, and Mrs Whittaker had just left everything to Nat and not to Martha.

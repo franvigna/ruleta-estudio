@@ -1,0 +1,156 @@
+tema: vocabulario-ocio
+ejercicios:
+  - tipo: definicion
+    id: vocabulario-ocio-001
+    definicion: "A path or road for vehicles or for people to have races. (t____)"
+    respuestas: ["track"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-ocio-002
+    definicion: "A comfortable bus used for long-distance travel. (c____)"
+    respuestas: ["coach"]
+    etiqueta: "Examen"
+    nota: "Coach tambien es el entrenador en el deporte."
+  - tipo: definicion
+    id: vocabulario-ocio-003
+    definicion: "Article giving an opinion on a film, a book, etc. (r_____)"
+    respuestas: ["review"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-ocio-004
+    definicion: "Place where you swim or dive. (p___)"
+    respuestas: ["pool", "swimming pool"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-ocio-005
+    definicion: "To move your head in agreement. (n__)"
+    respuestas: ["nod"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-ocio-006
+    definicion: "The official who controls a football match and shows red and yellow cards. (r______)"
+    respuestas: ["referee"]
+  - tipo: definicion
+    id: vocabulario-ocio-007
+    definicion: "A film that continues the story of an earlier film. (s_____)"
+    respuestas: ["sequel"]
+  - tipo: definicion
+    id: vocabulario-ocio-008
+    definicion: "The story of a film or book. (p___)"
+    respuestas: ["plot"]
+  - tipo: definicion
+    id: vocabulario-ocio-009
+    definicion: "A series of short scenes from a film, shown in advance to advertise it. (t______)"
+    respuestas: ["trailer"]
+  - tipo: definicion
+    id: vocabulario-ocio-010
+    definicion: "The music of a film. (s_________)"
+    respuestas: ["soundtrack", "score"]
+  - tipo: definicion
+    id: vocabulario-ocio-011
+    definicion: "The translation of the dialogue of a film, shown at the bottom of the screen. (s________)"
+    respuestas: ["subtitles"]
+  - tipo: definicion
+    id: vocabulario-ocio-012
+    definicion: "A person who writes opinions about new films for newspapers or magazines. (c_____)"
+    respuestas: ["critic"]
+  - tipo: definicion
+    id: vocabulario-ocio-013
+    definicion: "A large place with seats where people go to watch football matches. (s______)"
+    respuestas: ["stadium"]
+  - tipo: definicion
+    id: vocabulario-ocio-014
+    definicion: "The grass area where you play football, rugby or hockey. (p____)"
+    respuestas: ["pitch"]
+  - tipo: definicion
+    id: vocabulario-ocio-015
+    definicion: "A large boat that carries passengers and cars across the water. (f____)"
+    respuestas: ["ferry"]
+  - tipo: definicion
+    id: vocabulario-ocio-016
+    definicion: "A large vehicle that carries goods by road. (l____)"
+    respuestas: ["lorry"]
+    nota: "En ingles americano: truck."
+  - tipo: definicion
+    id: vocabulario-ocio-017
+    definicion: "To look at somebody or something for a long time without moving your eyes. (s____)"
+    respuestas: ["stare"]
+  - tipo: definicion
+    id: vocabulario-ocio-018
+    definicion: "The room at the top of a house, just under the roof. (a____)"
+    respuestas: ["attic"]
+  - tipo: unir
+    id: vocabulario-ocio-019
+    consigna: "Match the words about transport with their descriptions."
+    pares:
+      - { izquierda: "ferry", derecha: "a boat that takes people and cars across water" }
+      - { izquierda: "lorry", derecha: "a large vehicle that carries goods by road" }
+      - { izquierda: "tram", derecha: "an electric vehicle that runs on rails in the street" }
+      - { izquierda: "the Underground", derecha: "a train system under a city" }
+      - { izquierda: "scooter", derecha: "a small motorbike with small wheels" }
+      - { izquierda: "motorway", derecha: "a wide road for fast traffic between cities" }
+      - { izquierda: "van", derecha: "a small vehicle for carrying goods or people" }
+    cantidad: 5
+  - tipo: unir
+    id: vocabulario-ocio-020
+    consigna: "Match the words about roads and traffic with their meanings."
+    pares:
+      - { izquierda: "rush hour", derecha: "the time when roads are busiest" }
+      - { izquierda: "traffic jam", derecha: "a long line of cars that are not moving" }
+      - { izquierda: "speed camera", derecha: "a camera that photographs cars going too fast" }
+      - { izquierda: "parking fine", derecha: "money you pay as a punishment for parking illegally" }
+      - { izquierda: "taxi rank", derecha: "a place where taxis wait for passengers" }
+      - { izquierda: "petrol station", derecha: "a place where you buy fuel for your car" }
+      - { izquierda: "roadworks", derecha: "repairs being done on the road" }
+      - { izquierda: "pedestrian crossing", derecha: "a place where people can cross the road" }
+    cantidad: 5
+  - tipo: unir
+    id: vocabulario-ocio-021
+    consigna: "Match the sports with the place where you play them."
+    pares:
+      - { izquierda: "tennis", derecha: "court" }
+      - { izquierda: "football", derecha: "pitch" }
+      - { izquierda: "swimming", derecha: "pool" }
+      - { izquierda: "athletics", derecha: "track" }
+      - { izquierda: "Formula 1", derecha: "circuit" }
+      - { izquierda: "golf", derecha: "course" }
+      - { izquierda: "skiing", derecha: "slope" }
+    cantidad: 5
+  - tipo: unir
+    id: vocabulario-ocio-022
+    consigna: "Match the kinds of film with their descriptions."
+    pares:
+      - { izquierda: "comedy", derecha: "a film that makes you laugh" }
+      - { izquierda: "horror film", derecha: "a film that is meant to frighten you" }
+      - { izquierda: "thriller", derecha: "an exciting film full of danger and suspense" }
+      - { izquierda: "rom-com", derecha: "a funny film about love" }
+      - { izquierda: "western", derecha: "a film about cowboys in the American West" }
+      - { izquierda: "musical", derecha: "a film in which the characters sing and dance" }
+      - { izquierda: "science fiction film", derecha: "a film about the future, space or technology" }
+      - { izquierda: "animation", derecha: "a film made with drawings or computer images" }
+    cantidad: 5
+  - tipo: unir
+    id: vocabulario-ocio-023
+    consigna: "Match the film words with their definitions."
+    pares:
+      - { izquierda: "cast", derecha: "all the people who act in a film" }
+      - { izquierda: "star", derecha: "the most important actor in a film" }
+      - { izquierda: "extra", derecha: "a person who plays a very small part, usually in a crowd" }
+      - { izquierda: "script", derecha: "the words of a film" }
+      - { izquierda: "set", derecha: "the scenery or place where a film is being made" }
+      - { izquierda: "special effects", derecha: "images often created by a computer" }
+      - { izquierda: "audience", derecha: "the people who watch a film in a cinema" }
+      - { izquierda: "scene", derecha: "a part of a film that happens in one place" }
+    cantidad: 5
+  - tipo: unir
+    id: vocabulario-ocio-024
+    consigna: "Match the sports expressions with their meanings."
+    pares:
+      - { izquierda: "warm up", derecha: "do light exercise to get ready for a match" }
+      - { izquierda: "work out", derecha: "do exercise, usually at a gym" }
+      - { izquierda: "be sent off", derecha: "be told to leave the pitch for breaking the rules" }
+      - { izquierda: "be knocked out", derecha: "be eliminated from a competition" }
+      - { izquierda: "score", derecha: "put the ball into the goal" }
+      - { izquierda: "draw", derecha: "finish a match with the same score" }
+      - { izquierda: "beat", derecha: "win against another team or person" }
+    cantidad: 5

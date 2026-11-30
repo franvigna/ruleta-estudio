@@ -1,0 +1,173 @@
+tema: gramatica-gerundios-relativos
+ejercicios:
+  - tipo: completar
+    id: gramatica-gerundios-relativos-001
+    etiqueta: Examen
+    consigna: Put the verb in the correct form.
+    texto: I remember ___ him at a party a few years ago.
+    huecos:
+      - respuestas: [meeting, having met]
+        pista: meet
+    nota: remember + -ing recuerda algo que ya paso.
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-002
+    etiqueta: Examen
+    consigna: Put the verb in the correct form.
+    texto: Her mother didn't let her ___ to discos.
+    huecos:
+      - respuestas: [go]
+        pista: go
+    nota: let + persona + infinitivo SIN to.
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-003
+    etiqueta: Examen
+    consigna: Put the verb in the correct form.
+    texto: My boss doesn't let me ___ early on Fridays.
+    huecos:
+      - respuestas: [leave]
+        pista: leave
+    nota: let + persona + infinitivo SIN to.
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-004
+    etiqueta: Mock 2017
+    consigna: Put the verb in the correct form.
+    texto: Sam never lets me ___ his new camera.
+    huecos:
+      - respuestas: [use]
+        pista: use
+    nota: let + persona + infinitivo SIN to.
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-005
+    etiqueta: Examen
+    consigna: Complete with one word.
+    texto: Jane had her baby in the hospital ___ she was born.
+    huecos:
+      - respuestas: [where, in which]
+    nota: where se usa para lugares.
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-006
+    etiqueta: Examen
+    consigna: Put the verb in the correct form.
+    texto: Myra remembered ___ him at a party before.
+    huecos:
+      - respuestas: [meeting, having met]
+        pista: meet
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-007
+    etiqueta: Examen
+    consigna: Complete with who, which, where or whose.
+    texto: That's the man ___ won the lottery.
+    huecos:
+      - respuestas: [who, that]
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-008
+    etiqueta: Examen
+    consigna: Put the verb in the correct form.
+    texto: The doctor asked me ___ him the following day.
+    huecos:
+      - respuestas: [to see]
+        pista: see
+    nota: ask + persona + to + infinitivo.
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-009
+    etiqueta: Examen
+    consigna: Put the verb in the correct form.
+    texto: Paul hates ___ in the country.
+    huecos:
+      - respuestas: [living, to live]
+        pista: live
+    nota: hate admite -ing o to + infinitivo; en el examen se espera -ing (living).
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-010
+    etiqueta: Examen
+    consigna: Complete with who, which, where or whose.
+    texto: That's the woman ___ has just moved in next door.
+    huecos:
+      - respuestas: [who, that]
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-011
+    etiqueta: Examen
+    consigna: Put the verb in the correct form.
+    texto: They asked him ___ his suitcase.
+    huecos:
+      - respuestas: [to open]
+        pista: open
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-012
+    etiqueta: Examen
+    consigna: Put the verb in the correct form.
+    texto: Sam can't afford ___ in this expensive hotel.
+    huecos:
+      - respuestas: [to stay]
+        pista: stay
+    nota: afford + to + infinitivo.
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-013
+    consigna: Complete with who, which, where or whose.
+    texto: That's the woman ___ husband is a famous writer.
+    huecos:
+      - respuestas: [whose]
+    nota: whose indica posesion.
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-014
+    consigna: Complete with who, which, where or whose.
+    texto: The book ___ I bought yesterday is really boring.
+    huecos:
+      - respuestas: [which, that]
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-015
+    consigna: Put the verb in the correct form.
+    texto: The sad film made me ___ at the end.
+    huecos:
+      - respuestas: [cry]
+        pista: cry
+    nota: make + persona + infinitivo SIN to.
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-016
+    consigna: Put the verb in the correct form.
+    texto: I'm not very good at ___ in a hurry.
+    huecos:
+      - respuestas: [cooking]
+        pista: cook
+    nota: Despues de una preposicion va -ing.
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-017
+    consigna: Put the verb in the correct form.
+    texto: My doctor told me to stop ___ so much sugar.
+    huecos:
+      - respuestas: [eating]
+        pista: eat
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-018
+    consigna: Put the verb in the correct form.
+    texto: We've decided ___ to a bigger flat.
+    huecos:
+      - respuestas: [to move]
+        pista: move
+
+  - tipo: completar
+    id: gramatica-gerundios-relativos-019
+    consigna: Put the verbs in the correct form.
+    texto: She asked me ___ her, but I refused ___ her any money.
+    huecos:
+      - respuestas: [to help]
+        pista: help
+      - respuestas: [to lend, to give]
+        pista: lend

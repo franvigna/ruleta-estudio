@@ -1,0 +1,221 @@
+tema: gramatica-pasiva
+ejercicios:
+  - tipo: completar
+    id: gramatica-pasiva-001
+    consigna: Put the verb in the passive voice.
+    texto: English ___ in many countries around the world.
+    huecos:
+      - respuestas: [is spoken]
+        pista: speak
+    nota: Hecho general, passive present simple.
+
+  - tipo: completar
+    id: gramatica-pasiva-002
+    consigna: Put the verb in the passive voice.
+    texto: This church ___ in 1850.
+    huecos:
+      - respuestas: [was built]
+        pista: build
+    nota: Passive past simple.
+
+  - tipo: completar
+    id: gramatica-pasiva-003
+    consigna: Put the verb in the passive voice.
+    texto: The windows ___ every week by a cleaning company.
+    huecos:
+      - respuestas: [are cleaned]
+        pista: clean
+    nota: Passive present simple, plural.
+
+  - tipo: completar
+    id: gramatica-pasiva-004
+    consigna: Put the verb in the passive voice.
+    texto: My bike ___ last night, so I came by bus.
+    huecos:
+      - respuestas: [was stolen]
+        pista: steal
+    nota: Passive past simple.
+
+  - tipo: completar
+    id: gramatica-pasiva-005
+    consigna: Put the verb in the passive voice.
+    texto: A new bridge ___ at the moment. The road is closed.
+    huecos:
+      - respuestas: [is being built]
+        pista: build
+    nota: At the moment, passive present continuous (is / are being + participio).
+
+  - tipo: completar
+    id: gramatica-pasiva-006
+    consigna: Put the verb in the passive voice.
+    texto: The match ___ because of the heavy rain.
+    huecos:
+      - respuestas: [was cancelled, was canceled, has been cancelled, has been canceled]
+        pista: cancel
+    nota: Passive past simple.
+
+  - tipo: completar
+    id: gramatica-pasiva-007
+    consigna: Put the verb in the passive voice.
+    texto: "A: Is dinner ready? B: Yes, it ___ ."
+    huecos:
+      - respuestas: [has already been prepared, has been prepared, is already prepared, is prepared, has already been made]
+        pista: already / prepare
+    nota: Passive present perfect (has / have been + participio).
+
+  - tipo: completar
+    id: gramatica-pasiva-008
+    consigna: Put the verb in the passive voice.
+    texto: The results of the exam ___ tomorrow morning.
+    huecos:
+      - respuestas: [will be announced, are going to be announced, are being announced]
+        pista: announce
+    nota: Passive future, will be + participio.
+
+  - tipo: completar
+    id: gramatica-pasiva-009
+    consigna: Put the verb in the passive voice.
+    texto: Don't go in! The floor ___ right now.
+    huecos:
+      - respuestas: [is being washed, is being cleaned, is being mopped]
+        pista: wash
+    nota: Right now, passive present continuous.
+
+  - tipo: completar
+    id: gramatica-pasiva-010
+    consigna: Put the verb in the passive voice.
+    texto: These T-shirts ___ in Peru by a small family company.
+    huecos:
+      - respuestas: [are made]
+        pista: make
+    nota: Passive present simple con agente (by).
+
+  - tipo: completar
+    id: gramatica-pasiva-011
+    consigna: Put the verb in the passive voice.
+    texto: Hundreds of jobs ___ since the factory closed.
+    huecos:
+      - respuestas: [have been lost]
+        pista: lose
+    nota: Since + presente, passive present perfect.
+
+  - tipo: completar
+    id: gramatica-pasiva-012
+    consigna: Put the verb in the passive voice.
+    texto: Two suspects ___ by the police yesterday.
+    huecos:
+      - respuestas: [were arrested]
+        pista: arrest
+    nota: Passive past simple.
+
+  - tipo: completar
+    id: gramatica-pasiva-013
+    consigna: Put the verb in the passive voice.
+    texto: Hamlet ___ by Shakespeare around 1600.
+    huecos:
+      - respuestas: [was written]
+        pista: write
+    nota: Passive past simple con agente.
+
+  - tipo: completar
+    id: gramatica-pasiva-014
+    consigna: Put the verb in the passive voice.
+    texto: I can't use my car. It ___ at the moment.
+    huecos:
+      - respuestas: [is being repaired, is being fixed]
+        pista: repair
+    nota: At the moment, passive present continuous.
+
+  - tipo: completar
+    id: gramatica-pasiva-015
+    consigna: Put the verb in the passive voice.
+    texto: The new library ___ by the mayor next month.
+    huecos:
+      - respuestas: [will be opened, is going to be opened, is being opened]
+        pista: open
+    nota: Passive future.
+
+  - tipo: completar
+    id: gramatica-pasiva-016
+    consigna: Put the verb in the passive voice.
+    texto: The children ___ to school by their father every morning.
+    huecos:
+      - respuestas: [are taken, are driven]
+        pista: take
+    nota: Passive present simple, habito.
+
+  - tipo: completar
+    id: gramatica-pasiva-017
+    consigna: Put the verbs in the passive voice.
+    texto: The film ___ in Iceland last year and it ___ in cinemas next month.
+    huecos:
+      - respuestas: [was shot, was filmed]
+        pista: shoot
+      - respuestas: [will be released, is going to be released, is being released]
+        pista: release
+    nota: Pasado (was shot) y futuro (will be released).
+
+  - tipo: completar
+    id: gramatica-pasiva-018
+    consigna: Put the verb in the passive voice.
+    texto: Our flight ___ , so we are stuck at the airport.
+    huecos:
+      - respuestas: [has been cancelled, has been canceled, was cancelled, was canceled]
+        pista: cancel
+    nota: Passive present perfect (resultado presente).
+
+  - tipo: completar
+    id: gramatica-pasiva-019
+    consigna: Put the verb in the passive voice.
+    texto: Cheese ___ from milk.
+    huecos:
+      - respuestas: [is made]
+        pista: make
+    nota: Passive present simple.
+
+  - tipo: completar
+    id: gramatica-pasiva-020
+    consigna: Put the verb in the passive voice.
+    texto: She was upset because she ___ to the party.
+    huecos:
+      - respuestas: [hadn't been invited, had not been invited, wasn't invited, was not invited]
+        pista: not invite
+    nota: Passive past perfect (o past simple).
+
+  - tipo: completar
+    id: gramatica-pasiva-021
+    consigna: Put the verb in the passive voice.
+    texto: My phone ___ , so I can use it again.
+    huecos:
+      - respuestas: [has just been fixed, has just been repaired, has been fixed, has been repaired]
+        pista: just / fix
+    nota: Passive present perfect con just.
+
+  - tipo: completar
+    id: gramatica-pasiva-022
+    consigna: Put the verb in the passive voice.
+    texto: Dozens of old houses ___ last year to build a shopping centre.
+    huecos:
+      - respuestas: [were demolished, were knocked down, were pulled down, were torn down]
+        pista: demolish
+    nota: Passive past simple, plural.
+
+  - tipo: completar
+    id: gramatica-pasiva-023
+    consigna: Put the verb in the passive voice.
+    texto: The thieves ___ yet, and the police are still looking for them.
+    huecos:
+      - respuestas: [haven't been caught, have not been caught]
+        pista: not catch
+    nota: Yet + passive present perfect negativo.
+
+  - tipo: completar
+    id: gramatica-pasiva-024
+    consigna: Put the verbs in the passive voice.
+    texto: All the tickets ___ by the time we arrived. The manager ___ by journalists when the fire alarm went off.
+    huecos:
+      - respuestas: [had been sold, had already been sold]
+        pista: sell
+      - respuestas: [was being interviewed]
+        pista: interview
+    nota: Past perfect passive y past continuous passive.
