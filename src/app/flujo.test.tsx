@@ -74,28 +74,35 @@ describe('flujo integrado de estudio', () => {
 
   it('cuenta la racha de sabidas seguidas, se corta con una no sabida y guarda el record', async () => {
     const { user, animador, rachaRepo } = renderizarApp({ ruta: '/materia/demo' });
-    const racha = (texto: string | RegExp) => screen.getByRole('img', { name: texto });
+    const racha = (actual: number, record: number) => {
+      expect(
+        screen.getByRole('img', { name: new RegExp(`^Racha actual: ${actual} `) }),
+      ).toBeInTheDocument();
+      expect(
+        screen.getByRole('img', { name: new RegExp(`^Récord: ${record} `) }),
+      ).toBeInTheDocument();
+    };
     await user.click(await screen.findByRole('button', { name: 'Girar la ruleta' }));
     animador.avanzar(6000);
-    expect(racha('Racha: 0 sabidas seguidas. Récord: 0.')).toBeInTheDocument();
+    racha(0, 0);
 
     await user.click(await screen.findByRole('button', { name: /Tarjeta: tocá/ }));
     await user.click(screen.getByRole('button', { name: 'Me la sabía' }));
-    expect(racha('Racha: 1 sabida seguida. Récord: 1.')).toBeInTheDocument();
+    racha(1, 1);
     // Corregir la marca de la misma tarjeta no suma dos veces.
     await user.click(screen.getByRole('button', { name: 'Me la sabía' }));
-    expect(racha(/Racha: 1 /)).toBeInTheDocument();
+    racha(1, 1);
 
     await user.click(screen.getByRole('button', { name: 'Siguiente pregunta del mismo tema' }));
     await user.click(await screen.findByRole('button', { name: /Tarjeta: tocá/ }));
     await user.click(screen.getByRole('button', { name: 'Me la sabía' }));
-    expect(racha('Racha: 2 sabidas seguidas. Récord: 2.')).toBeInTheDocument();
+    racha(2, 2);
 
     await user.click(screen.getByRole('button', { name: 'Volver a girar la ruleta' }));
     animador.avanzar(6000);
     await user.click(await screen.findByRole('button', { name: /Tarjeta: tocá/ }));
     await user.click(screen.getByRole('button', { name: 'No me la sabía' }));
-    expect(racha('Racha: 0 sabidas seguidas. Récord: 2.')).toBeInTheDocument();
+    racha(0, 2);
     await waitFor(() => expect(rachaRepo.cargar('demo')).toEqual({ actual: 0, maxima: 2 }));
   });
 
@@ -103,8 +110,9 @@ describe('flujo integrado de estudio', () => {
     const rachaRepo = crearRachaMemoria({ demo: { actual: 3, maxima: 8 } });
     const { user } = renderizarApp({ ruta: '/materia/demo/progreso', rachaRepo });
     expect(
-      await screen.findByRole('img', { name: 'Racha: 3 sabidas seguidas. Récord: 8.' }),
+      await screen.findByRole('img', { name: 'Racha actual: 3 sabidas seguidas' }),
     ).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: 'Récord: 8 sabidas seguidas' })).toBeInTheDocument();
     await user.click(await screen.findByRole('button', { name: 'Reiniciar progreso' }));
     await user.click(screen.getByRole('button', { name: /Seguro/ }));
     await waitFor(() => expect(rachaRepo.cargar('demo')).toEqual({ actual: 0, maxima: 0 }));

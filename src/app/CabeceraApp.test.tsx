@@ -30,9 +30,12 @@ describe('CabeceraApp', () => {
       '/materia/demo/progreso',
     );
     expect(screen.getByRole('button', { name: 'Activar tema oscuro' })).toBeInTheDocument();
-    expect(
-      screen.getByRole('img', { name: 'Racha: 2 sabidas seguidas. Récord: 5.' }),
-    ).toHaveTextContent('2máx 5');
+    expect(screen.getByRole('img', { name: 'Racha actual: 2 sabidas seguidas' })).toHaveTextContent(
+      '2racha',
+    );
+    expect(screen.getByRole('img', { name: 'Récord: 5 sabidas seguidas' })).toHaveTextContent(
+      '5récord',
+    );
   });
 
   it('en el catalogo conserva solamente el selector de tema', () => {
@@ -45,7 +48,7 @@ describe('CabeceraApp', () => {
 
     expect(screen.queryByRole('link', { name: 'Volver a las materias' })).not.toBeInTheDocument();
     expect(screen.queryByRole('link', { name: 'Progreso' })).not.toBeInTheDocument();
-    expect(screen.queryByRole('img', { name: /Racha/ })).not.toBeInTheDocument();
+    expect(screen.queryByRole('img', { name: /Racha|Récord/ })).not.toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Activar tema oscuro' })).toBeInTheDocument();
   });
 

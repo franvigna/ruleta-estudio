@@ -3,19 +3,23 @@ import { describe, expect, it } from 'vitest';
 import { IndicadorRacha } from './IndicadorRacha';
 
 describe('IndicadorRacha', () => {
-  it('muestra la racha actual y el record, con descripcion accesible', () => {
+  it('muestra la racha actual y el record por separado, con descripcion accesible', () => {
     render(<IndicadorRacha racha={{ actual: 3, maxima: 5 }} />);
-    const r = screen.getByRole('img', { name: 'Racha: 3 sabidas seguidas. Récord: 5.' });
-    expect(r).toHaveTextContent('3máx 5');
-    expect(r.className).toMatch(/encendida/);
+    const actual = screen.getByRole('img', { name: 'Racha actual: 3 sabidas seguidas' });
+    expect(actual).toHaveTextContent('3racha');
+    expect(actual.className).toMatch(/encendida/);
+    const record = screen.getByRole('img', { name: 'Récord: 5 sabidas seguidas' });
+    expect(record).toHaveTextContent('5récord');
+    expect(record.className).not.toMatch(/recordNuevo/);
   });
 
-  it('apagada en cero y en singular con una', () => {
+  it('apagada en cero, en singular con una y resalta el record cuando se iguala', () => {
     const { rerender } = render(<IndicadorRacha racha={{ actual: 0, maxima: 2 }} />);
-    expect(screen.getByRole('img').className).not.toMatch(/encendida/);
+    expect(screen.getByRole('img', { name: /^Racha actual/ }).className).not.toMatch(/encendida/);
     rerender(<IndicadorRacha racha={{ actual: 1, maxima: 1 }} />);
-    expect(
-      screen.getByRole('img', { name: 'Racha: 1 sabida seguida. Récord: 1.' }),
-    ).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: 'Racha actual: 1 sabida seguida' })).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: 'Récord: 1 sabida seguida' }).className).toMatch(
+      /recordNuevo/,
+    );
   });
 });

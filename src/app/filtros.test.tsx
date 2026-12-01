@@ -138,7 +138,7 @@ describe('filtros por seccion', () => {
     await waitFor(async () => {
       expect((await repositorio.cargar('idioma')).marcas).toEqual({ 'gr-1': 'si' });
     });
-    expect(screen.getByRole('img', { name: /Racha: 1 sabida seguida/ })).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: 'Racha actual: 1 sabida seguida' })).toBeInTheDocument();
   });
 
   it('autoevaluacion: ver el modelo habilita los botones de marca', async () => {

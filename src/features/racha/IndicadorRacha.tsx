@@ -16,32 +16,58 @@ function IconoFuego() {
   );
 }
 
+function IconoTrofeo() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        className={estilos.copa}
+        d="M7 3.5h10v5a5 5 0 0 1-10 0v-5ZM7 5.5H4.5a3 3 0 0 0 3 4M17 5.5h2.5a3 3 0 0 1-3 4M12 13.5v3.5M8.5 20.5h7l-1-3.5h-5l-1 3.5Z"
+      />
+    </svg>
+  );
+}
+
+function seguidas(n: number): string {
+  return `${n} ${n === 1 ? 'sabida seguida' : 'sabidas seguidas'}`;
+}
+
 /**
- * Racha de respuestas sabidas seguidas y el record. El numero vuelve a animarse cada
- * vez que cambia (key), salvo con prefers-reduced-motion.
+ * Dos indicadores separados: la racha en curso (fuego) y el record (trofeo). El numero de
+ * la racha vuelve a animarse cada vez que cambia (key), salvo con prefers-reduced-motion.
  */
 export function IndicadorRacha({ racha, className }: { racha: Racha; className?: string }) {
   const encendida = racha.actual > 0;
-  const record = encendida && racha.actual === racha.maxima;
-  const descripcion =
-    `Racha: ${racha.actual} ${racha.actual === 1 ? 'sabida seguida' : 'sabidas seguidas'}. ` +
-    `Récord: ${racha.maxima}.`;
+  const recordNuevo = encendida && racha.actual === racha.maxima;
+  const actual = `Racha actual: ${seguidas(racha.actual)}`;
+  const record = `Récord: ${seguidas(racha.maxima)}`;
   return (
-    <div
-      className={[estilos.racha, encendida ? estilos.encendida : '', className]
-        .filter(Boolean)
-        .join(' ')}
-      role="img"
-      aria-label={descripcion}
-      title={descripcion}
-    >
-      <IconoFuego />
-      <span key={racha.actual} className={estilos.actual}>
-        {racha.actual}
-      </span>
-      <span className={`${estilos.maxima} ${record ? estilos.record : ''}`}>
-        máx {racha.maxima}
-      </span>
+    <div className={[estilos.grupo, className].filter(Boolean).join(' ')}>
+      <div
+        className={`${estilos.pastilla} ${encendida ? estilos.encendida : ''}`}
+        role="img"
+        aria-label={actual}
+        title={actual}
+      >
+        <IconoFuego />
+        <span className={estilos.datos}>
+          <span key={racha.actual} className={estilos.numero}>
+            {racha.actual}
+          </span>
+          <span className={estilos.etiqueta}>racha</span>
+        </span>
+      </div>
+      <div
+        className={`${estilos.pastilla} ${estilos.record} ${recordNuevo ? estilos.recordNuevo : ''}`}
+        role="img"
+        aria-label={record}
+        title={record}
+      >
+        <IconoTrofeo />
+        <span className={estilos.datos}>
+          <span className={estilos.numero}>{racha.maxima}</span>
+          <span className={estilos.etiqueta}>récord</span>
+        </span>
+      </div>
     </div>
   );
 }
