@@ -1,38 +1,20 @@
 import { expect, test, type Page } from '@playwright/test';
 
 /**
- * Flujo de Ingles: elegir la materia, apagar chips, girar, resolver un ejercicio de cada
+ * Flujo de Ingles: elegir la materia, elegir una categoria, girar, resolver un ejercicio de cada
  * tipo y verificar que filtros y progreso persisten al recargar. La app usa Math.random,
  * asi que cada ejercicio se resuelve segun lo que aparezca en la tarjeta.
  */
 
-const SECCIONES = [
-  'Gramática',
-  'Vocabulario',
-  'Preposiciones',
-  'Rewrites',
-  'Exchanges',
-  'Libro',
-  'Orales',
-];
-
-const chips = (page: Page) => page.getByRole('group', { name: 'Secciones en la ruleta' });
+const chips = (page: Page) => page.getByRole('group', { name: 'Qué estudiar' });
 const chip = (page: Page, nombre: string) =>
   chips(page).getByRole('button', { name: new RegExp(`^${nombre}`) });
 
-/** Deja activa solo una seccion. */
+/** Elige estudiar solo una categoria. */
 async function soloSeccion(page: Page, nombre: string) {
-  await chip(page, nombre).click(); // por si estaba apagada; si estaba prendida se apaga
-  if ((await chip(page, nombre).getAttribute('aria-pressed')) !== 'true') {
-    await chip(page, nombre).click();
-  }
-  for (const otra of SECCIONES) {
-    if (otra === nombre) continue;
-    if ((await chip(page, otra).getAttribute('aria-pressed')) === 'true') {
-      await chip(page, otra).click();
-    }
-  }
-  await expect(chip(page, nombre)).toHaveAttribute('aria-disabled', 'true');
+  await chip(page, nombre).click();
+  await expect(chip(page, nombre)).toHaveAttribute('aria-pressed', 'true');
+  await expect(chip(page, 'Todo')).toHaveAttribute('aria-pressed', 'false');
 }
 
 type Tipo = 'completar' | 'definicion' | 'opcion' | 'unir' | 'reescribir' | 'comprension' | 'oral';
@@ -105,14 +87,14 @@ test('Ingles: filtros, un ejercicio de cada tipo y persistencia', async ({ page 
   await page.getByRole('link', { name: /Inglés/ }).click();
   await expect(page.getByRole('heading', { name: 'Ruleta de Inglés' })).toBeVisible();
 
-  for (const s of SECCIONES) await expect(chip(page, s)).toHaveAttribute('aria-pressed', 'true');
+  await expect(chip(page, 'Todo')).toHaveAttribute('aria-pressed', 'true');
 
   const vistos = new Set<Tipo>();
   const esperados: Record<string, Tipo[]> = {
-    Gramática: ['completar'],
-    Vocabulario: ['definicion', 'unir'],
+    'Tiempos verbales': ['completar'],
+    Vocabulario: ['definicion'],
     Exchanges: ['opcion'],
-    Rewrites: ['reescribir'],
+    Reescribir: ['reescribir'],
     Libro: ['comprension'],
     Orales: ['oral'],
   };
@@ -133,14 +115,14 @@ test('Ingles: filtros, un ejercicio de cada tipo y persistencia', async ({ page 
     await page.getByRole('button', { name: 'Cerrar tarjeta y volver a la ruleta' }).click();
   }
   expect([...vistos].sort()).toEqual(
-    ['completar', 'comprension', 'definicion', 'opcion', 'oral', 'reescribir', 'unir'].sort(),
+    ['completar', 'comprension', 'definicion', 'opcion', 'oral', 'reescribir'].sort(),
   );
 
   // Queda solo Orales activa. Recargar conserva filtros y progreso.
   await page.reload();
   await expect(page.getByRole('heading', { name: 'Ruleta de Inglés' })).toBeVisible();
   await expect(chip(page, 'Orales')).toHaveAttribute('aria-pressed', 'true');
-  await expect(chip(page, 'Gramática')).toHaveAttribute('aria-pressed', 'false');
+  await expect(chip(page, 'Tiempos verbales')).toHaveAttribute('aria-pressed', 'false');
 
   await page.getByRole('link', { name: 'Progreso' }).click();
   await expect(page.getByRole('heading', { name: 'Por sección' })).toBeVisible();

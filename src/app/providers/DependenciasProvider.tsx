@@ -4,6 +4,7 @@ import type { EstrategiaSeleccion } from '../../domain/seleccion/estrategia';
 import type { ContenidoRepositorio } from '../../infra/contenido-repo';
 import type { FiltrosRepositorio } from '../../infra/filtros-repo';
 import type { ProgresoRepositorio } from '../../infra/progreso-repo';
+import type { RachaRepositorio } from '../../infra/racha-repo';
 import type { ResultadoMigracion } from '../../infra/migraciones';
 import type { Animador } from '../../features/ruleta';
 
@@ -19,6 +20,8 @@ export interface Dependencias {
   readonly estrategia: EstrategiaSeleccion<unknown>;
   /** Secciones activas por materia (preferencia de la ruleta). */
   readonly filtrosRepo: FiltrosRepositorio;
+  /** Racha de respuestas sabidas seguidas por materia. */
+  readonly rachaRepo: RachaRepositorio;
   readonly migracion: ResultadoMigracion;
 }
 

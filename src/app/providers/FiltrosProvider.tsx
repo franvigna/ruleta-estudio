@@ -11,6 +11,7 @@ import {
   filtrosReducer,
   materiaFiltrada,
   sanearSecciones,
+  sonTodas,
   todasLasSecciones,
   type SeccionesActivas,
 } from '../../domain/filtros';
@@ -25,7 +26,12 @@ export interface UsoFiltros {
   readonly materiaCompleta: Materia;
   /** Solo los temas de las secciones activas: lo que ve la ruleta. */
   readonly materiaVisible: Materia;
-  alternar(seccion: AreaId): void;
+  /** true si no hay filtro (se estudia todo). */
+  readonly todas: boolean;
+  /** Estudiar solo esta categoria. */
+  elegir(seccion: AreaId): void;
+  /** Volver a estudiar todas las categorias. */
+  elegirTodas(): void;
 }
 
 const Contexto = createContext<UsoFiltros | null>(null);
@@ -45,10 +51,11 @@ export function FiltrosProvider({ materia, children }: { materia: Materia; child
     if (habilitado) filtrosRepo.guardar(materia.id, activas);
   }, [habilitado, filtrosRepo, materia.id, activas]);
 
-  const alternar = useCallback(
-    (seccion: AreaId) => despachar({ tipo: 'alternar', materia, seccion }),
+  const elegir = useCallback(
+    (seccion: AreaId) => despachar({ tipo: 'solo', materia, seccion }),
     [materia],
   );
+  const elegirTodas = useCallback(() => despachar({ tipo: 'todas', materia }), [materia]);
 
   const valor = useMemo<UsoFiltros>(
     () => ({
@@ -56,9 +63,11 @@ export function FiltrosProvider({ materia, children }: { materia: Materia; child
       activas,
       materiaCompleta: materia,
       materiaVisible: habilitado ? materiaFiltrada(materia, activas) : materia,
-      alternar,
+      todas: sonTodas(materia, activas),
+      elegir,
+      elegirTodas,
     }),
-    [habilitado, activas, materia, alternar],
+    [habilitado, activas, materia, elegir, elegirTodas],
   );
 
   return <Contexto.Provider value={valor}>{children}</Contexto.Provider>;

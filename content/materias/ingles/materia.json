@@ -1,15 +1,9 @@
 {
   "id": "ingles",
   "nombre": "Inglés",
-  "descripcion": "4th year Intermediate (English File Intermediate y High Life, Low Life): gramática, vocabulario, rewrites, exchanges, libro y orales para el examen final.",
+  "descripcion": "4th year Intermediate (English File Intermediate y High Life, Low Life): vocabulario, preposiciones, tiempos verbales, reescribir, exchanges, libro y orales para el examen final.",
   "filtrosPorSeccion": true,
   "areas": [
-    {
-      "id": "gramatica",
-      "nombre": "Gramática",
-      "color": "#4A8FE0",
-      "colorSuave": "#A9CBF2"
-    },
     {
       "id": "vocabulario",
       "nombre": "Vocabulario",
@@ -23,10 +17,22 @@
       "colorSuave": "#F5C597"
     },
     {
+      "id": "gramatica",
+      "nombre": "Tiempos verbales",
+      "color": "#4A8FE0",
+      "colorSuave": "#A9CBF2"
+    },
+    {
       "id": "rewrites",
-      "nombre": "Rewrites",
+      "nombre": "Reescribir",
       "color": "#E0607A",
       "colorSuave": "#F2AEBB"
+    },
+    {
+      "id": "estructuras",
+      "nombre": "Otra gramática",
+      "color": "#B5739D",
+      "colorSuave": "#DDB6CF"
     },
     {
       "id": "exchanges",
@@ -48,6 +54,97 @@
     }
   ],
   "temas": [
+    {
+      "id": "vocabulario-food",
+      "nombre": "Food and cooking",
+      "etiquetaCorta": "Food",
+      "area": "vocabulario",
+      "archivo": "vocabulario/food.yaml"
+    },
+    {
+      "id": "vocabulario-personality",
+      "nombre": "Personality",
+      "etiquetaCorta": "Personality",
+      "area": "vocabulario",
+      "archivo": "vocabulario/personality.yaml"
+    },
+    {
+      "id": "vocabulario-money",
+      "nombre": "Money",
+      "etiquetaCorta": "Money",
+      "area": "vocabulario",
+      "archivo": "vocabulario/money.yaml"
+    },
+    {
+      "id": "vocabulario-sport",
+      "nombre": "Sport",
+      "etiquetaCorta": "Sport",
+      "area": "vocabulario",
+      "archivo": "vocabulario/sport.yaml"
+    },
+    {
+      "id": "vocabulario-relationships",
+      "nombre": "Relationships",
+      "etiquetaCorta": "Relationships",
+      "area": "vocabulario",
+      "archivo": "vocabulario/relationships.yaml"
+    },
+    {
+      "id": "vocabulario-cinema",
+      "nombre": "Cinema",
+      "etiquetaCorta": "Cinema",
+      "area": "vocabulario",
+      "archivo": "vocabulario/cinema.yaml"
+    },
+    {
+      "id": "vocabulario-body",
+      "nombre": "The body",
+      "etiquetaCorta": "Body",
+      "area": "vocabulario",
+      "archivo": "vocabulario/body.yaml"
+    },
+    {
+      "id": "vocabulario-education",
+      "nombre": "Education",
+      "etiquetaCorta": "Education",
+      "area": "vocabulario",
+      "archivo": "vocabulario/education.yaml"
+    },
+    {
+      "id": "vocabulario-houses",
+      "nombre": "Houses",
+      "etiquetaCorta": "Houses",
+      "area": "vocabulario",
+      "archivo": "vocabulario/houses.yaml"
+    },
+    {
+      "id": "vocabulario-work",
+      "nombre": "Work",
+      "etiquetaCorta": "Work",
+      "area": "vocabulario",
+      "archivo": "vocabulario/work.yaml"
+    },
+    {
+      "id": "preposiciones-verbos",
+      "nombre": "Verb + preposition",
+      "etiquetaCorta": "Verb + prep",
+      "area": "preposiciones",
+      "archivo": "preposiciones/verbos.yaml"
+    },
+    {
+      "id": "preposiciones-adjetivos",
+      "nombre": "Adjective + preposition",
+      "etiquetaCorta": "Adj + prep",
+      "area": "preposiciones",
+      "archivo": "preposiciones/adjetivos.yaml"
+    },
+    {
+      "id": "preposiciones-tiempo-frases",
+      "nombre": "For, since & fixed phrases",
+      "etiquetaCorta": "For/since",
+      "area": "preposiciones",
+      "archivo": "preposiciones/tiempo-frases.yaml"
+    },
     {
       "id": "gramatica-presente-futuro",
       "nombre": "Present & future forms",
@@ -77,13 +174,6 @@
       "archivo": "gramatica/pasiva.yaml"
     },
     {
-      "id": "gramatica-modales",
-      "nombre": "Modals",
-      "etiquetaCorta": "Modals",
-      "area": "gramatica",
-      "archivo": "gramatica/modales.yaml"
-    },
-    {
       "id": "gramatica-condicionales",
       "nombre": "Conditionals & time clauses",
       "etiquetaCorta": "If / when",
@@ -91,67 +181,11 @@
       "archivo": "gramatica/condicionales.yaml"
     },
     {
-      "id": "gramatica-gerundios-relativos",
-      "nombre": "Gerunds, infinitives, who",
-      "etiquetaCorta": "-ing / to",
-      "area": "gramatica",
-      "archivo": "gramatica/gerundios-relativos.yaml"
-    },
-    {
-      "id": "gramatica-otros",
-      "nombre": "Articles, quantifiers, tags",
-      "etiquetaCorta": "Articles",
-      "area": "gramatica",
-      "archivo": "gramatica/otros.yaml"
-    },
-    {
       "id": "gramatica-textos",
       "nombre": "Tense or voice (texts)",
       "etiquetaCorta": "Texts",
       "area": "gramatica",
       "archivo": "gramatica/textos.yaml"
-    },
-    {
-      "id": "vocabulario-comida-personas",
-      "nombre": "Food, family, personality",
-      "etiquetaCorta": "Food/Ppl",
-      "area": "vocabulario",
-      "archivo": "vocabulario/comida-personas.yaml"
-    },
-    {
-      "id": "vocabulario-dinero-trabajo",
-      "nombre": "Money, work, education",
-      "etiquetaCorta": "Money/Work",
-      "area": "vocabulario",
-      "archivo": "vocabulario/dinero-trabajo.yaml"
-    },
-    {
-      "id": "vocabulario-ocio",
-      "nombre": "Sport, cinema, transport",
-      "etiquetaCorta": "Free time",
-      "area": "vocabulario",
-      "archivo": "vocabulario/ocio.yaml"
-    },
-    {
-      "id": "vocabulario-phrasal-word",
-      "nombre": "Phrasal verbs & word build",
-      "etiquetaCorta": "Phrasal",
-      "area": "vocabulario",
-      "archivo": "vocabulario/phrasal-word.yaml"
-    },
-    {
-      "id": "preposiciones-dependientes",
-      "nombre": "Dependent prepositions",
-      "etiquetaCorta": "Dep. prep",
-      "area": "preposiciones",
-      "archivo": "preposiciones/dependientes.yaml"
-    },
-    {
-      "id": "preposiciones-tiempo-frases",
-      "nombre": "For, since & fixed phrases",
-      "etiquetaCorta": "For/since",
-      "area": "preposiciones",
-      "archivo": "preposiciones/tiempo-frases.yaml"
     },
     {
       "id": "rewrites-reported-preguntas",
@@ -168,11 +202,25 @@
       "archivo": "rewrites/reported-afirmaciones.yaml"
     },
     {
-      "id": "rewrites-condicionales",
-      "nombre": "Conditionals (IF)",
-      "etiquetaCorta": "If",
+      "id": "rewrites-condicional-1",
+      "nombre": "First conditional",
+      "etiquetaCorta": "1st cond",
       "area": "rewrites",
-      "archivo": "rewrites/condicionales.yaml"
+      "archivo": "rewrites/condicional-1.yaml"
+    },
+    {
+      "id": "rewrites-condicional-2",
+      "nombre": "Second conditional",
+      "etiquetaCorta": "2nd cond",
+      "area": "rewrites",
+      "archivo": "rewrites/condicional-2.yaml"
+    },
+    {
+      "id": "rewrites-condicional-3",
+      "nombre": "Third conditional",
+      "etiquetaCorta": "3rd cond",
+      "area": "rewrites",
+      "archivo": "rewrites/condicional-3.yaml"
     },
     {
       "id": "rewrites-unless",
@@ -196,11 +244,39 @@
       "archivo": "rewrites/pasiva.yaml"
     },
     {
-      "id": "rewrites-modales-used-to",
-      "nombre": "Should, have to, must, used",
-      "etiquetaCorta": "Should",
+      "id": "rewrites-used-to",
+      "nombre": "Used to",
+      "etiquetaCorta": "Used to",
       "area": "rewrites",
-      "archivo": "rewrites/modales-used-to.yaml"
+      "archivo": "rewrites/used-to.yaml"
+    },
+    {
+      "id": "rewrites-modales",
+      "nombre": "Should, have to, must",
+      "etiquetaCorta": "Modals",
+      "area": "rewrites",
+      "archivo": "rewrites/modales.yaml"
+    },
+    {
+      "id": "gramatica-modales",
+      "nombre": "Modals",
+      "etiquetaCorta": "Modals",
+      "area": "estructuras",
+      "archivo": "gramatica/modales.yaml"
+    },
+    {
+      "id": "gramatica-gerundios-relativos",
+      "nombre": "Gerunds, infinitives, who",
+      "etiquetaCorta": "-ing / to",
+      "area": "estructuras",
+      "archivo": "gramatica/gerundios-relativos.yaml"
+    },
+    {
+      "id": "gramatica-otros",
+      "nombre": "Articles, quantifiers, tags",
+      "etiquetaCorta": "Articles",
+      "area": "estructuras",
+      "archivo": "gramatica/otros.yaml"
     },
     {
       "id": "exchanges-reacciones",

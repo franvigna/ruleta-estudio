@@ -1,0 +1,120 @@
+tema: vocabulario-money
+ejercicios:
+  - tipo: definicion
+    id: vocabulario-money-001
+    definicion: "To have a particular value in money, for example the amount you could sell something for. (b___ w___)"
+    respuestas: ["be worth", "worth", "is worth", "was worth"]
+    ejemplo: "My grandmother's ring could ___ thousands of euros."
+  - tipo: definicion
+    id: vocabulario-money-002
+    definicion: "To not have enough money to buy something. (c___ a___)"
+    respuestas: ["can't afford", "cannot afford", "can not afford"]
+    ejemplo: "I'd love a new phone, but I ___ it."
+  - tipo: definicion
+    id: vocabulario-money-003
+    definicion: "To ask someone to pay a particular price for goods or a service. (c___)"
+    respuestas: ["charge", "charges", "charged"]
+    ejemplo: "The hotel ___ us 80 euros a night."
+  - tipo: definicion
+    id: vocabulario-money-004
+    definicion: "To have a particular price. (c___)"
+    respuestas: ["cost", "costs"]
+    ejemplo: "These trainers ___ 80 euros."
+  - tipo: definicion
+    id: vocabulario-money-005
+    definicion: "To receive money for the work you do. (e___)"
+    respuestas: ["earn", "earns", "earned"]
+    ejemplo: "My sister ___ 1,500 euros a month."
+  - tipo: definicion
+    id: vocabulario-money-006
+    definicion: "To receive money or property from someone after they die. (i___)"
+    respuestas: ["inherit", "inherits", "inherited"]
+    ejemplo: "When my grandfather died, I ___ his flat."
+  - tipo: definicion
+    id: vocabulario-money-007
+    definicion: "To put money into a business or property in order to make a profit. (i___)"
+    respuestas: ["invest", "invests", "invested"]
+  - tipo: definicion
+    id: vocabulario-money-008
+    definicion: "To give someone money that they must give back to you later. (l___)"
+    respuestas: ["lend", "lends", "lent", "loan", "loans", "loaned"]
+    nota: "En ingles americano tambien se usa loan como verbo."
+    ejemplo: "Could you ___ me 10 euros until tomorrow?"
+  - tipo: definicion
+    id: vocabulario-money-009
+    definicion: "To collect money from people for a particular purpose, for example for a charity. (r___)"
+    respuestas: ["raise", "raise money", "raises", "raised"]
+    ejemplo: "The school is trying to ___ money for a new library."
+  - tipo: definicion
+    id: vocabulario-money-010
+    definicion: "To keep money for the future instead of spending it. (s___)"
+    respuestas: ["save", "save up", "saves", "saved"]
+    ejemplo: "I'm trying to ___ for a holiday."
+  - tipo: definicion
+    id: vocabulario-money-011
+    definicion: "A fast way of paying where you hold your card or phone near a reader and don't use a PIN. (c___ p___)"
+    respuestas: ["contactless payment", "contactless"]
+  - tipo: definicion
+    id: vocabulario-money-012
+    definicion: "To get money from your bank account, for example from a cash machine. (t___ o___)"
+    respuestas: ["take out", "took out", "takes out"]
+    ejemplo: "I need to ___ some cash before we go to the market."
+  - tipo: definicion
+    id: vocabulario-money-013
+    definicion: "To return money that you owe to someone. (p___ b___)"
+    respuestas: ["pay back", "paid back", "pays back"]
+    ejemplo: "I'll ___ the money I owe you on Friday."
+  - tipo: definicion
+    id: vocabulario-money-014
+    definicion: "To depend on another person's money to pay for your life. (l___ o___)"
+    respuestas: ["live off", "lives off", "living off"]
+    ejemplo: "He is 25, but he still ___ his parents."
+  - tipo: definicion
+    id: vocabulario-money-015
+    definicion: "To have only a particular amount of money to pay for the things you need. (l___ o___)"
+    respuestas: ["live on", "lives on", "living on", "live off"]
+    nota: "En el libro: live on one salary. Live off one salary tambien es correcto."
+    ejemplo: "It's hard to ___ one small salary."
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-001
+    definicion: "The money you get for the work you do. (s___)"
+    respuestas: ["salary"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-002
+    definicion: "To spend money carelessly or on unnecessary things. (w___)"
+    respuestas: ["waste"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-005
+    definicion: "Money that you borrow from a person or a bank. (l___)"
+    respuestas: ["loan"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-007
+    definicion: "Money that you borrow from a bank to buy a house. (m___)"
+    respuestas: ["mortgage"]
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-008
+    definicion: "Money that you pay to the government. (t__)"
+    respuestas: ["tax"]
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-009
+    definicion: "A piece of paper that shows how much money you have to pay for something. (b___)"
+    respuestas: ["bill"]
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-010
+    definicion: "To have to pay money back to somebody. (o__)"
+    respuestas: ["owe"]
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-011
+    definicion: "To take money from somebody or a bank and give it back later. (b_____)"
+    respuestas: ["borrow"]
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-016
+    definicion: "The money you have available and a plan of how to spend it. (b_____)"
+    respuestas: ["budget"]
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-017
+    definicion: "Money that you pay to a company so that they pay if you lose or break something. (i________)"
+    respuestas: ["insurance"]

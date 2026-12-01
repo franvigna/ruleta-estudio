@@ -45,7 +45,7 @@ describe('Definicion', () => {
 
   it('si no coincide muestra la respuesta y ofrece marcarla como correcta', async () => {
     const { alResolver, alMarcarCorrecta, rerender } = montar();
-    await userEvent.type(screen.getByLabelText('Tu respuesta'), 'fryed');
+    await userEvent.type(screen.getByLabelText('Tu respuesta'), 'baked');
     await userEvent.click(screen.getByRole('button', { name: 'Comprobar' }));
     expect(alResolver).toHaveBeenCalledWith({ modo: 'auto', marca: 'no' });
     const estado = screen.getByRole('status');
@@ -80,5 +80,29 @@ describe('Definicion', () => {
     expect(
       screen.queryByRole('button', { name: 'Marcar como correcta de todos modos' }),
     ).not.toBeInTheDocument();
+  });
+
+  it('un error de tipeo queda como muy parecida y decide el usuario', async () => {
+    const { alResolver, rerender, alMarcarCorrecta } = montar();
+    await userEvent.type(screen.getByLabelText('Tu respuesta'), 'fryed');
+    await userEvent.click(screen.getByRole('button', { name: 'Comprobar' }));
+    expect(alResolver).toHaveBeenCalledWith({ modo: 'autoevaluacion' });
+    const estado = screen.getByRole('status');
+    expect(estado).toHaveTextContent('Muy parecida');
+    expect(estado).toHaveTextContent('Escribiste "fryed" y se esperaba "fried".');
+    expect(estado).toHaveTextContent('marcá abajo si te la sabías');
+    expect(
+      screen.queryByRole('button', { name: 'Marcar como correcta de todos modos' }),
+    ).not.toBeInTheDocument();
+    rerender(
+      <Definicion
+        ejercicio={ejercicio}
+        rng={() => 0}
+        marca="si"
+        alResolver={alResolver}
+        alMarcarCorrecta={alMarcarCorrecta}
+      />,
+    );
+    expect(screen.getByRole('status')).toHaveTextContent('La marcaste como sabida.');
   });
 });

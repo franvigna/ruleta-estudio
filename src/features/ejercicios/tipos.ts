@@ -6,7 +6,10 @@ import type { Ejercicio, Marca } from '../../domain/types';
 export type ResultadoEjercicio =
   /** La app corrigio sola: la marca se guarda sin intervencion. */
   | { readonly modo: 'auto'; readonly marca: Marca }
-  /** Se mostro la respuesta modelo: marca el usuario. */
+  /**
+   * Marca el usuario: se mostro la respuesta modelo, o en un tipo autocorregido la
+   * respuesta fue muy parecida a la esperada.
+   */
   | { readonly modo: 'autoevaluacion' };
 
 /** Tipos que se resuelven dentro de la tarjeta. La flashcard se voltea y no pasa por aca. */

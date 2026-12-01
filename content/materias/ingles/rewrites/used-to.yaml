@@ -1,0 +1,129 @@
+tema: rewrites-used-to
+ejercicios:
+  - tipo: reescribir
+    id: rewrites-modales-used-to-012
+    etiqueta: Examen
+    oracion: When I was younger, I loved eating sweets, but now I don't.
+    comienzo: I used to
+    palabraClave: USED TO
+    respuestasModelo:
+      - I used to love eating sweets, but now I don't.
+      - When I was younger, I used to love eating sweets, but now I don't.
+      - I used to eat sweets, but now I don't.
+      - When I was younger, I used to eat sweets, but now I don't.
+    nota: Used to + infinitivo para habitos o estados del pasado que ya no existen.
+
+  - tipo: reescribir
+    id: rewrites-modales-used-to-013
+    etiqueta: Examen
+    oracion: She played with Barbie dolls when she was a child.
+    comienzo: She used to
+    palabraClave: USED TO
+    respuestasModelo:
+      - She used to play with Barbie dolls when she was a child.
+
+  - tipo: reescribir
+    id: rewrites-modales-used-to-014
+    etiqueta: Examen
+    oracion: When I was young, I took part in a lot of marathons.
+    comienzo: When I was young, I used
+    palabraClave: USED
+    respuestasModelo:
+      - When I was young, I used to take part in a lot of marathons.
+      - I used to take part in a lot of marathons when I was young.
+
+  - tipo: reescribir
+    id: rewrites-modales-used-to-023
+    oracion: Ten years ago my family lived in Rosario, but now we live in Salta.
+    comienzo: My family used to
+    palabraClave: USED TO
+    respuestasModelo:
+      - My family used to live in Rosario, but now we live in Salta.
+      - My family used to live in Rosario ten years ago, but now we live in Salta.
+      - Ten years ago my family used to live in Rosario, but now we live in Salta.
+
+  - tipo: reescribir
+    id: rewrites-modales-used-to-024
+    oracion: When he was young, Carlos didn't like cheese, but now he loves it.
+    comienzo: Carlos didn't use to
+    palabraClave: USED TO
+    respuestasModelo:
+      - Carlos didn't use to like cheese when he was young, but now he loves it.
+      - When he was young, Carlos didn't use to like cheese, but now he loves it.
+      - Carlos never used to like cheese when he was young, but now he loves it.
+      - When he was young, Carlos never used to like cheese, but now he loves it.
+    nota: En negativa y preguntas con did se usa use to (sin -d).
+
+  - tipo: reescribir
+    id: rewrites-used-to-001
+    oracion: "When I was a child, I played football every afternoon, but now I don't."
+    comienzo: "I used to"
+    palabraClave: "USED TO"
+    respuestasModelo:
+      - "I used to play football every afternoon when I was a child, but now I don't."
+      - "When I was a child, I used to play football every afternoon, but now I don't."
+      - "I used to play football every afternoon, but now I don't."
+    nota: "Used to + infinitivo para habitos del pasado que ya no existen."
+
+  - tipo: reescribir
+    id: rewrites-used-to-002
+    oracion: "My grandparents lived in a small village, but now they live in the city."
+    comienzo: "My grandparents used to"
+    palabraClave: "USED TO"
+    respuestasModelo:
+      - "My grandparents used to live in a small village, but now they live in the city."
+    nota: "Used to + infinitivo para estados del pasado."
+
+  - tipo: reescribir
+    id: rewrites-used-to-003
+    oracion: "Lucia had long hair when she was at school, but now it's short."
+    comienzo: "Lucia used to"
+    palabraClave: "USED TO"
+    respuestasModelo:
+      - "Lucia used to have long hair when she was at school, but now it's short."
+      - "When she was at school, Lucia used to have long hair, but now it's short."
+      - "Lucia used to have long hair, but now it's short."
+
+  - tipo: reescribir
+    id: rewrites-used-to-004
+    oracion: "There wasn't a supermarket in our street ten years ago, but now there is."
+    comienzo: "There didn't use to"
+    palabraClave: "USE TO"
+    respuestasModelo:
+      - "There didn't use to be a supermarket in our street ten years ago, but now there is."
+      - "There didn't use to be a supermarket in our street, but now there is."
+      - "Ten years ago there didn't use to be a supermarket in our street, but now there is."
+    nota: "Con didn't se usa use to (sin -d)."
+
+  - tipo: reescribir
+    id: rewrites-used-to-005
+    oracion: "Did you walk to school when you were a child?"
+    comienzo: "Did you use to"
+    palabraClave: "USE TO"
+    respuestasModelo:
+      - "Did you use to walk to school when you were a child?"
+    nota: "En preguntas con did se usa use to (sin -d)."
+
+  - tipo: reescribir
+    id: rewrites-used-to-006
+    oracion: "Emma started working nights last month and it is still strange for her."
+    comienzo: "Emma isn't used to"
+    palabraClave: "USED TO"
+    respuestasModelo:
+      - "Emma isn't used to working nights yet."
+      - "Emma isn't used to working nights."
+      - "Emma isn't used to working at night yet."
+      - "Emma is not used to working nights yet."
+      - "Emma isn't used to working at night."
+    nota: "Be used to + -ing significa estar acostumbrado a algo; no es lo mismo que used to + infinitivo."
+
+  - tipo: reescribir
+    id: rewrites-used-to-007
+    oracion: "Years ago we had a dog, but we don't have one now."
+    comienzo: "We used to"
+    palabraClave: "USED TO"
+    respuestasModelo:
+      - "We used to have a dog years ago, but we don't have one now."
+      - "Years ago we used to have a dog, but we don't have one now."
+      - "We used to have a dog, but we don't have one now."
+

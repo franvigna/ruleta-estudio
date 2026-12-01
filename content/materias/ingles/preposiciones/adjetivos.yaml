@@ -1,0 +1,131 @@
+tema: preposiciones-adjetivos
+ejercicios:
+  - tipo: completar
+    id: preposiciones-dependientes-016
+    consigna: Complete with a preposition.
+    texto: She is very good ___ playing the piano.
+    huecos:
+      - respuestas: [at]
+
+  - tipo: completar
+    id: preposiciones-dependientes-017
+    consigna: Complete with a preposition.
+    texto: My little brother is afraid ___ dogs.
+    huecos:
+      - respuestas: [of]
+
+  - tipo: completar
+    id: preposiciones-dependientes-018
+    consigna: Complete with a preposition.
+    texto: I'm very keen ___ tennis. I play three times a week.
+    huecos:
+      - respuestas: [on]
+
+  - tipo: completar
+    id: preposiciones-dependientes-019
+    consigna: Complete with a preposition.
+    texto: Buenos Aires is famous ___ its steak and its tango.
+    huecos:
+      - respuestas: [for]
+
+  - tipo: completar
+    id: preposiciones-dependientes-020
+    consigna: Complete with a preposition.
+    texto: Her brother is married ___ a doctor.
+    huecos:
+      - respuestas: [to]
+
+  - tipo: completar
+    id: preposiciones-dependientes-022
+    consigna: Complete with a preposition.
+    texto: My dad is very worried ___ the exam results.
+    huecos:
+      - respuestas: [about]
+
+  - tipo: completar
+    id: preposiciones-dependientes-005
+    etiqueta: Examen
+    consigna: Complete with a preposition.
+    texto: My boyfriend went to the party all dressed ___ black.
+    huecos:
+      - respuestas: [in]
+
+  - tipo: completar
+    id: preposiciones-adjetivos-001
+    consigna: "Complete with prepositions."
+    texto: "She's really angry ___ her brother ___ breaking her phone."
+    huecos:
+      - respuestas: [with, at]
+      - respuestas: [about, for]
+  - tipo: completar
+    id: preposiciones-adjetivos-002
+    consigna: "Complete with a preposition."
+    texto: "I'm very close ___ my cousin. We tell each other everything."
+    huecos:
+      - respuestas: [to]
+  - tipo: completar
+    id: preposiciones-adjetivos-003
+    consigna: "Complete with a preposition."
+    texto: "This exam isn't very different ___ the one we did last week."
+    huecos:
+      - respuestas: [from, to, than]
+  - tipo: completar
+    id: preposiciones-adjetivos-004
+    consigna: "Complete with a preposition."
+    texto: "The kids are really excited ___ going to the zoo."
+    huecos:
+      - respuestas: [about]
+  - tipo: completar
+    id: preposiciones-adjetivos-005
+    consigna: "Complete with a preposition."
+    texto: "I'm fed up ___ waiting for the bus in the rain."
+    huecos:
+      - respuestas: [with]
+  - tipo: completar
+    id: preposiciones-adjetivos-006
+    consigna: "Complete with a preposition."
+    texto: "My grandmother is very fond ___ her old cat."
+    huecos:
+      - respuestas: [of]
+  - tipo: completar
+    id: preposiciones-adjetivos-007
+    consigna: "Complete with a preposition."
+    texto: "Fruit and vegetables are good ___ your health."
+    huecos:
+      - respuestas: [for]
+  - tipo: completar
+    id: preposiciones-adjetivos-008
+    consigna: "Complete with a preposition."
+    texto: "Mateo is very interested ___ photography."
+    huecos:
+      - respuestas: [in]
+  - tipo: completar
+    id: preposiciones-adjetivos-009
+    consigna: "Complete with a preposition."
+    texto: "Our teacher is always very kind ___ new students."
+    huecos:
+      - respuestas: [to]
+  - tipo: completar
+    id: preposiciones-adjetivos-010
+    consigna: "Complete with a preposition."
+    texto: "I'm really pleased ___ my exam results."
+    huecos:
+      - respuestas: [with, about]
+  - tipo: completar
+    id: preposiciones-adjetivos-011
+    consigna: "Complete with a preposition."
+    texto: "Ana's parents are very proud ___ her."
+    huecos:
+      - respuestas: [of]
+  - tipo: completar
+    id: preposiciones-adjetivos-012
+    consigna: "Complete with a preposition."
+    texto: "Don't be rude ___ your grandmother. Say thank you for the present."
+    huecos:
+      - respuestas: [to]
+  - tipo: completar
+    id: preposiciones-adjetivos-013
+    consigna: "Complete with a preposition."
+    texto: "I'm tired ___ doing the same thing every day."
+    huecos:
+      - respuestas: [of]

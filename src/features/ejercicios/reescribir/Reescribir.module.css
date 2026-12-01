@@ -11,3 +11,14 @@
   font-weight: 700;
   color: var(--tinta);
 }
+
+.parecida {
+  display: grid;
+  gap: 4px;
+  border-left: 4px solid var(--parecida-borde);
+  padding-left: 10px;
+}
+
+.parecida p:first-child {
+  font-weight: 700;
+}

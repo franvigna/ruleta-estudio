@@ -38,8 +38,9 @@
   box-shadow: var(--sombra-boton);
 }
 
-.chip[aria-disabled='true'] {
-  cursor: not-allowed;
+.todo.activa {
+  background: var(--tinta);
+  color: var(--papel);
 }
 
 .punto {

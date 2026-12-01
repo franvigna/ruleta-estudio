@@ -1,0 +1,156 @@
+tema: vocabulario-food
+ejercicios:
+  - tipo: definicion
+    id: vocabulario-food-001
+    definicion: "A sea animal with a hard shell and two big claws that walks sideways. (c___)"
+    respuestas: ["crab","crabs"]
+  - tipo: definicion
+    id: vocabulario-food-002
+    definicion: "A large dark sea animal with big claws that turns red when cooked. (l___)"
+    respuestas: ["lobster","lobsters"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-009
+    definicion: "Small shellfish with a dark shell in two parts, often cooked in white wine. (m___)"
+    respuestas: ["mussels","mussel"]
+  - tipo: definicion
+    id: vocabulario-food-003
+    definicion: "Small pink sea animals with a tail, eaten as seafood. (p___)"
+    respuestas: ["prawns","prawn","shrimp","shrimps"]
+    nota: "BrE prawns; AmE shrimp."
+  - tipo: definicion
+    id: vocabulario-comida-personas-008
+    definicion: "A pink fish that is often eaten smoked or grilled. (s___)"
+    respuestas: ["salmon"]
+  - tipo: definicion
+    id: vocabulario-food-004
+    definicion: "A sea animal with a soft body and long arms (tentacles), often eaten in rings. (s___)"
+    respuestas: ["squid","squids"]
+  - tipo: definicion
+    id: vocabulario-food-005
+    definicion: "A large sea fish with dark red meat, often sold in cans. (t___)"
+    respuestas: ["tuna"]
+  - tipo: definicion
+    id: vocabulario-food-006
+    definicion: "Meat from a cow. (b___)"
+    respuestas: ["beef"]
+  - tipo: definicion
+    id: vocabulario-food-007
+    definicion: "Meat from a bird that people keep on farms for its eggs and meat. (c___)"
+    respuestas: ["chicken"]
+  - tipo: definicion
+    id: vocabulario-food-008
+    definicion: "Meat from a water bird with a flat beak. (d___)"
+    respuestas: ["duck"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-010
+    definicion: "Meat from a young sheep. (l___)"
+    respuestas: ["lamb"]
+  - tipo: definicion
+    id: vocabulario-food-009
+    definicion: "Meat from a pig. (p___)"
+    respuestas: ["pork"]
+  - tipo: definicion
+    id: vocabulario-food-010
+    definicion: "A long dark purple vegetable with a shiny skin, used in moussaka. (a___)"
+    respuestas: ["aubergine","aubergines","eggplant","eggplants"]
+    nota: "BrE aubergine; AmE eggplant."
+  - tipo: definicion
+    id: vocabulario-food-011
+    definicion: "A green fruit with a large stone and soft flesh, used to make guacamole. (a___)"
+    respuestas: ["avocado","avocados"]
+  - tipo: definicion
+    id: vocabulario-food-012
+    definicion: "A round dark purple root vegetable that is often cooked or pickled. (b___)"
+    respuestas: ["beetroot","beetroots","beet","beets"]
+  - tipo: definicion
+    id: vocabulario-food-013
+    definicion: "A large round vegetable with thick green leaves. (c___)"
+    respuestas: ["cabbage","cabbages"]
+  - tipo: definicion
+    id: vocabulario-food-014
+    definicion: "Small round red fruits with a stone, that grow on trees. (c___)"
+    respuestas: ["cherries","cherry"]
+  - tipo: definicion
+    id: vocabulario-food-015
+    definicion: "A long thin green vegetable that looks like a small cucumber but is always cooked. (c___)"
+    respuestas: ["courgette","courgettes","zucchini","zucchinis"]
+    nota: "BrE courgette; AmE zucchini."
+  - tipo: definicion
+    id: vocabulario-comida-personas-001
+    definicion: "Long vegetable with dark green skin that is usually eaten raw. (c___)"
+    respuestas: ["cucumber"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-food-016
+    definicion: "Small green or purple fruits that grow in bunches and are used to make wine. (g___)"
+    respuestas: ["grapes","grape"]
+  - tipo: definicion
+    id: vocabulario-food-017
+    definicion: "Long thin vegetables, the colour of grass, that you cook and eat whole, pod and all. (g___ b___)"
+    respuestas: ["green beans","green bean"]
+  - tipo: definicion
+    id: vocabulario-food-018
+    definicion: "A yellow fruit with a very sour taste and a lot of juice. (l___)"
+    respuestas: ["lemon","lemons"]
+  - tipo: definicion
+    id: vocabulario-food-019
+    definicion: "A sweet tropical fruit with orange-yellow flesh and a large stone. (m___)"
+    respuestas: ["mango","mangoes","mangos"]
+  - tipo: definicion
+    id: vocabulario-food-020
+    definicion: "A large round fruit with a hard skin and sweet, juicy flesh. (m___)"
+    respuestas: ["melon","melons"]
+  - tipo: definicion
+    id: vocabulario-food-021
+    definicion: "A soft round fruit with a slightly furry orange-yellow skin and a large stone. (p___)"
+    respuestas: ["peach","peaches"]
+  - tipo: definicion
+    id: vocabulario-food-022
+    definicion: "A sweet fruit that is wide at the bottom and narrow at the top. (p___)"
+    respuestas: ["pear","pears"]
+  - tipo: definicion
+    id: vocabulario-food-023
+    definicion: "Small soft red fruits made of many tiny round parts, that grow on bushes. (r___)"
+    respuestas: ["raspberries","raspberry"]
+  - tipo: definicion
+    id: vocabulario-food-024
+    definicion: "A sweet hollow vegetable with seeds inside, the colour of a ripe tomato. (r___ p___)"
+    respuestas: ["red pepper","red peppers","red bell pepper","red bell peppers"]
+  - tipo: definicion
+    id: vocabulario-food-025
+    definicion: "Cooked in an oven without extra oil, like bread, cakes, or potatoes with their skin on. (b___)"
+    respuestas: ["baked"]
+  - tipo: definicion
+    id: vocabulario-food-026
+    definicion: "Cooked in water that is very hot and bubbling. (b___)"
+    respuestas: ["boiled"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-007
+    definicion: "Cooked in hot oil. (f___)"
+    respuestas: ["fried"]
+    ejemplo: "I don't eat ___ food very often."
+  - tipo: definicion
+    id: vocabulario-food-027
+    definicion: "Cooked under or over strong direct heat. (g___)"
+    respuestas: ["grilled"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-002
+    definicion: "To cook food, especially meat in an oven or over a fire. (r___)"
+    respuestas: ["roast"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-food-028
+    definicion: "Cooked using the hot gas that rises from boiling water. (s___)"
+    respuestas: ["steamed"]
+  - tipo: definicion
+    id: vocabulario-food-029
+    definicion: "To have a meal in a restaurant instead of at home. (e___ o___)"
+    respuestas: ["eat out","eating out","ate out"]
+  - tipo: definicion
+    id: vocabulario-food-030
+    definicion: "To eat or drink less of something. (c___ d___ o___)"
+    respuestas: ["cut down on","cut down"]
+  - tipo: definicion
+    id: vocabulario-food-031
+    definicion: "To stop eating or drinking something completely. (c___ o___)"
+    respuestas: ["cut out"]

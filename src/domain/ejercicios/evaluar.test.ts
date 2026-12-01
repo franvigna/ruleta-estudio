@@ -3,6 +3,7 @@ import { rngSecuencia } from '../random';
 import type { Completar, Ejercicio, OpcionMultiple, Reescribir, Unir } from '../types';
 import {
   coincideConModelo,
+  compararConModelo,
   esParCorrecto,
   evaluarCompletar,
   evaluarOpcion,
@@ -55,10 +56,20 @@ describe('completar', () => {
     expect(evaluarCompletar(completar, ['Was built', 'has not changed'])).toEqual({
       correcto: true,
       porHueco: [true, true],
+      niveles: ['exacta', 'exacta'],
+      nivel: 'exacta',
     });
     expect(evaluarCompletar(completar, ['built', ''])).toEqual({
       correcto: false,
       porHueco: [false, false],
+      niveles: ['distinta', 'distinta'],
+      nivel: 'distinta',
+    });
+    // Un error de tipeo en un hueco: parecida, decide el usuario.
+    expect(evaluarCompletar(completar, ['was built', 'has not chagned'])).toMatchObject({
+      correcto: false,
+      niveles: ['exacta', 'parecida'],
+      nivel: 'parecida',
     });
     expect(evaluarCompletar(completar, ['was built']).porHueco).toEqual([true, false]);
   });
@@ -104,6 +115,14 @@ describe('reescribir', () => {
     expect(coincideConModelo(reescribir, 'where I lived.')).toBe(true);
     expect(coincideConModelo(reescribir, 'where do I live')).toBe(false);
     expect(coincideConModelo(reescribir, '   ')).toBe(false);
+    expect(compararConModelo(reescribir, 'She asked me where I lived')).toEqual({
+      nivel: 'exacta',
+    });
+    expect(compararConModelo(reescribir, 'where I live')).toMatchObject({
+      nivel: 'parecida',
+      diferencia: { tuya: 'live', esperada: 'lived' },
+    });
+    expect(compararConModelo(reescribir, '')).toEqual({ nivel: 'distinta' });
   });
 });
 

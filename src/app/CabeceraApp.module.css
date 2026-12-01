@@ -10,7 +10,8 @@
   pointer-events: none;
 }
 
-.cabecera > * {
+.cabecera > *,
+.derecha > * {
   pointer-events: auto;
 }
 
@@ -59,19 +60,30 @@
   justify-self: center;
 }
 
-.tema {
+.derecha {
   grid-column: 3;
   justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 @media (max-width: 480px) {
   .cabecera {
     right: max(12px, env(safe-area-inset-right));
     left: max(12px, env(safe-area-inset-left));
+    grid-template-columns: auto auto minmax(0, 1fr);
+    column-gap: 8px;
   }
 
+  /* En pantallas chicas Progreso va junto a volver: la racha necesita el lugar. */
   .progreso {
+    justify-self: start;
     padding-right: 12px;
     padding-left: 12px;
+  }
+
+  .derecha {
+    gap: 6px;
   }
 }

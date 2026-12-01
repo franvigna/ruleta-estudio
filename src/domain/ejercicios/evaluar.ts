@@ -1,12 +1,23 @@
 import { mezclar, type Rng } from '../random';
 import type { Completar, Definicion, OpcionMultiple, Par, Reescribir, Unir } from '../types';
-import { coincide } from './comparar';
+import {
+  comparar,
+  coincide,
+  nivelConjunto,
+  type Comparacion,
+  type NivelCoincidencia,
+} from './comparar';
 import { limpiar } from './normalizar';
 
 /** Evaluaciones puras por tipo. Los componentes de features/ejercicios las usan. */
 
 export function evaluarDefinicion(ej: Definicion, entrada: string): boolean {
   return coincide(entrada, ej.respuestas);
+}
+
+/** Como evaluarDefinicion, pero detecta respuestas parecidas (por ejemplo, un error de tipeo). */
+export function compararDefinicion(ej: Definicion, entrada: string): Comparacion {
+  return comparar(entrada, ej.respuestas);
 }
 
 /** Marcador de hueco en el texto de "completar". */
@@ -20,11 +31,16 @@ export function tramosDeTexto(texto: string): string[] {
 export interface EvaluacionCompletar {
   readonly correcto: boolean;
   readonly porHueco: readonly boolean[];
+  /** Nivel de coincidencia de cada hueco. */
+  readonly niveles: readonly NivelCoincidencia[];
+  /** exacta si todos lo son; distinta si alguno lo es; si no, parecida. */
+  readonly nivel: NivelCoincidencia;
 }
 
 export function evaluarCompletar(ej: Completar, valores: readonly string[]): EvaluacionCompletar {
-  const porHueco = ej.huecos.map((h, i) => coincide(valores[i] ?? '', h.respuestas));
-  return { correcto: porHueco.every(Boolean), porHueco };
+  const niveles = ej.huecos.map((h, i) => comparar(valores[i] ?? '', h.respuestas).nivel);
+  const porHueco = niveles.map((n) => n === 'exacta');
+  return { correcto: porHueco.every(Boolean), porHueco, niveles, nivel: nivelConjunto(niveles) };
 }
 
 export function evaluarOpcion(ej: OpcionMultiple, indice: number): boolean {
@@ -69,13 +85,21 @@ export function resultadoUnir(errores: number): 'si' | 'no' {
 }
 
 /**
- * Para reescribir (autoevaluacion): indica si lo escrito coincide con un modelo.
+ * Para reescribir (autoevaluacion): compara lo escrito con las respuestas modelo.
  * Acepta que el usuario escriba la oracion completa o solo la continuacion del comienzo.
  */
-export function coincideConModelo(ej: Reescribir, entrada: string): boolean {
-  if (limpiar(entrada) === '') return false;
+export function compararConModelo(ej: Reescribir, entrada: string): Comparacion {
+  if (limpiar(entrada) === '') return { nivel: 'distinta' };
   const completa = limpiar(entrada).startsWith(limpiar(ej.comienzo))
     ? entrada
     : `${ej.comienzo} ${entrada}`;
-  return coincide(completa, ej.respuestasModelo) || coincide(entrada, ej.respuestasModelo);
+  const a = comparar(completa, ej.respuestasModelo);
+  if (a.nivel === 'exacta') return a;
+  const b = comparar(entrada, ej.respuestasModelo);
+  if (b.nivel === 'exacta') return b;
+  return a.nivel === 'parecida' ? a : b;
+}
+
+export function coincideConModelo(ej: Reescribir, entrada: string): boolean {
+  return compararConModelo(ej, entrada).nivel === 'exacta';
 }

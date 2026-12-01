@@ -1,9 +1,10 @@
 import { useId, useState, type FormEvent } from 'react';
-import { evaluarDefinicion } from '../../../domain/ejercicios/evaluar';
+import type { Comparacion } from '../../../domain/ejercicios/comparar';
+import { compararDefinicion } from '../../../domain/ejercicios/evaluar';
 import type { Definicion as TipoDefinicion } from '../../../domain/types';
 import { Boton } from '../../../shared/ui';
 import estilos from '../comun/comun.module.css';
-import { ListaRespuestas, Resultado } from '../comun/Resultado';
+import { ListaRespuestas, Resultado, TextoDiferencia } from '../comun/Resultado';
 import type { PropsEjercicio } from '../tipos';
 
 /** "Write the word": definicion o pista, el usuario escribe la palabra. */
@@ -15,14 +16,19 @@ export function Definicion({
 }: PropsEjercicio<TipoDefinicion>) {
   const id = useId();
   const [valor, setValor] = useState('');
-  const [correcto, setCorrecto] = useState<boolean | null>(null);
+  const [comparacion, setComparacion] = useState<Comparacion | null>(null);
+  const nivel = comparacion?.nivel;
 
   const comprobar = (e: FormEvent) => {
     e.preventDefault();
-    if (correcto !== null || valor.trim() === '') return;
-    const ok = evaluarDefinicion(ejercicio, valor);
-    setCorrecto(ok);
-    alResolver({ modo: 'auto', marca: ok ? 'si' : 'no' });
+    if (comparacion !== null || valor.trim() === '') return;
+    const r = compararDefinicion(ejercicio, valor);
+    setComparacion(r);
+    alResolver(
+      r.nivel === 'parecida'
+        ? { modo: 'autoevaluacion' }
+        : { modo: 'auto', marca: r.nivel === 'exacta' ? 'si' : 'no' },
+    );
   };
 
   return (
@@ -38,31 +44,36 @@ export function Definicion({
           id={id}
           className={[
             estilos.campo,
-            correcto === true ? estilos.campoOk : '',
-            correcto === false ? estilos.campoMal : '',
+            nivel === 'exacta' ? estilos.campoOk : '',
+            nivel === 'parecida' ? estilos.campoParecido : '',
+            nivel === 'distinta' ? estilos.campoMal : '',
           ].join(' ')}
           value={valor}
           onChange={(e) => setValor(e.target.value)}
-          disabled={correcto !== null}
+          disabled={comparacion !== null}
           autoComplete="off"
           autoCapitalize="off"
           spellCheck={false}
         />
-        {correcto === null ? (
+        {comparacion === null ? (
           <Boton type="submit" disabled={valor.trim() === ''}>
             Comprobar
           </Boton>
         ) : null}
       </form>
-      {correcto !== null ? (
+      {comparacion !== null ? (
         <Resultado
-          correcto={correcto}
+          correcto={comparacion.nivel === 'exacta'}
+          parecido={comparacion.nivel === 'parecida'}
+          diferencia={
+            comparacion.diferencia ? <TextoDiferencia {...comparacion.diferencia} /> : undefined
+          }
           respuesta={<ListaRespuestas respuestas={ejercicio.respuestas} />}
           marca={marca}
           alMarcarCorrecta={alMarcarCorrecta}
         />
       ) : null}
-      {correcto !== null && ejercicio.nota ? (
+      {comparacion !== null && ejercicio.nota ? (
         <p className={estilos.secundario}>{ejercicio.nota}</p>
       ) : null}
     </div>

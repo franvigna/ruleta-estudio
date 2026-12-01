@@ -5,6 +5,13 @@ import estilos from './comun.module.css';
 
 export interface ResultadoProps {
   correcto: boolean;
+  /**
+   * Respuesta muy parecida (tipeo o una palabra): no se corrige sola, decide el usuario
+   * con "Me la sabia / No me la sabia".
+   */
+  parecido?: boolean;
+  /** Detalle de la diferencia, para "parecido". */
+  diferencia?: ReactNode;
   /** Respuesta correcta para mostrar cuando no coincide (o como confirmacion). */
   respuesta?: ReactNode;
   marca: Marca | undefined;
@@ -12,7 +19,35 @@ export interface ResultadoProps {
 }
 
 /** Resultado de una autocorreccion. Se anuncia con aria-live. */
-export function Resultado({ correcto, respuesta, marca, alMarcarCorrecta }: ResultadoProps) {
+export function Resultado({
+  correcto,
+  parecido = false,
+  diferencia,
+  respuesta,
+  marca,
+  alMarcarCorrecta,
+}: ResultadoProps) {
+  if (!correcto && parecido) {
+    return (
+      <div className={`${estilos.resultado} ${estilos.parecida}`} role="status" aria-live="polite">
+        <p className={estilos.titulo}>Muy parecida</p>
+        {diferencia}
+        {respuesta !== undefined ? (
+          <div>
+            <p>Respuesta esperada:</p>
+            {respuesta}
+          </div>
+        ) : null}
+        <p className={estilos.secundario}>
+          {marca === undefined
+            ? 'Revisá la diferencia y marcá abajo si te la sabías.'
+            : marca === 'si'
+              ? 'La marcaste como sabida.'
+              : 'La marcaste como no sabida.'}
+        </p>
+      </div>
+    );
+  }
   const corregidaAMano = !correcto && marca === 'si';
   return (
     <div
@@ -49,5 +84,16 @@ export function ListaRespuestas({ respuestas }: { respuestas: readonly string[] 
         <li key={r}>{r}</li>
       ))}
     </ul>
+  );
+}
+
+/** Explica la unica palabra distinta entre lo escrito y lo esperado. */
+export function TextoDiferencia({ tuya, esperada }: { tuya: string; esperada: string }) {
+  if (tuya === '') return <p>Te falta "{esperada}".</p>;
+  if (esperada === '') return <p>Te sobra "{tuya}".</p>;
+  return (
+    <p>
+      Escribiste "{tuya}" y se esperaba "{esperada}".
+    </p>
   );
 }

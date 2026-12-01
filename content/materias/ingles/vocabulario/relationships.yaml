@@ -1,0 +1,85 @@
+tema: vocabulario-relationships
+ejercicios:
+  - tipo: definicion
+    id: vocabulario-relationships-001
+    definicion: "Two people who are married or in a romantic relationship. (c___)"
+    respuestas: ["couple","couples"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-005
+    definicion: "Your husband, wife, boyfriend or girlfriend. (p___)"
+    respuestas: ["partner"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-relationships-002
+    definicion: "The person that you are engaged to be married to. (f___)"
+    respuestas: ["fiancé","fiance","fiancée","fiancee"]
+  - tipo: definicion
+    id: vocabulario-relationships-003
+    definicion: "A person that you share an apartment with (BrE). (f___)"
+    respuestas: ["flatmate","flat-mate","flat mate","roommate","flatmates"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-012
+    definicion: "A person that you work with. (c___)"
+    respuestas: ["colleague","co-worker","coworker"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-011
+    definicion: "A person that you used to have a romantic relationship with (informal). (e_)"
+    respuestas: ["ex"]
+  - tipo: definicion
+    id: vocabulario-relationships-004
+    definicion: "A person you know very well and trust, who you can talk to about anything. (c___ f___)"
+    respuestas: ["close friend","close friends"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-013
+    definicion: "A person who is in the same class as you at school or college. (c___)"
+    respuestas: ["classmate"]
+  - tipo: definicion
+    id: vocabulario-relationships-005
+    definicion: "To see and talk to somebody for the first time. (m___)"
+    respuestas: ["meet","met"]
+  - tipo: definicion
+    id: vocabulario-relationships-006
+    definicion: "To learn more about somebody by spending time with them. (g___ t___ k___)"
+    respuestas: ["get to know","got to know"]
+  - tipo: definicion
+    id: vocabulario-relationships-007
+    definicion: "To start liking somebody and spending time with them, but not romantically. (b___ f___)"
+    respuestas: ["become friends","became friends"]
+    ejemplo: "We were in the same class and we soon ___."
+  - tipo: definicion
+    id: vocabulario-relationships-008
+    definicion: "To share the same interests or experiences with somebody. (h___ i___ c___)"
+    respuestas: ["have in common","had in common","have something in common","had something in common"]
+  - tipo: definicion
+    id: vocabulario-relationships-009
+    definicion: "To start a romantic relationship with somebody. (g___ o___ t___)"
+    respuestas: ["go out together","went out together","go out","went out"]
+  - tipo: definicion
+    id: vocabulario-relationships-010
+    definicion: "To be a couple; to stay in a relationship. (b___ t___)"
+    respuestas: ["be together","were together","was together","been together","are together"]
+    ejemplo: "They ___ for ten years before they got married."
+  - tipo: definicion
+    id: vocabulario-relationships-011
+    definicion: "To end a romantic relationship. (b___ u___)"
+    respuestas: ["break up","broke up"]
+  - tipo: definicion
+    id: vocabulario-relationships-012
+    definicion: "To stop communicating with somebody you used to know well. (l___ t___)"
+    respuestas: ["lose touch","lost touch"]
+  - tipo: definicion
+    id: vocabulario-relationships-013
+    definicion: "To contact somebody by phone, message, or email. (g___ i___ t___)"
+    respuestas: ["get in touch","got in touch"]
+  - tipo: definicion
+    id: vocabulario-relationships-014
+    definicion: "To have a good, friendly relationship with somebody. (g___ o___)"
+    respuestas: ["get on","got on","get on with","got on with","get along","got along"]
+  - tipo: definicion
+    id: vocabulario-relationships-015
+    definicion: "To ask somebody to marry you. (p___)"
+    respuestas: ["propose","proposed"]
+  - tipo: definicion
+    id: vocabulario-relationships-016
+    definicion: "To become husband and wife in a ceremony. (g___ m___)"
+    respuestas: ["get married","got married"]

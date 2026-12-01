@@ -1,0 +1,143 @@
+tema: vocabulario-cinema
+ejercicios:
+  - tipo: definicion
+    id: vocabulario-cinema-001
+    definicion: "A serious film about real life or people's problems, with a story that makes you feel strong emotions. (d____)"
+    respuestas: ["drama"]
+  - tipo: definicion
+    id: vocabulario-cinema-002
+    definicion: "A film with a lot of fights, chases and exciting physical scenes. (a____ f___)"
+    respuestas: ["action film", "action movie", "action"]
+  - tipo: definicion
+    id: vocabulario-cinema-003
+    definicion: "A film made with drawings or computer images, often for children. (a________)"
+    respuestas: ["animation", "animated film", "cartoon"]
+  - tipo: definicion
+    id: vocabulario-cinema-004
+    definicion: "A film that makes you laugh. (c_____)"
+    respuestas: ["comedy"]
+  - tipo: definicion
+    id: vocabulario-cinema-005
+    definicion: "A film about events or people from the past. (h________ f___)"
+    respuestas: ["historical film", "historical movie", "history film"]
+  - tipo: definicion
+    id: vocabulario-cinema-006
+    definicion: "A film that is meant to frighten you. (h_____ f___)"
+    respuestas: ["horror film", "horror movie", "horror"]
+  - tipo: definicion
+    id: vocabulario-cinema-007
+    definicion: "A film in which the characters sing and dance. (m______)"
+    respuestas: ["musical"]
+  - tipo: definicion
+    id: vocabulario-cinema-008
+    definicion: "A funny film about two people falling in love. (r__-c__)"
+    respuestas: ["rom-com", "rom com", "romcom", "romantic comedy"]
+  - tipo: definicion
+    id: vocabulario-cinema-009
+    definicion: "A film about the future, space or advanced technology. (s_____ f______ f___)"
+    respuestas: ["science fiction film", "science fiction", "sci-fi", "sci-fi film", "science-fiction film"]
+  - tipo: definicion
+    id: vocabulario-cinema-010
+    definicion: "An exciting film full of danger and suspense that keeps you nervous until the end. (t______)"
+    respuestas: ["thriller"]
+  - tipo: definicion
+    id: vocabulario-cinema-011
+    definicion: "A film about soldiers and battles. (w__ f___)"
+    respuestas: ["war film", "war movie"]
+  - tipo: definicion
+    id: vocabulario-cinema-012
+    definicion: "A film about cowboys in the American West. (w______)"
+    respuestas: ["western"]
+  - tipo: definicion
+    id: vocabulario-cinema-013
+    definicion: "The people who watch a film in a cinema. (a______)"
+    respuestas: ["audience"]
+  - tipo: definicion
+    id: vocabulario-cinema-014
+    definicion: "All the people who act in a film. (c___)"
+    respuestas: ["cast"]
+  - tipo: definicion
+    id: vocabulario-cinema-015
+    definicion: "The most important actor in a film. (s___)"
+    respuestas: ["star"]
+    ejemplo: "The ___ of the film won an award for best actor."
+  - tipo: definicion
+    id: vocabulario-cinema-016
+    definicion: "A person who is paid to play a very small part in a film, usually in a crowd. (e____)"
+    respuestas: ["extra"]
+  - tipo: definicion
+    id: vocabulario-cinema-017
+    definicion: "A part of a film that happens in one place. (s____)"
+    respuestas: ["scene"]
+  - tipo: definicion
+    id: vocabulario-cinema-018
+    definicion: "The words that the actors say in a film. (s_____)"
+    respuestas: ["script"]
+  - tipo: definicion
+    id: vocabulario-cinema-019
+    definicion: "The place where a film is being made, with the scenery used for it. (s__)"
+    respuestas: ["set"]
+    ejemplo: "The actors have to be on ___ at six in the morning to start filming."
+  - tipo: definicion
+    id: vocabulario-cinema-020
+    definicion: "Images in a film, often created by a computer, for example explosions or monsters. (s______ e______)"
+    respuestas: ["special effects", "special effect"]
+  - tipo: definicion
+    id: vocabulario-cinema-021
+    definicion: "Said of a film that is an adaptation of a true story or a book: it is ___ a true story. (b____ o_)"
+    respuestas: ["based on", "is based on", "be based on"]
+    ejemplo: "The film is ___ the life of a famous opera singer."
+  - tipo: definicion
+    id: vocabulario-cinema-022
+    definicion: "Said of a film that takes place in a particular place and time: it is ___ New York in the 1940s. (s__ i_)"
+    respuestas: ["set in", "is set in", "be set in"]
+    ejemplo: "The film is ___ New York during the 1940s."
+  - tipo: definicion
+    id: vocabulario-cinema-023
+    definicion: "Used to say who was in charge of making a film and told the actors what to do. (d___ b___)"
+    respuestas: ["directed by", "is directed by", "be directed by"]
+    ejemplo: "The film is ___ Stephen Frears."
+  - tipo: definicion
+    id: vocabulario-cinema-024
+    definicion: "To act the role of a character in a film. (p___ t__ p___ o_)"
+    respuestas: ["play the part of", "plays the part of", "played the part of", "play the role of", "plays the role of"]
+    ejemplo: "Hugh Grant ___ Florence's husband."
+  - tipo: definicion
+    id: vocabulario-cinema-025
+    definicion: "Filmed outside the studio, in a real place. (o_ l_______)"
+    respuestas: ["on location"]
+    ejemplo: "The film was shot ___ in Liverpool."
+  - tipo: definicion
+    id: vocabulario-cinema-026
+    definicion: "Said of a film whose words are spoken in another language by different actors: the film is ___ into that language. (d_____)"
+    respuestas: ["dubbed", "is dubbed", "be dubbed"]
+    ejemplo: "The film is ___ into other languages."
+  - tipo: definicion
+    id: vocabulario-ocio-003
+    definicion: "Article giving an opinion on a film, a book, etc. (r_____)"
+    respuestas: ["review"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-ocio-007
+    definicion: "A film that continues the story of an earlier film. (s_____)"
+    respuestas: ["sequel"]
+  - tipo: definicion
+    id: vocabulario-ocio-008
+    definicion: "The story of a film or book. (p___)"
+    respuestas: ["plot"]
+  - tipo: definicion
+    id: vocabulario-ocio-009
+    definicion: "A series of short scenes from a film, shown in advance to advertise it. (t______)"
+    respuestas: ["trailer"]
+  - tipo: definicion
+    id: vocabulario-ocio-010
+    definicion: "The music of a film. (s_________)"
+    respuestas: ["soundtrack", "score"]
+  - tipo: definicion
+    id: vocabulario-ocio-011
+    definicion: "The translation of the dialogue of a film, shown at the bottom of the screen. (s________)"
+    respuestas: ["subtitles"]
+  - tipo: definicion
+    id: vocabulario-ocio-012
+    definicion: "A person who writes opinions about new films for newspapers or magazines. (c_____)"
+    respuestas: ["critic"]

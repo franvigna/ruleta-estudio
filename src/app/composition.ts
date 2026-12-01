@@ -4,6 +4,7 @@ import { crearContenidoRepo } from '../infra/contenido-repo';
 import { crearFiltrosLocalStorage, crearFiltrosMemoria } from '../infra/filtros-repo';
 import { crearLocalStorageRepo } from '../infra/local-storage-repo';
 import { crearMemoryRepo } from '../infra/memory-repo';
+import { crearRachaLocalStorage, crearRachaMemoria } from '../infra/racha-repo';
 import { migrarV1aV2, type ResultadoMigracion } from '../infra/migraciones';
 import type { AlmacenClaveValor } from '../infra/progreso-repo';
 import type { Animador } from '../features/ruleta';
@@ -50,6 +51,7 @@ export function crearDependencias(w: Window = window): Dependencias {
     reducido: w.matchMedia('(prefers-reduced-motion: reduce)').matches,
     estrategia: azarPendientes,
     filtrosRepo: almacen ? crearFiltrosLocalStorage(almacen) : crearFiltrosMemoria(),
+    rachaRepo: almacen ? crearRachaLocalStorage(almacen) : crearRachaMemoria(),
     migracion,
   };
 }

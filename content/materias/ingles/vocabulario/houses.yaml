@@ -1,0 +1,131 @@
+tema: vocabulario-houses
+ejercicios:
+  - tipo: definicion
+    id: vocabulario-houses-001
+    definicion: "The land outside towns and cities, with fields and farms. (c______)"
+    respuestas: ["country", "countryside", "the country"]
+    ejemplo: "I live in the ___, surrounded by fields."
+  - tipo: definicion
+    id: vocabulario-houses-002
+    definicion: "The parts of a town or city that are far from the centre. (o________)"
+    respuestas: ["outskirts", "the outskirts"]
+  - tipo: definicion
+    id: vocabulario-houses-003
+    definicion: "A very small place where people live in the country, smaller than a town. (v_____)"
+    respuestas: ["village"]
+  - tipo: definicion
+    id: vocabulario-houses-004
+    definicion: "A place where people live and work, bigger than a village but smaller than a city. (t___)"
+    respuestas: ["town"]
+  - tipo: definicion
+    id: vocabulario-houses-005
+    definicion: "A very large and important place where many people live and work. (c___)"
+    respuestas: ["city"]
+  - tipo: definicion
+    id: vocabulario-houses-006
+    definicion: "The land next to the sea. (c____)"
+    respuestas: ["coast", "the coast"]
+    ejemplo: "I live in a small town on the east ___."
+  - tipo: definicion
+    id: vocabulario-houses-007
+    definicion: "A tall building divided into separate homes on different floors. (b____ o_ f____)"
+    respuestas: ["block of flats", "apartment block", "block of apartments", "apartment building"]
+  - tipo: definicion
+    id: vocabulario-houses-008
+    definicion: "An area of houses near the edge of a big city, where many people live. (s_____)"
+    respuestas: ["suburb"]
+  - tipo: definicion
+    id: vocabulario-houses-009
+    definicion: "A small old house in the country. (c______)"
+    respuestas: ["cottage"]
+  - tipo: definicion
+    id: vocabulario-houses-010
+    definicion: "A small platform with a fence that sticks out from the wall of a building, above the ground. (b______)"
+    respuestas: ["balcony"]
+  - tipo: definicion
+    id: vocabulario-houses-011
+    definicion: "A floor or room of a house that is below the level of the ground. (b_______)"
+    respuestas: ["basement"]
+  - tipo: definicion
+    id: vocabulario-houses-012
+    definicion: "The tall pipe on top of a house through which smoke goes out. (c______)"
+    respuestas: ["chimney"]
+  - tipo: definicion
+    id: vocabulario-houses-013
+    definicion: "The place where you go into a building. (e______)"
+    respuestas: ["entrance"]
+  - tipo: definicion
+    id: vocabulario-houses-014
+    definicion: "The door in a fence or wall around a garden. (g___)"
+    respuestas: ["gate"]
+  - tipo: definicion
+    id: vocabulario-houses-015
+    definicion: "The floor of a building that is at the same level as the street. (g_____ f____)"
+    respuestas: ["ground floor", "first floor"]
+  - tipo: definicion
+    id: vocabulario-houses-016
+    definicion: "A narrow way made for people to walk along, for example through a garden. (p___)"
+    respuestas: ["path"]
+  - tipo: definicion
+    id: vocabulario-houses-017
+    definicion: "The cover on top of a building. (r___)"
+    respuestas: ["roof"]
+  - tipo: definicion
+    id: vocabulario-houses-018
+    definicion: "A set of flat places, one above the other, that you walk up to reach a higher level. (s____)"
+    respuestas: ["steps", "stairs"]
+  - tipo: definicion
+    id: vocabulario-houses-019
+    definicion: "A flat area outside a house where you can sit and eat. (t______)"
+    respuestas: ["terrace", "patio"]
+  - tipo: definicion
+    id: vocabulario-houses-020
+    definicion: "The highest floor of a building. (t__ f____)"
+    respuestas: ["top floor"]
+  - tipo: definicion
+    id: vocabulario-houses-021
+    definicion: "A structure of stone or brick that surrounds a garden or forms the side of a building. (w___)"
+    respuestas: ["wall"]
+  - tipo: definicion
+    id: vocabulario-houses-022
+    definicion: "The hard material from rock that people use to build old houses and walls. (s____)"
+    respuestas: ["stone"]
+    ejemplo: "It's an old house made of ___."
+  - tipo: definicion
+    id: vocabulario-houses-023
+    definicion: "The flat surface at the top of a room, above your head. (c______)"
+    respuestas: ["ceiling", "ceilings"]
+  - tipo: definicion
+    id: vocabulario-houses-024
+    definicion: "Wood or coal burning in an uncovered place in the wall of a room, to keep it warm. (o___ f___)"
+    respuestas: ["open fire"]
+    ejemplo: "There's an ___ in the living room."
+  - tipo: definicion
+    id: vocabulario-houses-025
+    definicion: "The place in a wall where you burn wood or coal to heat a room. (f_________)"
+    respuestas: ["fireplace"]
+  - tipo: definicion
+    id: vocabulario-houses-026
+    definicion: "Warm, comfortable and pleasant, especially when it is cold outside. (c___)"
+    respuestas: ["cosy", "cozy"]
+  - tipo: definicion
+    id: vocabulario-houses-027
+    definicion: "Of the newest style, not old. (m_____)"
+    respuestas: ["modern"]
+  - tipo: definicion
+    id: vocabulario-houses-028
+    definicion: "A room or flat that is large, with a lot of space inside. (s______)"
+    respuestas: ["spacious"]
+  - tipo: definicion
+    id: vocabulario-houses-029
+    definicion: "Full of natural light, bright. (l____)"
+    respuestas: ["light", "bright"]
+    ejemplo: "My flat is very ___, with big windows."
+  - tipo: definicion
+    id: vocabulario-houses-030
+    definicion: "The surface you walk on in a room, made of a natural material that comes from trees. (w___ f___)"
+    respuestas: ["wooden floors", "wooden floor", "wood floors", "wooden"]
+  - tipo: definicion
+    id: vocabulario-ocio-018
+    definicion: "The room at the top of a house, just under the roof. (a____)"
+    respuestas: ["attic"]

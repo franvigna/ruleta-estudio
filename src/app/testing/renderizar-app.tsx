@@ -9,8 +9,10 @@ import { crearFiltrosMemoria, type FiltrosRepositorio } from '../../infra/filtro
 import { crearContenidoRepo } from '../../infra/contenido-repo';
 import { crearMemoryRepo } from '../../infra/memory-repo';
 import type { ProgresoRepositorio } from '../../infra/progreso-repo';
+import { crearRachaMemoria, type RachaRepositorio } from '../../infra/racha-repo';
 import { DependenciasProvider } from '../providers/DependenciasProvider';
 import { ProgresoProvider } from '../providers/ProgresoProvider';
+import { RachaProvider } from '../providers/RachaProvider';
 import { RutasApp } from '../routes';
 import { crearAnimadorFalso, type AnimadorFalso } from './animador-falso';
 import { CabeceraApp } from '../CabeceraApp';
@@ -104,6 +106,7 @@ export interface OpcionesRenderizado {
   persistente?: boolean;
   repositorio?: ProgresoRepositorio;
   filtrosRepo?: FiltrosRepositorio;
+  rachaRepo?: RachaRepositorio;
   /** Materias extra (por id) ademas de 'demo'. */
   materias?: Record<string, Materia>;
 }
@@ -112,6 +115,7 @@ export interface AppRenderizada {
   user: ReturnType<typeof userEvent.setup>;
   animador: AnimadorFalso;
   repositorio: ProgresoRepositorio;
+  rachaRepo: RachaRepositorio;
   vista: RenderResult;
 }
 
@@ -138,18 +142,21 @@ export function renderizarApp(op: OpcionesRenderizado = {}): AppRenderizada {
     estrategia: azarPendientes,
     filtrosRepo: op.filtrosRepo ?? crearFiltrosMemoria(),
   };
+  const rachaRepo = op.rachaRepo ?? crearRachaMemoria();
   const user = userEvent.setup();
   const vista = render(
     <StrictMode>
       <DependenciasProvider deps={deps}>
         <ProgresoProvider repositorio={repositorio} persistente={op.persistente ?? true}>
-          <MemoryRouter initialEntries={[op.ruta ?? '/materia/demo']}>
-            <CabeceraApp />
-            <RutasApp />
-          </MemoryRouter>
+          <RachaProvider repositorio={rachaRepo}>
+            <MemoryRouter initialEntries={[op.ruta ?? '/materia/demo']}>
+              <CabeceraApp />
+              <RutasApp />
+            </MemoryRouter>
+          </RachaProvider>
         </ProgresoProvider>
       </DependenciasProvider>
     </StrictMode>,
   );
-  return { user, animador, repositorio, vista };
+  return { user, animador, repositorio, rachaRepo, vista };
 }

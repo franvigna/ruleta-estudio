@@ -45,9 +45,17 @@ test('superpone la tarjeta sobre la ruleta en movil, tablet y escritorio', async
     expect(cajaTema).not.toBeNull();
     expect(cajaVolver!.x).toBeLessThan(cajaProgreso!.x);
     expect(cajaProgreso!.x).toBeLessThan(cajaTema!.x);
-    expect(Math.abs(cajaProgreso!.x + cajaProgreso!.width / 2 - viewport.width / 2)).toBeLessThan(
-      2,
-    );
+    const cajaRacha = await page.getByRole('img', { name: /^Racha:/ }).boundingBox();
+    expect(cajaRacha).not.toBeNull();
+    // Progreso, racha y tema no se superponen.
+    expect(cajaProgreso!.x + cajaProgreso!.width).toBeLessThan(cajaRacha!.x);
+    expect(cajaRacha!.x + cajaRacha!.width).toBeLessThan(cajaTema!.x);
+    if (viewport.width > 480) {
+      // Con lugar de sobra, Progreso queda centrado; en movil va junto a volver.
+      expect(Math.abs(cajaProgreso!.x + cajaProgreso!.width / 2 - viewport.width / 2)).toBeLessThan(
+        2,
+      );
+    }
 
     await page.getByRole('button', { name: 'Girar la ruleta' }).click();
 

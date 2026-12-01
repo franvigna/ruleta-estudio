@@ -26,13 +26,14 @@ export function estaActiva(activas: SeccionesActivas, id: AreaId): boolean {
   return activas.includes(id);
 }
 
-/** El ultimo chip activo no se puede apagar. */
-export function puedeApagar(activas: SeccionesActivas, id: AreaId): boolean {
-  return !estaActiva(activas, id) || activas.length > 1;
+/** true si estan activas todas las secciones de la materia. */
+export function sonTodas(m: Materia, activas: SeccionesActivas): boolean {
+  return m.areas.every((a) => estaActiva(activas, a.id));
 }
 
 export type AccionFiltros =
-  | { readonly tipo: 'alternar'; readonly materia: Materia; readonly seccion: AreaId }
+  /** Estudiar solo una categoria: queda activa unicamente esa seccion. */
+  | { readonly tipo: 'solo'; readonly materia: Materia; readonly seccion: AreaId }
   | { readonly tipo: 'todas'; readonly materia: Materia }
   | { readonly tipo: 'cargar'; readonly materia: Materia; readonly guardadas: unknown };
 
@@ -45,14 +46,10 @@ export function filtrosReducer(s: SeccionesActivas, a: AccionFiltros): Secciones
       const todas = todasLasSecciones(a.materia);
       return todas.length === s.length ? s : todas;
     }
-    case 'alternar': {
+    case 'solo': {
       if (!a.materia.areas.some((x) => x.id === a.seccion)) return s;
-      if (!puedeApagar(s, a.seccion)) return s;
-      const pedidas = estaActiva(s, a.seccion)
-        ? s.filter((id) => id !== a.seccion)
-        : [...s, a.seccion];
-      // Se mantiene el orden de materia.json.
-      return a.materia.areas.map((x) => x.id).filter((id) => pedidas.includes(id));
+      if (s.length === 1 && s[0] === a.seccion) return s;
+      return [a.seccion];
     }
   }
 }

@@ -1,10 +1,10 @@
 import { useId, useState, type FormEvent } from 'react';
-import { coincideConModelo } from '../../../domain/ejercicios/evaluar';
+import { compararConModelo } from '../../../domain/ejercicios/evaluar';
 import type { Reescribir as TipoReescribir } from '../../../domain/types';
 import { Boton, Chip } from '../../../shared/ui';
 import estilos from '../comun/comun.module.css';
 import { Modelo, textoAutoevaluacion } from '../comun/Modelo';
-import { ListaRespuestas } from '../comun/Resultado';
+import { ListaRespuestas, TextoDiferencia } from '../comun/Resultado';
 import type { PropsEjercicio } from '../tipos';
 import propios from './Reescribir.module.css';
 
@@ -21,7 +21,7 @@ export function Reescribir({ ejercicio, alResolver }: PropsEjercicio<TipoReescri
     alResolver({ modo: 'autoevaluacion' });
   };
 
-  const coincide = visto && coincideConModelo(ejercicio, valor);
+  const comparacion = visto ? compararConModelo(ejercicio, valor) : null;
 
   return (
     <form className={estilos.ejercicio} onSubmit={ver}>
@@ -57,11 +57,18 @@ export function Reescribir({ ejercicio, alResolver }: PropsEjercicio<TipoReescri
         <Modelo>
           <ListaRespuestas respuestas={ejercicio.respuestasModelo} />
           {valor.trim() !== '' ? (
-            <p className={coincide ? propios.coincide : estilos.secundario}>
-              {coincide
-                ? 'Tu respuesta coincide con una respuesta modelo.'
-                : 'Tu respuesta no coincide literalmente: revisá si es equivalente.'}
-            </p>
+            comparacion?.nivel === 'exacta' ? (
+              <p className={propios.coincide}>Tu respuesta coincide con una respuesta modelo.</p>
+            ) : comparacion?.nivel === 'parecida' ? (
+              <div className={propios.parecida}>
+                <p>Tu respuesta es muy parecida a una respuesta modelo.</p>
+                {comparacion.diferencia ? <TextoDiferencia {...comparacion.diferencia} /> : null}
+              </div>
+            ) : (
+              <p className={estilos.secundario}>
+                Tu respuesta no coincide literalmente: revisá si es equivalente.
+              </p>
+            )
           ) : null}
           {ejercicio.nota ? <p className={estilos.secundario}>{ejercicio.nota}</p> : null}
           <p className={estilos.secundario}>{textoAutoevaluacion()}</p>

@@ -1,6 +1,8 @@
 import { Link, matchPath, useLocation } from 'react-router-dom';
 import { hrefMateria, hrefProgreso, HREF_CATALOGO } from './router';
+import { IndicadorRacha } from '../features/racha';
 import { BotonTema } from './BotonTema';
+import { useRacha } from './providers/RachaProvider';
 import estilos from './CabeceraApp.module.css';
 
 function IconoVolver() {
@@ -9,6 +11,11 @@ function IconoVolver() {
       <path d="M19 12H5M10 7l-5 5 5 5" />
     </svg>
   );
+}
+
+function RachaDeMateria({ materiaId }: { materiaId: string }) {
+  const { racha } = useRacha(materiaId);
+  return <IndicadorRacha racha={racha} />;
 }
 
 export function CabeceraApp() {
@@ -37,7 +44,10 @@ export function CabeceraApp() {
           {enProgreso ? 'Ruleta' : 'Progreso'}
         </Link>
       ) : null}
-      <BotonTema className={estilos.tema} />
+      <div className={estilos.derecha}>
+        {materiaId ? <RachaDeMateria materiaId={materiaId} /> : null}
+        <BotonTema />
+      </div>
     </header>
   );
 }

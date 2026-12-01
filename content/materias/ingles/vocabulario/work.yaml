@@ -1,0 +1,129 @@
+tema: vocabulario-work
+ejercicios:
+  - tipo: definicion
+    id: vocabulario-work-001
+    definicion: "To officially ask for a job by sending your CV. (a___ f___)"
+    respuestas: ["apply for", "applied for", "applies for"]
+    ejemplo: "Mandy ___ a job online last week."
+  - tipo: definicion
+    id: vocabulario-work-002
+    definicion: "To work extra hours, more than your normal working time. (d___ o___)"
+    respuestas: ["do overtime", "does overtime", "work overtime"]
+  - tipo: definicion
+    id: vocabulario-work-003
+    definicion: "To be given a more important job in your company. (g___ p___)"
+    respuestas: ["get promoted", "got promoted", "gets promoted", "be promoted", "promoted"]
+  - tipo: definicion
+    id: vocabulario-work-004
+    definicion: "To manage a business or an organisation. (r___)"
+    respuestas: ["run", "runs", "ran"]
+    ejemplo: "My parents ___ a language school in Brighton."
+  - tipo: definicion
+    id: vocabulario-work-005
+    definicion: "To start a new business or organisation. (s___ u___)"
+    respuestas: ["set up", "sets up", "has set up"]
+    ejemplo: "Angela has ___ a business selling clothes online."
+  - tipo: definicion
+    id: vocabulario-work-006
+    definicion: "To lose your job because your employer doesn't need you any more. (b___ m___ r___)"
+    respuestas: ["be made redundant", "made redundant", "was made redundant"]
+  - tipo: definicion
+    id: vocabulario-work-007
+    definicion: "To work at different times, sometimes in the day and sometimes at night, instead of fixed hours. (w___ s___)"
+    respuestas: ["work shifts", "work in shifts", "work shift"]
+  - tipo: definicion
+    id: vocabulario-work-008
+    definicion: "To attend a short course at work in order to learn a new skill. (d___ a t___ c___)"
+    respuestas: ["do a training course", "take a training course", "do training course", "do a course", "take a course"]
+  - tipo: definicion
+    id: vocabulario-work-009
+    definicion: "Working for different companies, not employed by only one. (f___)"
+    respuestas: ["freelance", "freelancer"]
+  - tipo: definicion
+    id: vocabulario-work-010
+    definicion: "Working only a few hours a day or a week, not the whole working day. (p___-t___)"
+    respuestas: ["part-time", "part time"]
+  - tipo: definicion
+    id: vocabulario-work-011
+    definicion: "Working for yourself, not for a company. (s___-e___)"
+    respuestas: ["self-employed", "self employed"]
+  - tipo: definicion
+    id: vocabulario-work-012
+    definicion: "A job that is only for a short time, for example six months. (t___)"
+    respuestas: ["temporary"]
+  - tipo: definicion
+    id: vocabulario-work-013
+    definicion: "A job that has no fixed end date. It is the opposite of temporary. (p___)"
+    respuestas: ["permanent"]
+  - tipo: definicion
+    id: vocabulario-work-014
+    definicion: "Working all the normal hours of the working week. It is the opposite of part-time. (f___-t___)"
+    respuestas: ["full-time", "full time"]
+  - tipo: definicion
+    id: vocabulario-work-015
+    definicion: "A formal request for a job, usually a form or a letter sent with your CV. (a___)"
+    respuestas: ["application", "applications"]
+  - tipo: definicion
+    id: vocabulario-work-016
+    definicion: "The time of life when you stop working because you are old. (r___)"
+    respuestas: ["retirement"]
+  - tipo: definicion
+    id: vocabulario-work-017
+    definicion: "The situation of having a paid job. (e___)"
+    respuestas: ["employment"]
+  - tipo: definicion
+    id: vocabulario-work-018
+    definicion: "An exam you have passed or a course you have finished, which shows that you can do a job. (q___)"
+    respuestas: ["qualification", "qualifications"]
+  - tipo: definicion
+    id: vocabulario-work-019
+    definicion: "The act of officially telling your employer that you are leaving your job. (r___)"
+    respuestas: ["resignation"]
+  - tipo: definicion
+    id: vocabulario-work-020
+    definicion: "The act of being given a more important job in the same company. (p___)"
+    respuestas: ["promotion", "promotions"]
+  - tipo: definicion
+    id: vocabulario-work-021
+    definicion: "A person whose job is to do research and experiments to learn about nature. (s___)"
+    respuestas: ["scientist"]
+  - tipo: definicion
+    id: vocabulario-work-022
+    definicion: "A person whose job is to give legal advice and to speak for people in court. (l___)"
+    respuestas: ["lawyer"]
+  - tipo: definicion
+    id: vocabulario-work-023
+    definicion: "A person whose job is to play an instrument or to sing. (m___)"
+    respuestas: ["musician"]
+  - tipo: definicion
+    id: vocabulario-work-024
+    definicion: "A person who prepares and sells medicines. (p___)"
+    respuestas: ["pharmacist", "chemist"]
+  - tipo: definicion
+    id: vocabulario-work-025
+    definicion: "A person who grows food or keeps animals on land in the countryside. (f___)"
+    respuestas: ["farmer"]
+  - tipo: definicion
+    id: vocabulario-work-026
+    definicion: "A person whose job is to change written text from one language into another. (t___)"
+    respuestas: ["translator"]
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-006
+    definicion: "Officially announce that you will leave your job. (r___)"
+    respuestas: ["resign"]
+    etiqueta: "Examen"
+    nota: "Resign = renunciar. Retire = jubilarse."
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-012
+    definicion: "To stop working because you are old, usually at 65. (r_____)"
+    respuestas: ["retire"]
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-013
+    definicion: "Without a job. (u_________)"
+    respuestas: ["unemployed"]
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-018
+    definicion: "Told by your boss to leave your job because you did something wrong. (s_____)"
+    respuestas: ["sacked"]
+    ejemplo: "Tom was ___ because he was always late for work."
+    nota: "Sinonimo: be fired."

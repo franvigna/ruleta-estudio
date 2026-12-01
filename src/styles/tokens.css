@@ -36,6 +36,14 @@
   --boton-si-hover: #58ce87;
   --boton-no-hover: #ff7883;
 
+  /* Respuesta parecida (decide el usuario) */
+  --parecida-borde: #e0a325;
+  --parecida-fondo: #fff3d1;
+
+  /* Racha */
+  --fuego: #f26b1d;
+  --fuego-2: #ffc23d;
+
   /* Foco y tipografia */
   --foco: #2b6fe0;
   --display:
@@ -80,6 +88,12 @@
   --tarjeta-no: #48272f;
   --boton-si-hover: #68d797;
   --boton-no-hover: #fa8490;
+
+  --parecida-borde: #d9a13a;
+  --parecida-fondo: #463a1e;
+
+  --fuego: #ff8a3d;
+  --fuego-2: #ffd166;
 
   --foco: #8cb8ff;
 }

@@ -8,36 +8,41 @@ const secciones = [
   { id: 'libro', nombre: 'Libro' },
 ];
 
+function montar(activas: string[], todas: boolean) {
+  const alElegir = vi.fn();
+  const alElegirTodas = vi.fn();
+  render(
+    <ChipsSecciones
+      secciones={secciones}
+      activas={activas}
+      todas={todas}
+      temasPorSeccion={{ gramatica: 9, libro: 4 }}
+      alElegir={alElegir}
+      alElegirTodas={alElegirTodas}
+    />,
+  );
+  return { alElegir, alElegirTodas };
+}
+
 describe('ChipsSecciones', () => {
-  it('muestra un chip por seccion con su estado', async () => {
-    const alAlternar = vi.fn();
-    render(
-      <ChipsSecciones
-        secciones={secciones}
-        activas={['gramatica', 'libro']}
-        temasPorSeccion={{ gramatica: 9, libro: 4 }}
-        alAlternar={alAlternar}
-      />,
-    );
+  it('sin filtro marca "Todo" y elegir una categoria la informa', async () => {
+    const { alElegir } = montar(['gramatica', 'libro'], true);
+    expect(screen.getByRole('group', { name: 'Qué estudiar' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Todo' })).toHaveAttribute('aria-pressed', 'true');
     const chip = screen.getByRole('button', { name: /Gramática/ });
-    expect(chip).toHaveAttribute('aria-pressed', 'true');
+    expect(chip).toHaveAttribute('aria-pressed', 'false');
     expect(chip).toHaveTextContent('9');
     await userEvent.click(chip);
-    expect(alAlternar).toHaveBeenCalledWith('gramatica');
+    expect(alElegir).toHaveBeenCalledWith('gramatica');
   });
 
-  it('el ultimo chip activo queda deshabilitado; los apagados se pueden prender', async () => {
-    const alAlternar = vi.fn();
-    render(<ChipsSecciones secciones={secciones} activas={['libro']} alAlternar={alAlternar} />);
-    const libro = screen.getByRole('button', { name: /Libro/ });
-    expect(libro).toHaveAttribute('aria-disabled', 'true');
-    expect(libro).toHaveAttribute('title', 'Tiene que quedar al menos una sección activa');
-    await userEvent.click(libro);
-    expect(alAlternar).not.toHaveBeenCalled();
-    const gramatica = screen.getByRole('button', { name: /Gramática/ });
-    expect(gramatica).toHaveAttribute('aria-pressed', 'false');
-    gramatica.focus();
+  it('con una categoria elegida se puede volver a "Todo" con teclado', async () => {
+    const { alElegirTodas } = montar(['libro'], false);
+    expect(screen.getByRole('button', { name: /Libro/ })).toHaveAttribute('aria-pressed', 'true');
+    const todo = screen.getByRole('button', { name: 'Todo' });
+    expect(todo).toHaveAttribute('aria-pressed', 'false');
+    todo.focus();
     await userEvent.keyboard('{Enter}');
-    expect(alAlternar).toHaveBeenCalledWith('gramatica');
+    expect(alElegirTodas).toHaveBeenCalledTimes(1);
   });
 });

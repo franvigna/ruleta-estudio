@@ -1,0 +1,157 @@
+tema: vocabulario-sport
+ejercicios:
+  - tipo: definicion
+    id: vocabulario-sport-001
+    definicion: "The person who leads a sports team and wears a special band on the arm. (c___)"
+    respuestas: ["captain"]
+  - tipo: definicion
+    id: vocabulario-sport-002
+    definicion: "A person who trains a sports team or an athlete. (c___)"
+    respuestas: ["coach"]
+    ejemplo: "The team's new ___ makes us run ten kilometres every morning."
+  - tipo: definicion
+    id: vocabulario-sport-003
+    definicion: "People who love a sport or a team and often go to watch it. (f___)"
+    respuestas: ["fans", "fan", "supporters"]
+  - tipo: definicion
+    id: vocabulario-sport-004
+    definicion: "People who take part in a game or sport. (p___)"
+    respuestas: ["players", "player"]
+  - tipo: definicion
+    id: vocabulario-sport-005
+    definicion: "The official who controls a tennis or cricket match. (u___)"
+    respuestas: ["umpire"]
+  - tipo: definicion
+    id: vocabulario-sport-006
+    definicion: "People who are watching a sports event at the place where it happens, whether or not they support a team. (s___)"
+    respuestas: ["spectators", "spectator"]
+  - tipo: definicion
+    id: vocabulario-sport-007
+    definicion: "A large group of people watching an event together. (c___)"
+    respuestas: ["crowd", "the crowd"]
+  - tipo: definicion
+    id: vocabulario-sport-008
+    definicion: "A big room inside a building where you can play indoor sports. (s___ h___)"
+    respuestas: ["sports hall", "sport hall"]
+  - tipo: definicion
+    id: vocabulario-sport-009
+    definicion: "A group of people who play a sport together against other groups. (t___)"
+    respuestas: ["team"]
+  - tipo: definicion
+    id: vocabulario-sport-010
+    definicion: "The place where you play tennis or basketball. (c___)"
+    respuestas: ["court"]
+  - tipo: definicion
+    id: vocabulario-sport-011
+    definicion: "The place where cars or motorbikes race, for example in Formula 1. (c___)"
+    respuestas: ["circuit"]
+  - tipo: definicion
+    id: vocabulario-sport-012
+    definicion: "The large area of land where people play golf. (c___)"
+    respuestas: ["course"]
+  - tipo: definicion
+    id: vocabulario-sport-013
+    definicion: "The side of a mountain covered in snow where you ski. (s___)"
+    respuestas: ["slope", "slopes"]
+  - tipo: definicion
+    id: vocabulario-sport-014
+    definicion: "To defeat another team or person in a game. (b___)"
+    respuestas: ["beat"]
+    ejemplo: "Our team will ___ them easily on Saturday."
+  - tipo: definicion
+    id: vocabulario-sport-015
+    definicion: "To come first in a game, race or competition. (w__)"
+    respuestas: ["win"]
+    ejemplo: "I hope my team will ___ the final."
+  - tipo: definicion
+    id: vocabulario-sport-016
+    definicion: "The opposite of win: to not be successful in a game. (l___)"
+    respuestas: ["lose"]
+    ejemplo: "I don't want to ___ this match."
+  - tipo: definicion
+    id: vocabulario-sport-017
+    definicion: "To finish a match with the same number of points on both sides. (d___)"
+    respuestas: ["draw", "tie"]
+    ejemplo: "The two teams usually ___ when they play each other."
+  - tipo: definicion
+    id: vocabulario-sport-018
+    definicion: "To do sports or exercise regularly to improve your skills or get ready for a competition. (t___)"
+    respuestas: ["train"]
+    ejemplo: "Athletes have to ___ every day."
+  - tipo: definicion
+    id: vocabulario-sport-019
+    definicion: "To hurt your body while playing a sport. (g___ i___)"
+    respuestas: ["get injured", "be injured"]
+    ejemplo: "Don't play on a wet court. You might ___."
+  - tipo: definicion
+    id: vocabulario-sport-020
+    definicion: "To become healthy and strong by doing exercise. (g___ f__)"
+    respuestas: ["get fit"]
+    ejemplo: "I've started going to the gym because I want to ___."
+  - tipo: definicion
+    id: vocabulario-sport-021
+    definicion: "To hit a ball with your foot. (k___)"
+    respuestas: ["kick"]
+    ejemplo: "A footballer has to ___ the ball into the goal."
+  - tipo: definicion
+    id: vocabulario-sport-022
+    definicion: "To put the ball into the goal or basket and win a point. (s___)"
+    respuestas: ["score"]
+    ejemplo: "Our new striker is going to ___ a lot of goals."
+  - tipo: definicion
+    id: vocabulario-sport-023
+    definicion: "To send something through the air with your hand, for example a ball. (t___)"
+    respuestas: ["throw"]
+    ejemplo: "In basketball, players ___ the ball to each other."
+  - tipo: definicion
+    id: vocabulario-sport-024
+    definicion: "The verb we use before the names of activities like yoga, judo or aerobics. (d_)"
+    respuestas: ["do"]
+    ejemplo: "My brothers ___ yoga and t'ai chi."
+  - tipo: definicion
+    id: vocabulario-sport-025
+    definicion: "The verb we use before activities ending in -ing, like swimming, running or skiing. (g_)"
+    respuestas: ["go"]
+    ejemplo: "Would you like to ___ swimming this afternoon?"
+  - tipo: definicion
+    id: vocabulario-sport-026
+    definicion: "To do light exercise to get your body ready before a match or training. (w___ u_)"
+    respuestas: ["warm up"]
+    ejemplo: "It's important to ___ before you do any exercise."
+  - tipo: definicion
+    id: vocabulario-sport-027
+    definicion: "To do exercise, usually at a gym. (w___ o__)"
+    respuestas: ["work out", "works out", "worked out"]
+    ejemplo: "My daughter ___ at the gym every afternoon."
+  - tipo: definicion
+    id: vocabulario-sport-028
+    definicion: "To be told to leave the pitch because you broke the rules, for example by getting a red card. (s___ o___)"
+    respuestas: ["sent off", "be sent off", "send off"]
+    ejemplo: "The player got a red card and was ___."
+  - tipo: definicion
+    id: vocabulario-sport-029
+    definicion: "To be eliminated from a competition. (k___ o___)"
+    respuestas: ["knocked out", "be knocked out", "knock out"]
+    ejemplo: "Our team was ___ in the semi-finals."
+  - tipo: definicion
+    id: vocabulario-ocio-001
+    definicion: "A path or road for vehicles or for people to have races. (t____)"
+    respuestas: ["track"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-ocio-004
+    definicion: "Place where you swim or dive. (p___)"
+    respuestas: ["pool", "swimming pool"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-ocio-006
+    definicion: "The official who controls a football match and shows red and yellow cards. (r______)"
+    respuestas: ["referee"]
+  - tipo: definicion
+    id: vocabulario-ocio-013
+    definicion: "A large place with seats where people go to watch football matches. (s______)"
+    respuestas: ["stadium"]
+  - tipo: definicion
+    id: vocabulario-ocio-014
+    definicion: "The grass area where you play football, rugby or hockey. (p____)"
+    respuestas: ["pitch"]

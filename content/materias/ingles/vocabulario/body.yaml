@@ -1,0 +1,135 @@
+tema: vocabulario-body
+ejercicios:
+  - tipo: definicion
+    id: vocabulario-body-001
+    definicion: "The two long parts of your body between your shoulders and your hands. (a___)"
+    respuestas: ["arms","arm"]
+  - tipo: definicion
+    id: vocabulario-body-002
+    definicion: "The part of your body behind you, from your neck to your waist. (b___)"
+    respuestas: ["back"]
+  - tipo: definicion
+    id: vocabulario-body-003
+    definicion: "The part of your face below your mouth. (c___)"
+    respuestas: ["chin"]
+  - tipo: definicion
+    id: vocabulario-body-004
+    definicion: "The parts of your head that you hear with. (e___)"
+    respuestas: ["ears","ear"]
+  - tipo: definicion
+    id: vocabulario-body-005
+    definicion: "The parts of your face that you see with. (e___)"
+    respuestas: ["eyes","eye"]
+  - tipo: definicion
+    id: vocabulario-body-006
+    definicion: "The front part of your head, with your eyes, nose, and mouth. (f___)"
+    respuestas: ["face"]
+  - tipo: definicion
+    id: vocabulario-body-007
+    definicion: "The parts of your body at the end of your legs that you stand on. (f___)"
+    respuestas: ["feet","foot"]
+  - tipo: definicion
+    id: vocabulario-body-008
+    definicion: "The long thin parts at the end of your hand. (f___)"
+    respuestas: ["fingers","finger"]
+  - tipo: definicion
+    id: vocabulario-body-009
+    definicion: "The parts at the end of your arms that you use to hold things. (h___)"
+    respuestas: ["hands","hand"]
+  - tipo: definicion
+    id: vocabulario-body-010
+    definicion: "The part of your body above your neck that contains your brain. (h___)"
+    respuestas: ["head"]
+  - tipo: definicion
+    id: vocabulario-body-011
+    definicion: "The joints in the middle of your legs, where they bend. (k___)"
+    respuestas: ["knees","knee"]
+  - tipo: definicion
+    id: vocabulario-body-012
+    definicion: "The long parts of your body that you walk on. (l___)"
+    respuestas: ["legs","leg"]
+  - tipo: definicion
+    id: vocabulario-body-013
+    definicion: "The two soft red edges around your mouth. (l___)"
+    respuestas: ["lips","lip"]
+  - tipo: definicion
+    id: vocabulario-body-014
+    definicion: "The opening in your face that you eat and speak with. (m___)"
+    respuestas: ["mouth"]
+  - tipo: definicion
+    id: vocabulario-body-015
+    definicion: "The part of your body that joins your head to your shoulders. (n___)"
+    respuestas: ["neck"]
+  - tipo: definicion
+    id: vocabulario-body-016
+    definicion: "The part of your face that you smell with. (n___)"
+    respuestas: ["nose"]
+  - tipo: definicion
+    id: vocabulario-body-017
+    definicion: "The parts of your body between your neck and your arms. (s___)"
+    respuestas: ["shoulders","shoulder"]
+  - tipo: definicion
+    id: vocabulario-body-018
+    definicion: "The part of your body where food goes after you swallow it. (s___)"
+    respuestas: ["stomach"]
+  - tipo: definicion
+    id: vocabulario-body-019
+    definicion: "The hard white things in your mouth that you use for biting and chewing. (t___)"
+    respuestas: ["teeth","tooth"]
+  - tipo: definicion
+    id: vocabulario-body-020
+    definicion: "The short thick finger that is separate from the other four. (t___)"
+    respuestas: ["thumb","thumbs"]
+  - tipo: definicion
+    id: vocabulario-body-021
+    definicion: "The five small parts at the end of each foot. (t___)"
+    respuestas: ["toes","toe"]
+  - tipo: definicion
+    id: vocabulario-body-022
+    definicion: "The soft part inside your mouth that you use for tasting and speaking. (t___)"
+    respuestas: ["tongue"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-003
+    definicion: "To use your teeth to cut into something. (b___)"
+    respuestas: ["bite"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-body-023
+    definicion: "To hit your hands together to show that you enjoyed something. (c___)"
+    respuestas: ["clap","clapped"]
+  - tipo: definicion
+    id: vocabulario-body-024
+    definicion: "To hit something with your foot. (k___)"
+    respuestas: ["kick","kicked"]
+  - tipo: definicion
+    id: vocabulario-ocio-005
+    definicion: "To move your head in agreement. (n__)"
+    respuestas: ["nod"]
+  - tipo: definicion
+    id: vocabulario-body-025
+    definicion: "To show something to somebody with your finger. (p___)"
+    respuestas: ["point","pointed"]
+  - tipo: definicion
+    id: vocabulario-body-026
+    definicion: "To have a particular scent that you notice with your nose. (s___)"
+    respuestas: ["smell","smells","smelled","smelt"]
+  - tipo: definicion
+    id: vocabulario-body-027
+    definicion: "To turn up the corners of your mouth to show that you are happy. (s___)"
+    respuestas: ["smile","smiled","smiles"]
+  - tipo: definicion
+    id: vocabulario-ocio-017
+    definicion: "To look at somebody or something for a long time without moving your eyes. (s____)"
+    respuestas: ["stare"]
+  - tipo: definicion
+    id: vocabulario-body-028
+    definicion: "To try a small amount of food or drink to find out its flavour. (t___)"
+    respuestas: ["taste","tasted"]
+  - tipo: definicion
+    id: vocabulario-body-029
+    definicion: "To put your hand or finger on something. (t___)"
+    respuestas: ["touch","touched"]
+  - tipo: definicion
+    id: vocabulario-body-030
+    definicion: "To make a high musical sound by blowing air through your lips. (w___)"
+    respuestas: ["whistle","whistled"]

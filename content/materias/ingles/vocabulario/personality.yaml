@@ -1,0 +1,180 @@
+tema: vocabulario-personality
+ejercicios:
+  - tipo: definicion
+    id: vocabulario-personality-001
+    definicion: "Showing that you love or like other people very much, with hugs and kind words. (a___)"
+    respuestas: ["affectionate"]
+  - tipo: definicion
+    id: vocabulario-personality-002
+    definicion: "Wanting very much to be successful in life. (a___)"
+    respuestas: ["ambitious"]
+  - tipo: definicion
+    id: vocabulario-personality-003
+    definicion: "Worried or nervous about something that might happen. (a___)"
+    respuestas: ["anxious"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-016
+    definicion: "A person who likes telling other people what to do. (b___)"
+    respuestas: ["bossy"]
+  - tipo: definicion
+    id: vocabulario-personality-004
+    definicion: "Having an attractive personality that makes people like you. (c___)"
+    respuestas: ["charming"]
+  - tipo: definicion
+    id: vocabulario-personality-005
+    definicion: "Always wanting to win or to be better than other people. (c___)"
+    respuestas: ["competitive"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-014
+    definicion: "A person who always tells the truth and never steals or cheats. (h___)"
+    respuestas: ["honest"]
+  - tipo: definicion
+    id: vocabulario-personality-006
+    definicion: "Good at thinking of new and original ideas, pictures, or stories in your mind. (i___)"
+    respuestas: ["imaginative","inventive"]
+  - tipo: definicion
+    id: vocabulario-personality-007
+    definicion: "Liking to do things on your own, without help from other people. (i___)"
+    respuestas: ["independent"]
+  - tipo: definicion
+    id: vocabulario-personality-008
+    definicion: "Not confident about yourself. (i___)"
+    respuestas: ["insecure"]
+  - tipo: definicion
+    id: vocabulario-personality-009
+    definicion: "Behaving like an adult. (m___)"
+    respuestas: ["mature"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-017
+    definicion: "A person whose feelings change quickly and often, and who is often in a bad mood. (m___)"
+    respuestas: ["moody"]
+  - tipo: definicion
+    id: vocabulario-personality-010
+    definicion: "Able to wait for a long time or accept problems without getting angry. (p___)"
+    respuestas: ["patient"]
+  - tipo: definicion
+    id: vocabulario-personality-011
+    definicion: "Not liking to obey rules. (r___)"
+    respuestas: ["rebellious"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-015
+    definicion: "A person you can trust or depend on. (r___)"
+    respuestas: ["reliable","responsible"]
+  - tipo: definicion
+    id: vocabulario-personality-012
+    definicion: "Sure of yourself and your abilities. (s___-c___)"
+    respuestas: ["self-confident","self confident","selfconfident"]
+  - tipo: definicion
+    id: vocabulario-personality-013
+    definicion: "Thinking only of your own needs and not about other people. (s___)"
+    respuestas: ["selfish"]
+  - tipo: definicion
+    id: vocabulario-personality-014
+    definicion: "Having common sense and being practical. (s___)"
+    respuestas: ["sensible"]
+    nota: "Falso amigo: sensible en ingles es sensato; sensitive es sensible."
+  - tipo: definicion
+    id: vocabulario-personality-015
+    definicion: "Easily hurt or offended by what people say or do. (s___)"
+    respuestas: ["sensitive"]
+  - tipo: definicion
+    id: vocabulario-personality-016
+    definicion: "Friendly and enjoying being with other people. (s___)"
+    respuestas: ["sociable","outgoing"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-006
+    definicion: "A child who is rude and behaves badly because they are given everything they want. (s___)"
+    respuestas: ["spoilt","spoiled"]
+  - tipo: definicion
+    id: vocabulario-comida-personas-018
+    definicion: "A person who never changes their opinion, even when other people ask them to. (s___)"
+    respuestas: ["stubborn"]
+  - tipo: definicion
+    id: vocabulario-personality-017
+    definicion: "Kind to somebody who is hurt or sad, and showing that you understand how they feel. (s___)"
+    respuestas: ["sympathetic"]
+    nota: "Falso amigo: sympathetic no es simpatico (eso seria nice o friendly)."
+  - tipo: definicion
+    id: vocabulario-comida-personas-004
+    definicion: "Not generous. (m___)"
+    respuestas: ["mean","miserly"]
+    etiqueta: "Examen"
+    nota: "Tambien se acepta miserly. En el examen se espera \"mean\"."
+  - tipo: definicion
+    id: vocabulario-personality-018
+    definicion: "Kind and pleasant to other people, and easy to talk to. (f___)"
+    respuestas: ["friendly"]
+  - tipo: definicion
+    id: vocabulario-personality-019
+    definicion: "Caring about other people and wanting to help them. (k___)"
+    respuestas: ["kind"]
+  - tipo: definicion
+    id: vocabulario-personality-020
+    definicion: "Good at planning things and keeping everything in order. (o___)"
+    respuestas: ["organized","organised"]
+  - tipo: definicion
+    id: vocabulario-personality-021
+    definicion: "Clean and in good order, with everything in its place. (t___)"
+    respuestas: ["tidy"]
+  - tipo: definicion
+    id: vocabulario-personality-022
+    definicion: "Having to answer for something and be blamed if it goes wrong. (r___)"
+    respuestas: ["responsible"]
+    ejemplo: "Who is ___ for the mess in the kitchen?"
+  - tipo: definicion
+    id: vocabulario-personality-023
+    definicion: "Not pleasant or welcoming when you meet other people. (u___)"
+    respuestas: ["unfriendly"]
+    ejemplo: "The waiter was rude and ___, so we never went back."
+  - tipo: definicion
+    id: vocabulario-personality-024
+    definicion: "Not telling the truth; ready to lie or cheat. (d___)"
+    respuestas: ["dishonest"]
+  - tipo: definicion
+    id: vocabulario-personality-025
+    definicion: "Having no new or original ideas. (u___)"
+    respuestas: ["unimaginative"]
+  - tipo: definicion
+    id: vocabulario-personality-026
+    definicion: "Not nice to other people; behaving in a cruel way. (u___)"
+    respuestas: ["unkind"]
+  - tipo: definicion
+    id: vocabulario-personality-027
+    definicion: "Behaving like a child when you should behave like an adult. (i___)"
+    respuestas: ["immature"]
+  - tipo: definicion
+    id: vocabulario-personality-028
+    definicion: "Bad at planning, and always losing things or arriving late. (d___)"
+    respuestas: ["disorganized","disorganised","unorganized","unorganised"]
+  - tipo: definicion
+    id: vocabulario-phrasal-word-020
+    definicion: "Adjective: the opposite of \"patient\". (i________)"
+    respuestas: ["impatient"]
+  - tipo: definicion
+    id: vocabulario-personality-029
+    definicion: "Not possible to trust or depend on. (u___)"
+    respuestas: ["unreliable"]
+  - tipo: definicion
+    id: vocabulario-personality-030
+    definicion: "Not thinking about the results of your actions, in a careless or dangerous way. (i___)"
+    respuestas: ["irresponsible"]
+  - tipo: definicion
+    id: vocabulario-personality-031
+    definicion: "Thinking of other people's needs before your own. (u___)"
+    respuestas: ["unselfish","selfless"]
+  - tipo: definicion
+    id: vocabulario-personality-032
+    definicion: "Not understanding how other people feel, so you hurt them without noticing. (i___)"
+    respuestas: ["insensitive"]
+  - tipo: definicion
+    id: vocabulario-personality-033
+    definicion: "Not enjoying being with other people; preferring to stay alone. (u___)"
+    respuestas: ["unsociable"]
+  - tipo: definicion
+    id: vocabulario-personality-034
+    definicion: "Not in good order, with things all over the place. (u___)"
+    respuestas: ["untidy"]
+  - tipo: definicion
+    id: vocabulario-personality-035
+    definicion: "Not wanting to be successful or to achieve much in life. (u___)"
+    respuestas: ["unambitious"]

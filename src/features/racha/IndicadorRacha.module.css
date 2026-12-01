@@ -1,0 +1,96 @@
+.racha {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  padding: 5px 12px 5px 9px;
+  color: var(--tinta);
+  background: var(--blanco);
+  border: 2px solid var(--tinta);
+  border-radius: 999px;
+  box-shadow: var(--sombra-boton);
+  font-family: var(--display);
+  white-space: nowrap;
+}
+
+.racha svg {
+  width: 26px;
+  height: 26px;
+  flex: none;
+}
+
+.llama {
+  fill: var(--borde-suave);
+  stroke: var(--tinta-2);
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+}
+
+.nucleo {
+  fill: var(--superficie-suave);
+}
+
+.encendida .llama {
+  fill: var(--fuego);
+  stroke: var(--tinta);
+}
+
+.encendida .nucleo {
+  fill: var(--fuego-2);
+}
+
+.actual {
+  display: inline-block;
+  min-width: 1ch;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.encendida .actual {
+  animation: latido 420ms ease-out;
+}
+
+.maxima {
+  align-self: flex-end;
+  padding-bottom: 6px;
+  color: var(--tinta-2);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.record {
+  color: var(--fuego);
+}
+
+@keyframes latido {
+  0% {
+    transform: scale(1.45);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 480px) {
+  .racha {
+    padding-right: 10px;
+    padding-left: 7px;
+    gap: 3px;
+  }
+
+  .actual {
+    font-size: 20px;
+  }
+
+  .maxima {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .encendida .actual {
+    animation: none;
+  }
+}

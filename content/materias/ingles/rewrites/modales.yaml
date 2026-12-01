@@ -1,4 +1,4 @@
-tema: rewrites-modales-used-to
+tema: rewrites-modales
 ejercicios:
   - tipo: reescribir
     id: rewrites-modales-used-to-001
@@ -9,6 +9,7 @@ ejercicios:
     respuestasModelo:
       - You should see a doctor.
     nota: Why don't you...? equivale a un consejo con should.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-002
     etiqueta: Examen
@@ -17,6 +18,7 @@ ejercicios:
     palabraClave: SHOULD
     respuestasModelo:
       - You should see a dentist.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-003
     etiqueta: Examen
@@ -26,6 +28,7 @@ ejercicios:
     respuestasModelo:
       - Nelly shouldn't invite her ex-husband.
       - Nelly should not invite her ex-husband.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-004
     etiqueta: Examen
@@ -35,6 +38,7 @@ ejercicios:
     respuestasModelo:
       - You shouldn't travel to Europe right now.
       - You should not travel to Europe right now.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-005
     etiqueta: Mock 2017
@@ -44,6 +48,7 @@ ejercicios:
     respuestasModelo:
       - You should give up your job.
     nota: If I were you + would se reescribe como you should.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-006
     etiqueta: Examen
@@ -56,6 +61,7 @@ ejercicios:
       - Students don't have to wear a uniform in public schools.
       - In public schools students don't have to wear a uniform.
     nota: Ausencia de obligacion es don't have to, no mustn't.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-007
     etiqueta: Examen
@@ -65,6 +71,7 @@ ejercicios:
     respuestasModelo:
       - She doesn't have to wear a uniform at work.
     nota: Con she se usa doesn't y have (sin -s).
+
   - tipo: reescribir
     id: rewrites-modales-used-to-008
     etiqueta: Examen
@@ -73,6 +80,7 @@ ejercicios:
     palabraClave: HAVE TO
     respuestasModelo:
       - You don't have to sign the test.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-009
     etiqueta: Examen
@@ -81,6 +89,7 @@ ejercicios:
     palabraClave: HAVE TO
     respuestasModelo:
       - You don't have to bring food.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-010
     etiqueta: Examen
@@ -93,6 +102,7 @@ ejercicios:
       - He must be somewhere in the company because his coat is in the office.
       - He must be somewhere in the company. His coat is in the office.
     nota: Must expresa certeza (deduccion), must + be.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-011
     etiqueta: Mock 2017
@@ -105,35 +115,7 @@ ejercicios:
       - My neighbours must be really rich, because they have bought a big boat to sail on the river.
       - My neighbours have bought a big boat to sail on the river. They must be really rich.
     nota: El mock decia "sail in the river"; lo natural es "sail on the river".
-  - tipo: reescribir
-    id: rewrites-modales-used-to-012
-    etiqueta: Examen
-    oracion: When I was younger, I loved eating sweets, but now I don't.
-    comienzo: I used to
-    palabraClave: USED TO
-    respuestasModelo:
-      - I used to love eating sweets, but now I don't.
-      - When I was younger, I used to love eating sweets, but now I don't.
-      - I used to eat sweets, but now I don't.
-      - When I was younger, I used to eat sweets, but now I don't.
-    nota: Used to + infinitivo para habitos o estados del pasado que ya no existen.
-  - tipo: reescribir
-    id: rewrites-modales-used-to-013
-    etiqueta: Examen
-    oracion: She played with Barbie dolls when she was a child.
-    comienzo: She used to
-    palabraClave: USED TO
-    respuestasModelo:
-      - She used to play with Barbie dolls when she was a child.
-  - tipo: reescribir
-    id: rewrites-modales-used-to-014
-    etiqueta: Examen
-    oracion: When I was young, I took part in a lot of marathons.
-    comienzo: When I was young, I used
-    palabraClave: USED
-    respuestasModelo:
-      - When I was young, I used to take part in a lot of marathons.
-      - I used to take part in a lot of marathons when I was young.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-015
     oracion: In my opinion, it's a good idea for Tomas to rest for a few days.
@@ -142,6 +124,7 @@ ejercicios:
     respuestasModelo:
       - Tomas should rest for a few days.
       - I think Tomas should rest for a few days.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-016
     oracion: It's not a good idea for you to eat so much junk food.
@@ -150,6 +133,7 @@ ejercicios:
     respuestasModelo:
       - You shouldn't eat so much junk food.
       - You should not eat so much junk food.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-017
     oracion: I think it would be better for the children to go to bed earlier on school nights.
@@ -158,6 +142,7 @@ ejercicios:
     respuestasModelo:
       - The children should go to bed earlier on school nights.
       - I think the children should go to bed earlier on school nights.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-018
     oracion: It isn't necessary for us to book a table. The restaurant is always empty on Mondays.
@@ -168,6 +153,7 @@ ejercicios:
       - We don't have to book a table because the restaurant is always empty on Mondays.
       - We don't have to book a table, because the restaurant is always empty on Mondays.
       - We don't have to book a table.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-019
     oracion: It's not necessary for Julia to pick me up. I can take the bus.
@@ -178,6 +164,7 @@ ejercicios:
       - Julia doesn't have to pick me up because I can take the bus.
       - Julia doesn't have to pick me up, because I can take the bus.
       - Julia doesn't have to pick me up.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-020
     oracion: It isn't necessary for my brothers to wash the car. The neighbour is doing it.
@@ -189,6 +176,7 @@ ejercicios:
       - My brothers don't have to wash the car, because the neighbour is doing it.
       - My brothers don't have to wash the car.
     nota: Sujeto plural, entonces don't have to.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-021
     oracion: The lights in Gabriela's flat are on. I'm sure she is at home.
@@ -199,6 +187,7 @@ ejercicios:
       - The lights in Gabriela's flat are on, so she must be at home.
       - Gabriela must be at home because the lights in her flat are on.
       - Gabriela must be at home. The lights in her flat are on.
+
   - tipo: reescribir
     id: rewrites-modales-used-to-022
     oracion: He has just eaten a huge lunch. I'm sure he isn't hungry.
@@ -210,23 +199,4 @@ ejercicios:
       - He can't be hungry because he has just eaten a huge lunch.
       - He can't be hungry. He has just eaten a huge lunch.
     nota: Certeza de que algo NO es verdad es can't be, no mustn't be.
-  - tipo: reescribir
-    id: rewrites-modales-used-to-023
-    oracion: Ten years ago my family lived in Rosario, but now we live in Salta.
-    comienzo: My family used to
-    palabraClave: USED TO
-    respuestasModelo:
-      - My family used to live in Rosario, but now we live in Salta.
-      - My family used to live in Rosario ten years ago, but now we live in Salta.
-      - Ten years ago my family used to live in Rosario, but now we live in Salta.
-  - tipo: reescribir
-    id: rewrites-modales-used-to-024
-    oracion: When he was young, Carlos didn't like cheese, but now he loves it.
-    comienzo: Carlos didn't use to
-    palabraClave: USED TO
-    respuestasModelo:
-      - Carlos didn't use to like cheese when he was young, but now he loves it.
-      - When he was young, Carlos didn't use to like cheese, but now he loves it.
-      - Carlos never used to like cheese when he was young, but now he loves it.
-      - When he was young, Carlos never used to like cheese, but now he loves it.
-    nota: En negativa y preguntas con did se usa use to (sin -d).
+

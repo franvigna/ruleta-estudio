@@ -24,6 +24,14 @@ import type { ContextoSeleccion } from '../../domain/seleccion/estrategia';
 import type { Marca, Materia } from '../../domain/types';
 import { useDependencias } from './DependenciasProvider';
 import { useProgreso } from './ProgresoProvider';
+import { useRacha } from './RachaProvider';
+
+/** Identificador unico de cada presentacion de una pregunta (para la racha). */
+let ultimaPresentacion = 0;
+function nuevaPresentacion(): string {
+  ultimaPresentacion += 1;
+  return `p${ultimaPresentacion}`;
+}
 
 export interface UsoSesion {
   materia: Materia;
@@ -50,6 +58,9 @@ export function SesionProvider({ materia, children }: { materia: Materia; childr
   const { rng, reducido, estrategia } = useDependencias();
   const progreso = useProgreso(materia.id);
   const { marcar: marcarProgreso, reiniciar: reiniciarProgreso, leerUltimo } = progreso;
+  const { registrar: registrarRacha, reiniciar: reiniciarRacha } = useRacha(materia.id);
+  // Cambia cada vez que se muestra una pregunta (giro, siguiente o anterior).
+  const presentacion = useRef('');
 
   const [estado, setEstado] = useState<EstadoSesion<unknown>>(() => sesionInicial(estrategia));
   const ref = useRef<EstadoSesion<unknown>>(estado);
@@ -58,6 +69,7 @@ export function SesionProvider({ materia, children }: { materia: Materia; childr
     const actual = ref.current;
     const siguiente = f(actual);
     if (siguiente === actual) return;
+    if (siguiente.historial !== actual.historial) presentacion.current = nuevaPresentacion();
     ref.current = siguiente;
     setEstado(siguiente);
   }, []);
@@ -89,6 +101,7 @@ export function SesionProvider({ materia, children }: { materia: Materia; childr
         const preguntaId = s.contenido.preguntaId;
         const contarFallo = m === 'no' && !s.contenido.falloContado;
         marcarProgreso(preguntaId, m, contarFallo);
+        registrarRacha(presentacion.current, m);
         if (contarFallo) {
           aplicar((actual) =>
             actual.contenido.tipo === 'tarjeta' && actual.contenido.preguntaId === preguntaId
@@ -99,6 +112,7 @@ export function SesionProvider({ materia, children }: { materia: Materia; childr
       },
       reiniciar() {
         reiniciarProgreso();
+        reiniciarRacha();
         aplicar((s) => alReiniciar(s, estrategia));
       },
     }),
@@ -112,6 +126,8 @@ export function SesionProvider({ materia, children }: { materia: Materia; childr
       rng,
       marcarProgreso,
       reiniciarProgreso,
+      registrarRacha,
+      reiniciarRacha,
     ],
   );
 

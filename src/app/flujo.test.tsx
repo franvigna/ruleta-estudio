@@ -1,6 +1,7 @@
 import { screen, waitFor } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import { crearMemoryRepo } from '../infra/memory-repo';
+import { crearRachaMemoria } from '../infra/racha-repo';
 import { renderizarApp } from './testing/renderizar-app';
 
 describe('flujo integrado de estudio', () => {
@@ -69,6 +70,44 @@ describe('flujo integrado de estudio', () => {
     });
     expect(screen.getByText('Sale de la ruleta.')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Tarjeta/ })).toHaveAttribute('data-marca', 'si');
+  });
+
+  it('cuenta la racha de sabidas seguidas, se corta con una no sabida y guarda el record', async () => {
+    const { user, animador, rachaRepo } = renderizarApp({ ruta: '/materia/demo' });
+    const racha = (texto: string | RegExp) => screen.getByRole('img', { name: texto });
+    await user.click(await screen.findByRole('button', { name: 'Girar la ruleta' }));
+    animador.avanzar(6000);
+    expect(racha('Racha: 0 sabidas seguidas. Récord: 0.')).toBeInTheDocument();
+
+    await user.click(await screen.findByRole('button', { name: /Tarjeta: tocá/ }));
+    await user.click(screen.getByRole('button', { name: 'Me la sabía' }));
+    expect(racha('Racha: 1 sabida seguida. Récord: 1.')).toBeInTheDocument();
+    // Corregir la marca de la misma tarjeta no suma dos veces.
+    await user.click(screen.getByRole('button', { name: 'Me la sabía' }));
+    expect(racha(/Racha: 1 /)).toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: 'Siguiente pregunta del mismo tema' }));
+    await user.click(await screen.findByRole('button', { name: /Tarjeta: tocá/ }));
+    await user.click(screen.getByRole('button', { name: 'Me la sabía' }));
+    expect(racha('Racha: 2 sabidas seguidas. Récord: 2.')).toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: 'Volver a girar la ruleta' }));
+    animador.avanzar(6000);
+    await user.click(await screen.findByRole('button', { name: /Tarjeta: tocá/ }));
+    await user.click(screen.getByRole('button', { name: 'No me la sabía' }));
+    expect(racha('Racha: 0 sabidas seguidas. Récord: 2.')).toBeInTheDocument();
+    await waitFor(() => expect(rachaRepo.cargar('demo')).toEqual({ actual: 0, maxima: 2 }));
+  });
+
+  it('la racha guardada se muestra al entrar y se borra al reiniciar el progreso', async () => {
+    const rachaRepo = crearRachaMemoria({ demo: { actual: 3, maxima: 8 } });
+    const { user } = renderizarApp({ ruta: '/materia/demo/progreso', rachaRepo });
+    expect(
+      await screen.findByRole('img', { name: 'Racha: 3 sabidas seguidas. Récord: 8.' }),
+    ).toBeInTheDocument();
+    await user.click(await screen.findByRole('button', { name: 'Reiniciar progreso' }));
+    await user.click(screen.getByRole('button', { name: /Seguro/ }));
+    await waitFor(() => expect(rachaRepo.cargar('demo')).toEqual({ actual: 0, maxima: 0 }));
   });
 
   it('cierra la tarjeta 2,5 segundos despues de marcar y vuelve a la ruleta', async () => {

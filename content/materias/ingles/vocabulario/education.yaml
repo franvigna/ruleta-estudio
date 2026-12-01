@@ -1,0 +1,142 @@
+tema: vocabulario-education
+ejercicios:
+  - tipo: definicion
+    id: vocabulario-education-001
+    definicion: "In the UK, a school for children between two and four years old, before primary school. It is not compulsory. (n___ s___)"
+    respuestas: ["nursery school", "nursery"]
+  - tipo: definicion
+    id: vocabulario-education-002
+    definicion: "In the UK, the first school that children must go to, from the age of five to eleven. (p___ s___)"
+    respuestas: ["primary school", "primary"]
+  - tipo: definicion
+    id: vocabulario-education-003
+    definicion: "In the UK, a school for children from 11 to 18 years old. (s___ s___)"
+    respuestas: ["secondary school", "secondary"]
+  - tipo: definicion
+    id: vocabulario-education-004
+    definicion: "A school that is paid for by the government, where education is free. (s___ s___)"
+    respuestas: ["state school", "state"]
+  - tipo: definicion
+    id: vocabulario-education-005
+    definicion: "A school where the parents have to pay. (p___ s___)"
+    respuestas: ["private school", "private"]
+  - tipo: definicion
+    id: vocabulario-education-006
+    definicion: "A school where the children study, eat and sleep. (b___ s___)"
+    respuestas: ["boarding school", "boarding"]
+  - tipo: definicion
+    id: vocabulario-education-007
+    definicion: "Children who go to primary school. (p___)"
+    respuestas: ["pupils", "pupil"]
+  - tipo: definicion
+    id: vocabulario-education-008
+    definicion: "People who study at a secondary school or at university. (s___)"
+    respuestas: ["students", "student"]
+  - tipo: definicion
+    id: vocabulario-education-009
+    definicion: "The person who is in charge of a school. (h___ t___)"
+    respuestas: ["head teacher", "headteacher", "head", "headmaster", "headmistress"]
+  - tipo: definicion
+    id: vocabulario-education-010
+    definicion: "In the UK, one of the three parts that the school year is divided into. (t___)"
+    respuestas: ["term", "terms"]
+  - tipo: definicion
+    id: vocabulario-education-011
+    definicion: "A person who has finished a university course and has a degree. (g___)"
+    respuestas: ["graduate", "graduates"]
+  - tipo: definicion
+    id: vocabulario-education-012
+    definicion: "In the US, the first level of school, for children from about six to eleven years old. (e___ s___)"
+    respuestas: ["elementary school", "elementary"]
+  - tipo: definicion
+    id: vocabulario-education-013
+    definicion: "In the US, the school between elementary school and high school, sometimes called junior high school. (m___ s___)"
+    respuestas: ["middle school", "junior high school", "junior high"]
+  - tipo: definicion
+    id: vocabulario-education-014
+    definicion: "In the US, the school for teenagers, the last level before college. (h___ s___)"
+    respuestas: ["high school", "high"]
+  - tipo: definicion
+    id: vocabulario-education-015
+    definicion: "In the US, one of the levels that schoolchildren are divided into by age. (g___)"
+    respuestas: ["grade", "grades"]
+    ejemplo: "My little brother is in fifth ___ at an elementary school in Boston."
+  - tipo: definicion
+    id: vocabulario-education-016
+    definicion: "In the US, the year for the youngest children, before first grade. (k___)"
+    respuestas: ["kindergarten"]
+  - tipo: definicion
+    id: vocabulario-education-017
+    definicion: "In the US, the final year of high school. (t___ g___)"
+    respuestas: ["twelfth grade", "12th grade", "grade twelve", "grade 12"]
+  - tipo: definicion
+    id: vocabulario-education-018
+    definicion: "In the US, one of the two parts that the school year is divided into. (s___)"
+    respuestas: ["semester", "semesters"]
+  - tipo: definicion
+    id: vocabulario-education-019
+    definicion: "In the US, the word often used for higher education, after high school. (c___)"
+    respuestas: ["college"]
+  - tipo: definicion
+    id: vocabulario-education-020
+    definicion: "To not have permission to do something because of a rule. (n___ b___ a___ t___)"
+    respuestas: ["not be allowed to", "not be allowed", "not allowed to", "be not allowed to", "aren't allowed to", "aren't allowed", "are not allowed to"]
+    ejemplo: "At our school, students ___ take their phones into class."
+    nota: "Se acepta la expresion base (not be allowed to) o conjugada (aren't allowed to)."
+  - tipo: definicion
+    id: vocabulario-education-021
+    definicion: "To be officially told to leave a school permanently because of very bad behaviour. (b___ e___)"
+    respuestas: ["be expelled", "expelled", "get expelled"]
+  - tipo: definicion
+    id: vocabulario-education-022
+    definicion: "To be given a penalty for doing something wrong. (b___ p___)"
+    respuestas: ["be punished", "punished", "get punished"]
+  - tipo: definicion
+    id: vocabulario-education-023
+    definicion: "To give someone permission to do something. After it you use a person and a verb without to. (l___)"
+    respuestas: ["let", "lets"]
+    ejemplo: "Our teacher sometimes ___ us listen to music in class."
+  - tipo: definicion
+    id: vocabulario-education-024
+    definicion: "To force someone to do something. After it you use a person and a verb without to. (m___)"
+    respuestas: ["make", "makes", "made"]
+    ejemplo: "My teacher ___ me do extra homework when I'm late."
+  - tipo: definicion
+    id: vocabulario-education-025
+    definicion: "To do things that are not allowed, so that teachers or parents get angry. (m___)"
+    respuestas: ["misbehave", "misbehaves", "misbehaved"]
+  - tipo: definicion
+    id: vocabulario-education-026
+    definicion: "To study the work you have already done again, to prepare for an exam. (r___)"
+    respuestas: ["revise", "revises", "revised", "review"]
+    nota: "Revise es britanico; en ingles americano se dice review."
+    ejemplo: "I have to ___ all weekend because my test is on Monday."
+  - tipo: definicion
+    id: vocabulario-education-027
+    definicion: "The usual verb before exam or test, meaning to answer its questions so that your knowledge is checked. (t___)"
+    respuestas: ["take", "do", "sit", "take an exam", "do an exam", "sit an exam"]
+    ejemplo: "Marc has to ___ an important exam next week."
+  - tipo: definicion
+    id: vocabulario-education-028
+    definicion: "The marks or grades that you get officially after an exam. (r___)"
+    respuestas: ["results", "result"]
+    ejemplo: "She won't get her exam ___ until July."
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-004
+    definicion: "Qualifications from completing a university or college course. (d___)"
+    respuestas: ["degree", "diploma"]
+    etiqueta: "Examen"
+    nota: "Cuidado con el deletreo: d-e-g-r-e-e. Tambien se acepta diploma, aunque en el examen se espera degree."
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-003
+    definicion: "Not to be successful in achieving something. (f___)"
+    respuestas: ["fail"]
+    etiqueta: "Examen"
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-014
+    definicion: "To break the rules in an exam so that you get a better mark. (c____)"
+    respuestas: ["cheat"]
+  - tipo: definicion
+    id: vocabulario-dinero-trabajo-015
+    definicion: "To be successful in an exam. (p___)"
+    respuestas: ["pass"]

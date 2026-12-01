@@ -42,12 +42,12 @@ const IDIOMA: Materia = {
 };
 
 const chip = (nombre: string) =>
-  within(screen.getByRole('group', { name: 'Secciones en la ruleta' })).getByRole('button', {
-    name: new RegExp(nombre),
+  within(screen.getByRole('group', { name: 'Qué estudiar' })).getByRole('button', {
+    name: new RegExp(`^${nombre}`),
   });
 
 describe('filtros por seccion', () => {
-  it('muestra un chip por seccion, todos activos, y persiste al apagar', async () => {
+  it('arranca en "Todo", elegir una categoria deja solo sus temas y se persiste', async () => {
     const filtrosRepo = crearFiltrosMemoria();
     const { user } = renderizarApp({
       ruta: '/materia/idioma',
@@ -56,13 +56,17 @@ describe('filtros por seccion', () => {
     });
 
     expect(await screen.findByRole('heading', { name: 'Ruleta de Idioma' })).toBeInTheDocument();
-    expect(chip('Gramática')).toHaveAttribute('aria-pressed', 'true');
-    expect(chip('Libro')).toHaveAttribute('aria-pressed', 'true');
+    expect(chip('Todo')).toHaveAttribute('aria-pressed', 'true');
+    expect(chip('Libro')).toHaveAttribute('aria-pressed', 'false');
 
-    await user.click(chip('Gramática'));
-    expect(chip('Gramática')).toHaveAttribute('aria-pressed', 'false');
-    expect(chip('Libro')).toHaveAttribute('aria-disabled', 'true');
+    await user.click(chip('Libro'));
+    expect(chip('Libro')).toHaveAttribute('aria-pressed', 'true');
+    expect(chip('Todo')).toHaveAttribute('aria-pressed', 'false');
+    expect(screen.getByLabelText(/Ruleta con los 1 temas/)).toBeInTheDocument();
     await waitFor(() => expect(filtrosRepo.cargar('idioma')).toEqual(['libro']));
+
+    await user.click(chip('Todo'));
+    await waitFor(() => expect(filtrosRepo.cargar('idioma')).toEqual(['gramatica', 'libro']));
   });
 
   it('con una sola seccion la ruleta y las tarjetas salen de ella', async () => {
@@ -85,8 +89,7 @@ describe('filtros por seccion', () => {
     const filtrosRepo = crearFiltrosMemoria({ idioma: ['vieja'] });
     renderizarApp({ ruta: '/materia/idioma', materias: { idioma: IDIOMA }, filtrosRepo });
     await screen.findByRole('heading', { name: 'Ruleta de Idioma' });
-    expect(chip('Gramática')).toHaveAttribute('aria-pressed', 'true');
-    expect(chip('Libro')).toHaveAttribute('aria-pressed', 'true');
+    expect(chip('Todo')).toHaveAttribute('aria-pressed', 'true');
     await waitFor(() => expect(filtrosRepo.cargar('idioma')).toEqual(['gramatica', 'libro']));
   });
 
@@ -101,7 +104,7 @@ describe('filtros por seccion', () => {
     animador.avanzar(6000);
     await screen.findByRole('dialog', { name: 'Pregunta de Passive' });
     // Escribir "s" o "n" en el campo no dispara los atajos.
-    await user.type(screen.getByLabelText('Tu respuesta'), 'wents');
+    await user.type(screen.getByLabelText('Tu respuesta'), 'goes');
     await user.click(screen.getByRole('button', { name: 'Comprobar' }));
     await waitFor(async () => {
       expect((await repositorio.cargar('idioma')).marcas).toEqual({ 'gr-1': 'no' });
@@ -112,6 +115,30 @@ describe('filtros por seccion', () => {
       expect((await repositorio.cargar('idioma')).marcas).toEqual({ 'gr-1': 'si' });
     });
     expect(screen.getByRole('dialog')).toBeInTheDocument();
+  });
+
+  it('una respuesta muy parecida no se corrige sola: decide el usuario', async () => {
+    const filtrosRepo = crearFiltrosMemoria({ idioma: ['gramatica'] });
+    const { user, animador, repositorio } = renderizarApp({
+      ruta: '/materia/idioma',
+      materias: { idioma: IDIOMA },
+      filtrosRepo,
+    });
+    await user.click(await screen.findByRole('button', { name: 'Girar la ruleta' }));
+    animador.avanzar(6000);
+    await screen.findByRole('dialog', { name: 'Pregunta de Passive' });
+    await user.type(screen.getByLabelText('Tu respuesta'), 'wennt');
+    await user.click(screen.getByRole('button', { name: 'Comprobar' }));
+    expect(screen.getByRole('status')).toHaveTextContent('Muy parecida');
+    expect(screen.getByRole('status')).toHaveTextContent(
+      'Escribiste "wennt" y se esperaba "went".',
+    );
+    expect((await repositorio.cargar('idioma')).marcas).toEqual({});
+    await user.click(screen.getByRole('button', { name: 'Me la sabía' }));
+    await waitFor(async () => {
+      expect((await repositorio.cargar('idioma')).marcas).toEqual({ 'gr-1': 'si' });
+    });
+    expect(screen.getByRole('img', { name: /Racha: 1 sabida seguida/ })).toBeInTheDocument();
   });
 
   it('autoevaluacion: ver el modelo habilita los botones de marca', async () => {
@@ -135,6 +162,6 @@ describe('filtros por seccion', () => {
   it('las materias sin filtrosPorSeccion no muestran chips', async () => {
     renderizarApp({ ruta: '/materia/demo' });
     await screen.findByRole('heading', { name: 'Ruleta de Demo' });
-    expect(screen.queryByRole('group', { name: 'Secciones en la ruleta' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('group', { name: 'Qué estudiar' })).not.toBeInTheDocument();
   });
 });

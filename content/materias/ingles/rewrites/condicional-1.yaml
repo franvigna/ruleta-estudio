@@ -1,0 +1,145 @@
+tema: rewrites-condicional-1
+ejercicios:
+  - tipo: reescribir
+    id: rewrites-condicionales-003
+    etiqueta: Examen
+    oracion: When I am bored, I usually watch Netflix.
+    comienzo: If I
+    palabraClave: IF
+    respuestasModelo:
+      - If I am bored, I usually watch Netflix.
+      - If I am bored, I watch Netflix.
+      - If I'm bored, I usually watch Netflix.
+      - If I'm bored, I watch Netflix.
+    nota: "Es un habito, zero conditional (if + presente, presente)."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-005
+    etiqueta: Examen
+    oracion: Tom is saving to buy a new computer. He thinks he will have enough money next month.
+    comienzo: If Tom
+    palabraClave: IF
+    respuestasModelo:
+      - If Tom has enough money next month, he will buy a new computer.
+      - If Tom has enough money next month, he'll buy a new computer.
+      - If Tom has enough money next month, he will be able to buy a new computer.
+    nota: "Es una posibilidad real a futuro, first conditional (if + presente, will + verbo)."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-020
+    oracion: Study hard or you will fail the test.
+    comienzo: If you
+    palabraClave: IF
+    respuestasModelo:
+      - If you don't study hard, you will fail the test.
+      - If you don't study hard, you'll fail the test.
+    nota: "First conditional: if + presente simple, will + verbo."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-021
+    oracion: Maybe it will rain tomorrow, and then we will stay at home.
+    comienzo: If it
+    palabraClave: IF
+    respuestasModelo:
+      - If it rains tomorrow, we will stay at home.
+      - If it rains tomorrow, we'll stay at home.
+      - If it rains tomorrow, we will stay home.
+      - If it rains tomorrow, we'll stay home.
+    nota: "First conditional: despues de if va presente (rains), nunca will."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-022
+    oracion: Water boils when it reaches 100 degrees.
+    comienzo: If water
+    palabraClave: IF
+    respuestasModelo:
+      - If water reaches 100 degrees, it boils.
+      - If water reaches 100 degrees Celsius, it boils.
+    nota: "Es una verdad general, zero conditional (if + presente, presente)."
+
+  - tipo: reescribir
+    id: rewrites-condicionales-023
+    oracion: Call me tonight and I will tell you the news.
+    comienzo: If you
+    palabraClave: IF
+    respuestasModelo:
+      - If you call me tonight, I will tell you the news.
+      - If you call me tonight, I'll tell you the news.
+    nota: "First conditional."
+
+  - tipo: reescribir
+    id: rewrites-condicional-1-001
+    oracion: "Hurry up or we will miss the film."
+    comienzo: "If we"
+    palabraClave: "IF"
+    respuestasModelo:
+      - "If we don't hurry up, we will miss the film."
+      - "If we don't hurry up, we'll miss the film."
+      - "If we don't hurry, we will miss the film."
+      - "If we don't hurry, we'll miss the film."
+    nota: "First conditional: if + presente simple, will + verbo."
+
+  - tipo: reescribir
+    id: rewrites-condicional-1-002
+    oracion: "Maybe Sara will pass the exam. Then her parents will be very happy."
+    comienzo: "If Sara"
+    palabraClave: "IF"
+    respuestasModelo:
+      - "If Sara passes the exam, her parents will be very happy."
+      - "If Sara passes the exam, her parents will be happy."
+    nota: "First conditional: despues de if va presente (passes), nunca will."
+
+  - tipo: reescribir
+    id: rewrites-condicional-1-003
+    oracion: "Ice melts when you heat it."
+    comienzo: "If you"
+    palabraClave: "IF"
+    respuestasModelo:
+      - "If you heat ice, it melts."
+    nota: "Verdad general, zero conditional (if + presente, presente)."
+
+  - tipo: reescribir
+    id: rewrites-condicional-1-004
+    oracion: "Don't touch that wire or you will get an electric shock."
+    comienzo: "If you"
+    palabraClave: "IF"
+    respuestasModelo:
+      - "If you touch that wire, you will get an electric shock."
+      - "If you touch that wire, you'll get an electric shock."
+      - "If you touch that wire, you will get a shock."
+      - "If you touch that wire, you'll get a shock."
+    nota: "First conditional."
+
+  - tipo: reescribir
+    id: rewrites-condicional-1-005
+    oracion: "Perhaps Tom will be late. In that case, we will start without him."
+    comienzo: "If Tom"
+    palabraClave: "IF"
+    respuestasModelo:
+      - "If Tom is late, we will start without him."
+      - "If Tom is late, we'll start without him."
+      - "If Tom's late, we will start without him."
+      - "If Tom's late, we'll start without him."
+    nota: "First conditional: if + presente (is), will + verbo."
+
+  - tipo: reescribir
+    id: rewrites-condicional-1-006
+    oracion: "Plants die when they don't get enough water."
+    comienzo: "If plants"
+    palabraClave: "IF"
+    respuestasModelo:
+      - "If plants don't get enough water, they die."
+    nota: "Verdad general, zero conditional."
+
+  - tipo: reescribir
+    id: rewrites-condicional-1-007
+    oracion: "Leave now or you won't catch the last bus."
+    comienzo: "If you"
+    palabraClave: "IF"
+    respuestasModelo:
+      - "If you don't leave now, you won't catch the last bus."
+      - "If you don't leave now, you will not catch the last bus."
+      - "If you don't leave now, you will miss the last bus."
+      - "If you don't leave now, you'll miss the last bus."
+    nota: "First conditional: la orden afirmativa pasa a negativa en la clausula if."
+

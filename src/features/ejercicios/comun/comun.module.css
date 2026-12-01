@@ -58,6 +58,11 @@ textarea.campo {
   background: var(--tarjeta-si);
 }
 
+.campoParecido {
+  border-color: var(--parecida-borde);
+  background: var(--parecida-fondo);
+}
+
 .campoMal {
   border-color: var(--barra-no);
   background: var(--tarjeta-no);
@@ -79,6 +84,11 @@ textarea.campo {
 .ok {
   border-color: var(--barra-si);
   background: var(--tarjeta-si);
+}
+
+.parecida {
+  border-color: var(--parecida-borde);
+  background: var(--parecida-fondo);
 }
 
 .mal {

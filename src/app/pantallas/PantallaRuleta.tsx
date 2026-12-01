@@ -49,6 +49,8 @@ export function PantallaRuleta() {
   const refColumna = useRef<HTMLElement>(null);
   const refRuleta = useRef<HTMLElement>(null);
   const [tarjetaVisible, setTarjetaVisible] = useState(false);
+  // Presentacion (historial) en la que un autocorregido dio "muy parecida": decide el usuario.
+  const [decidirEn, setDecidirEn] = useState<unknown>(null);
 
   const enfocarRuleta = () => {
     requestAnimationFrame(() => {
@@ -91,6 +93,8 @@ export function PantallaRuleta() {
     if (r.modo === 'auto') {
       sonarMarca(r.marca);
       marcar(r.marca);
+    } else {
+      setDecidirEn(estado.historial);
     }
   };
   const marcarCorrecta = () => {
@@ -146,7 +150,10 @@ export function PantallaRuleta() {
 
   const ejercicio = columna.tipo === 'tarjeta' ? columna.pregunta : null;
   const interactivo = ejercicio !== null && esInteractivo(ejercicio) ? ejercicio : null;
-  const marcarManual = interactivo === null || evaluacionDe(interactivo) === 'autoevaluacion';
+  const marcarManual =
+    interactivo === null ||
+    evaluacionDe(interactivo) === 'autoevaluacion' ||
+    decidirEn === estado.historial;
 
   useAtajosTeclado({
     girar: girarConSonido,
@@ -197,7 +204,9 @@ export function PantallaRuleta() {
               secciones={filtros.materiaCompleta.areas}
               activas={filtros.activas}
               temasPorSeccion={temasPorSeccion(filtros.materiaCompleta)}
-              alAlternar={filtros.alternar}
+              todas={filtros.todas}
+              alElegir={filtros.elegir}
+              alElegirTodas={filtros.elegirTodas}
             />
           ) : null}
           <Ruleta

@@ -30,7 +30,11 @@ export function Completar({
     if (resuelto || vacio) return;
     const r = evaluarCompletar(ejercicio, valores);
     setEvaluacion(r);
-    alResolver({ modo: 'auto', marca: r.correcto ? 'si' : 'no' });
+    alResolver(
+      r.nivel === 'parecida'
+        ? { modo: 'autoevaluacion' }
+        : { modo: 'auto', marca: r.correcto ? 'si' : 'no' },
+    );
   };
 
   return (
@@ -48,8 +52,9 @@ export function Completar({
                     className={[
                       estilos.campo,
                       propios.campo,
-                      evaluacion?.porHueco[i] === true ? estilos.campoOk : '',
-                      evaluacion?.porHueco[i] === false ? estilos.campoMal : '',
+                      evaluacion?.niveles[i] === 'exacta' ? estilos.campoOk : '',
+                      evaluacion?.niveles[i] === 'parecida' ? estilos.campoParecido : '',
+                      evaluacion?.niveles[i] === 'distinta' ? estilos.campoMal : '',
                     ].join(' ')}
                     aria-label={varios ? `Hueco ${i + 1}` : 'Tu respuesta'}
                     value={valores[i] ?? ''}
@@ -78,12 +83,14 @@ export function Completar({
       ) : (
         <Resultado
           correcto={evaluacion.correcto}
+          parecido={evaluacion.nivel === 'parecida'}
           respuesta={
             <ol className={estilos.lista}>
               {ejercicio.huecos.map((h, i) => (
                 <li key={i}>
                   {h.respuestas.join(' / ')}
-                  {evaluacion.porHueco[i] ? ' ✓' : ''}
+                  {evaluacion.niveles[i] === 'exacta' ? ' ✓' : ''}
+                  {evaluacion.niveles[i] === 'parecida' ? ' (muy parecida)' : ''}
                 </li>
               ))}
             </ol>

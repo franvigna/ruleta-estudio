@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 import {
   filtrosReducer,
   materiaFiltrada,
-  puedeApagar,
   sanearSecciones,
+  sonTodas,
   todasLasSecciones,
 } from './filtros';
 import { marcar, progresoVacio } from './progreso';
@@ -50,22 +50,20 @@ describe('sanearSecciones', () => {
 describe('filtrosReducer', () => {
   const todas = todasLasSecciones(materia);
 
-  it('apaga y prende manteniendo el orden de materia.json', () => {
-    const s1 = filtrosReducer(todas, { tipo: 'alternar', materia, seccion: 'gramatica' });
-    expect(s1).toEqual(['vocabulario', 'libro']);
-    const s2 = filtrosReducer(s1, { tipo: 'alternar', materia, seccion: 'gramatica' });
-    expect(s2).toEqual(['gramatica', 'vocabulario', 'libro']);
-  });
-
-  it('no deja apagar el ultimo chip activo', () => {
-    const una = ['libro'] as const;
-    expect(puedeApagar(una, 'libro')).toBe(false);
-    expect(puedeApagar(una, 'gramatica')).toBe(true);
-    expect(filtrosReducer(una, { tipo: 'alternar', materia, seccion: 'libro' })).toBe(una);
+  it('solo deja activa una categoria', () => {
+    const s1 = filtrosReducer(todas, { tipo: 'solo', materia, seccion: 'vocabulario' });
+    expect(s1).toEqual(['vocabulario']);
+    expect(filtrosReducer(s1, { tipo: 'solo', materia, seccion: 'vocabulario' })).toBe(s1);
+    expect(filtrosReducer(s1, { tipo: 'solo', materia, seccion: 'libro' })).toEqual(['libro']);
   });
 
   it('ignora secciones inexistentes', () => {
-    expect(filtrosReducer(todas, { tipo: 'alternar', materia, seccion: 'nope' })).toBe(todas);
+    expect(filtrosReducer(todas, { tipo: 'solo', materia, seccion: 'nope' })).toBe(todas);
+  });
+
+  it('sonTodas', () => {
+    expect(sonTodas(materia, todas)).toBe(true);
+    expect(sonTodas(materia, ['libro'])).toBe(false);
   });
 
   it('todas y cargar', () => {

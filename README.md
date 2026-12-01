@@ -19,8 +19,9 @@ Autor: Fran Vigna
 - Ejercicios interactivos: completar, definición, opción múltiple, unir columnas, reescribir,
   comprensión de lectura y práctica oral. Los de completar, definición, opción múltiple y unir se
   autocorrigen; los demás muestran una respuesta modelo para autoevaluarse.
-- Secciones con chips de filtro: la ruleta muestra solo los temas de las secciones activas.
+- Selector de categoría ("Todo" o una sección): la ruleta muestra solo los temas de esa categoría.
 - Marcas “Me la sabía” y “No me la sabía”, corregibles en cualquier momento.
+- Racha de respuestas sabidas seguidas y récord por materia, visibles en la cabecera.
 - Selección ponderada: las preguntas con más fallos tienen más oportunidades de volver a salir.
 - Mazo por tema sin repeticiones inmediatas y acción “Otra de este tema”.
 - Estadísticas generales, barras por tema y ranking de temas a reforzar.
@@ -133,8 +134,16 @@ Cada ejercicio tiene un `tipo` (unión discriminada `Ejercicio` en `src/domain/t
 
 La autocorrección normaliza mayúsculas, espacios, puntuación final, comillas tipográficas y
 contracciones (`don't` = `do not`; `'s` y `'d` aceptan sus lecturas posibles). La comparación vive
-aislada en `src/domain/ejercicios/comparar.ts`. Si una respuesta no coincide, se muestra la correcta
-y se ofrece "Marcar como correcta de todos modos". El progreso sigue siendo `si` / `no` por id.
+aislada en `src/domain/ejercicios/comparar.ts`, que distingue tres niveles:
+
+- **exacta**: se marca sola como sabida.
+- **muy parecida**: un error de tipeo en una palabra de 4 letras o más, diferencias de espacios o
+  guiones, o en oraciones de 4 palabras o más una palabra cambiada, faltante o sobrante. No se
+  corrige sola: se muestra la diferencia y decide el usuario con "Me la sabía / No me la sabía".
+  En reescribir (autoevaluación) se avisa igual.
+- **distinta**: se muestra la correcta y se ofrece "Marcar como correcta de todos modos".
+
+El progreso sigue siendo `si` / `no` por id.
 
 ### Cómo agregar un tipo de ejercicio
 
@@ -153,9 +162,10 @@ No hace falta tocar la ruleta, la sesión ni el progreso.
 ## Secciones y temas en YAML
 
 Una materia puede usar sus `areas` como **secciones** filtrables con `"filtrosPorSeccion": true` en
-`materia.json`. Arriba de la ruleta aparece un chip por sección, todos activos por defecto; el
-último activo no se puede apagar. La elección se guarda por materia en
-`ruleta-estudio:filtros:<materia>:v1` y las secciones que ya no existen se ignoran.
+`materia.json`. Arriba de la ruleta aparece un selector con "Todo" y un chip por sección (la
+categoría global); elegir una deja en la ruleta solo sus temas (las subcategorías). La elección se
+guarda por materia en `ruleta-estudio:filtros:<materia>:v1` y las secciones que ya no existen se
+ignoran.
 
 ### Cómo agregar una sección
 
@@ -192,7 +202,7 @@ Una materia puede usar sus `areas` como **secciones** filtrables con `"filtrosPo
 Todos los tipos aceptan `etiqueta`, `nota` y `consigna` opcionales. Los ids siguen la regla de
 siempre: se escriben a mano y no se cambian.
 
-La materia `content/materias/ingles/` es el ejemplo completo: 7 secciones, 30 temas y más de 600
+La materia `content/materias/ingles/` es el ejemplo completo: 8 secciones, 40 temas y casi 900
 ejercicios.
 
 ## Arquitectura
@@ -224,7 +234,8 @@ Reglas principales:
 
 El progreso multi-materia se guarda bajo `ruleta-estudio:progreso:v2` (sin cambios de formato
 para los tipos nuevos: sigue siendo `si` / `no` por id). Los filtros de sección van en
-`ruleta-estudio:filtros:<materia>:v1`. Al iniciar, la composición
+`ruleta-estudio:filtros:<materia>:v1` y la racha en `ruleta-estudio:racha:<materia>:v1`
+(`{version, actual, maxima}`; reiniciar el progreso también la pone en cero). Al iniciar, la composición
 intenta migrar el formato legacy `ruleta-pa:progreso:v1` a la materia `programacion-avanzada`. La
 clave anterior sólo se elimina después de escribir y releer correctamente el formato nuevo. Si hay
 un conflicto, se conserva un respaldo.

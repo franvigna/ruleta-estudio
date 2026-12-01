@@ -5,27 +5,38 @@ import estilos from './ChipsSecciones.module.css';
 export interface ChipsSeccionesProps {
   secciones: readonly { id: string; nombre: string }[];
   activas: readonly string[];
+  /** true si estan todas activas (no hay filtro). */
+  todas: boolean;
   /** Cantidad de temas por seccion (opcional, se muestra en el chip). */
   temasPorSeccion?: Readonly<Record<string, number>>;
-  alAlternar(id: string): void;
+  alElegir(id: string): void;
+  alElegirTodas(): void;
 }
 
 /**
- * Un chip por seccion, todos activos por defecto. Apagar uno saca la seccion de la
- * ruleta. El ultimo activo queda deshabilitado: siempre tiene que haber al menos uno.
+ * Selector de categoria: "Todo" o una sola seccion. Elegir una deja en la ruleta solo
+ * sus temas (las subcategorias).
  */
 export function ChipsSecciones({
   secciones,
   activas,
+  todas,
   temasPorSeccion,
-  alAlternar,
+  alElegir,
+  alElegirTodas,
 }: ChipsSeccionesProps) {
-  const unica = activas.length === 1;
   return (
-    <div className={estilos.chips} role="group" aria-label="Secciones en la ruleta">
+    <div className={estilos.chips} role="group" aria-label="Qué estudiar">
+      <button
+        type="button"
+        className={`${estilos.chip} ${estilos.todo} ${todas ? estilos.activa : ''}`}
+        aria-pressed={todas}
+        onClick={alElegirTodas}
+      >
+        Todo
+      </button>
       {secciones.map((s) => {
-        const activa = activas.includes(s.id);
-        const bloqueada = activa && unica;
+        const activa = !todas && activas.includes(s.id);
         const cantidad = temasPorSeccion?.[s.id];
         return (
           <button
@@ -34,11 +45,7 @@ export function ChipsSecciones({
             className={`${estilos.chip} ${activa ? estilos.activa : ''}`}
             style={{ '--c': varArea(s.id), '--c2': varArea(s.id, true) } as CSSProperties}
             aria-pressed={activa}
-            aria-disabled={bloqueada || undefined}
-            title={bloqueada ? 'Tiene que quedar al menos una sección activa' : undefined}
-            onClick={() => {
-              if (!bloqueada) alAlternar(s.id);
-            }}
+            onClick={() => alElegir(s.id)}
           >
             <span className={estilos.punto} aria-hidden="true" />
             {s.nombre}
