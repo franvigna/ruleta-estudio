@@ -53,8 +53,8 @@ test('superpone la tarjeta sobre la ruleta en movil, tablet y escritorio', async
     expect(cajaProgreso!.x + cajaProgreso!.width).toBeLessThan(cajaRacha!.x);
     expect(cajaRacha!.x + cajaRacha!.width).toBeLessThan(cajaRecord!.x);
     expect(cajaRecord!.x + cajaRecord!.width).toBeLessThan(cajaTema!.x);
-    if (viewport.width > 480) {
-      // Con lugar de sobra, Progreso queda centrado; en movil va junto a volver.
+    if (viewport.width > 860) {
+      // En escritorio Progreso queda centrado; en movil y tablet va junto a volver.
       expect(Math.abs(cajaProgreso!.x + cajaProgreso!.width / 2 - viewport.width / 2)).toBeLessThan(
         2,
       );

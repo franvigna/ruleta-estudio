@@ -68,22 +68,45 @@
   gap: 8px;
 }
 
-@media (max-width: 480px) {
+/* Hasta tablet, Progreso va junto a volver: la racha y el record necesitan el lugar. */
+@media (max-width: 860px) {
   .cabecera {
-    right: max(12px, env(safe-area-inset-right));
-    left: max(12px, env(safe-area-inset-left));
     grid-template-columns: auto auto minmax(0, 1fr);
     column-gap: 8px;
   }
 
-  /* En pantallas chicas Progreso va junto a volver: la racha necesita el lugar. */
   .progreso {
     justify-self: start;
+  }
+}
+
+@media (max-width: 480px) {
+  .cabecera {
+    right: max(12px, env(safe-area-inset-right));
+    left: max(12px, env(safe-area-inset-left));
+  }
+
+  .progreso {
     padding-right: 12px;
     padding-left: 12px;
   }
 
   .derecha {
     gap: 6px;
+  }
+}
+
+@media (max-width: 380px) {
+  .cabecera {
+    column-gap: 6px;
+  }
+
+  .progreso {
+    padding-right: 9px;
+    padding-left: 9px;
+  }
+
+  .derecha {
+    gap: 4px;
   }
 }

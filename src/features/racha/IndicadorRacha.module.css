@@ -116,3 +116,18 @@
     animation: none;
   }
 }
+
+@media (max-width: 380px) {
+  .grupo {
+    gap: 4px;
+  }
+
+  .pastilla {
+    padding: 4px 6px 4px 4px;
+  }
+
+  .pastilla svg {
+    width: 19px;
+    height: 19px;
+  }
+}
