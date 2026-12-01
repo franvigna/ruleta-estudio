@@ -7,12 +7,15 @@ import type { ProgresoRepositorio } from '../../infra/progreso-repo';
 import type { RachaRepositorio } from '../../infra/racha-repo';
 import type { ResultadoMigracion } from '../../infra/migraciones';
 import type { Animador } from '../../features/ruleta';
+import type { Alcance } from '../alcance';
 
 export interface Dependencias {
   readonly progresoRepo: ProgresoRepositorio;
   /** false si el almacenamiento no esta disponible (se usa memoria). */
   readonly persistente: boolean;
   readonly contenido: ContenidoRepositorio;
+  /** Grupo del sitio segun la ruta (o la raiz, sin materias). */
+  readonly alcance: Alcance;
   readonly rng: Rng;
   readonly animador: Animador;
   /** prefers-reduced-motion, leido una sola vez al iniciar. */
@@ -27,7 +30,7 @@ export interface Dependencias {
 
 export type DependenciasDeUi = Pick<
   Dependencias,
-  'contenido' | 'rng' | 'animador' | 'reducido' | 'estrategia' | 'filtrosRepo'
+  'contenido' | 'alcance' | 'rng' | 'animador' | 'reducido' | 'estrategia' | 'filtrosRepo'
 >;
 
 const Contexto = createContext<DependenciasDeUi | null>(null);

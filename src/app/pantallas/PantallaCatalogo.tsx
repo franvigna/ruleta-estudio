@@ -16,7 +16,7 @@ type Resultado =
   | { readonly estado: 'error'; readonly mensaje: string };
 
 export function PantallaCatalogo() {
-  const { contenido } = useDependencias();
+  const { contenido, alcance } = useDependencias();
   const aviso = useAvisoGuardado();
   const [resultado, setResultado] = useState<Resultado>({ estado: 'cargando' });
 
@@ -58,6 +58,20 @@ export function PantallaCatalogo() {
       <Link to={hrefMateria(materiaId)} className={className}>
         {contenidoEnlace}
       </Link>
+    );
+  }
+
+  // La raiz del sitio no tiene catalogo: cada grupo se comparte con su propia ruta.
+  if (alcance.tipo === 'raiz') {
+    return (
+      <main className={estilos.catalogo}>
+        <header className={estilos.cabeza}>
+          <h1>Ruleta de Estudio</h1>
+          <p className={estilos.bajada}>
+            Esta dirección no tiene ruletas. Abrí el enlace que te compartieron.
+          </p>
+        </header>
+      </main>
     );
   }
 

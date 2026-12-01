@@ -2,6 +2,7 @@
   "id": "programacion-avanzada",
   "nombre": "Programación Avanzada",
   "descripcion": "Complejidad, diseño de algoritmos, grafos y estructuras de datos: preguntas teóricas y de reflexión de la cátedra de la UNLaM.",
+  "grupo": "unlam",
   "areas": [
     {
       "id": "CC",

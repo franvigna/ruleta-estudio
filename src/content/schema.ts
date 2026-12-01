@@ -59,6 +59,11 @@ export const MateriaFuenteSchema = z
     descripcion: textoNoVacio,
     /** Marca la materia como ejemplo en el catalogo. */
     ejemplo: z.boolean().optional(),
+    /**
+     * Grupo de la materia (por ejemplo "unlam" o "cambridge"). El sitio publica cada grupo en
+     * su propia ruta (/unlam/, /cambridge/) y cada una muestra solo sus materias.
+     */
+    grupo: idKebab.optional(),
     /** Muestra chips para filtrar la ruleta por seccion (las areas son las secciones). */
     filtrosPorSeccion: z.boolean().optional(),
     areas: z.array(AreaSchema).min(1),
@@ -222,6 +227,7 @@ export const MateriaSchema = z
     nombre: textoNoVacio,
     descripcion: textoNoVacio,
     ejemplo: z.boolean().optional(),
+    grupo: idKebab.optional(),
     /** Muestra chips para filtrar la ruleta por seccion (las areas son las secciones). */
     filtrosPorSeccion: z.boolean().optional(),
     areas: z.array(AreaSchema).min(1),
@@ -235,6 +241,7 @@ export const CatalogoItemSchema = z
     nombre: textoNoVacio,
     descripcion: textoNoVacio,
     ejemplo: z.boolean().optional(),
+    grupo: idKebab.optional(),
     cantidadTemas: z.number().int().positive(),
     cantidadPreguntas: z.number().int().positive(),
   })

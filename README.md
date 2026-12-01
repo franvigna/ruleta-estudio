@@ -74,8 +74,8 @@ La vista previa se sirve en <http://localhost:4733>.
 
 1. Creá `content/materias/<id>/materia.json` y la carpeta `temas/`. El `id` debe estar en
    kebab-case.
-2. Declará en `materia.json` el nombre, la descripción, las áreas y los temas, en el mismo orden en
-   que deben aparecer en la ruleta. Cada área define un color principal y uno suave en formato
+2. Declará en `materia.json` el nombre, la descripción, el `grupo` (ver "Grupos"), las áreas y los
+   temas, en el mismo orden en que deben aparecer en la ruleta. Cada área define un color principal y uno suave en formato
    `#RRGGBB`.
 3. Para cada tema, creá el Markdown indicado en su campo `archivo`. El frontmatter debe identificar
    el mismo tema:
@@ -249,6 +249,20 @@ un conflicto, se conserva un respaldo.
   estrategia sin acoplar la interfaz.
 - **Sincronización entre dispositivos:** implementar `ProgresoRepositorio` con una API remota y
   seleccionarlo en la composición. La UI no necesita acceder directamente a red ni almacenamiento.
+
+## Grupos
+
+Cada materia declara un `grupo` en `materia.json` (`"unlam"`, `"cambridge"`...). El sitio publica
+cada grupo en su propia ruta y cada una muestra solo sus materias:
+
+- `https://franvigna.github.io/ruleta-estudio/unlam/`: materias de la UNLaM.
+- `https://franvigna.github.io/ruleta-estudio/cambridge/`: Inglés del Instituto Cambridge.
+
+La raíz no lista materias. Una materia de otro grupo se trata como inexistente, y los enlaces de la
+versión anterior (`/#/materia/<id>`) redirigen al grupo de esa materia. Después de `vite build`,
+`scripts/publicar-grupos.ts` copia `dist/index.html` a `dist/<grupo>/index.html`; la app deduce el
+grupo de la ruta (`src/app/alcance.ts`). El progreso se guarda por sitio, así que es el mismo en
+todas las rutas. Para sumar un grupo alcanza con usar un id nuevo en `materia.json`.
 
 ## Despliegue
 

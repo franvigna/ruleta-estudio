@@ -2,6 +2,7 @@
   "id": "ingles",
   "nombre": "Inglés",
   "descripcion": "4th year Intermediate (English File Intermediate y High Life, Low Life): vocabulario, preposiciones, tiempos verbales, reescribir, exchanges, libro y orales para el examen final.",
+  "grupo": "cambridge",
   "filtrosPorSeccion": true,
   "areas": [
     {

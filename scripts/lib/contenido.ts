@@ -401,6 +401,7 @@ export function cargarMateria(dirMateria: string): MateriaContenido {
     temas,
   };
   if (mf.ejemplo !== undefined) materia.ejemplo = mf.ejemplo;
+  if (mf.grupo !== undefined) materia.grupo = mf.grupo;
   if (mf.filtrosPorSeccion !== undefined) materia.filtrosPorSeccion = mf.filtrosPorSeccion;
   const final = MateriaSchema.safeParse(materia);
   if (!final.success)

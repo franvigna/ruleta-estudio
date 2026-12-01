@@ -127,6 +127,8 @@ export interface Materia {
   readonly nombre: string;
   readonly descripcion: string;
   readonly ejemplo?: boolean;
+  /** Grupo de publicacion (ruta /<grupo>/ del sitio). */
+  readonly grupo?: string;
   /** Las areas funcionan como secciones filtrables con chips. */
   readonly filtrosPorSeccion?: boolean;
   readonly areas: readonly Area[];
@@ -139,6 +141,7 @@ export interface ItemCatalogo {
   readonly nombre: string;
   readonly descripcion: string;
   readonly ejemplo?: boolean;
+  readonly grupo?: string;
   readonly cantidadTemas: number;
   readonly cantidadPreguntas: number;
 }

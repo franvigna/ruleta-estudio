@@ -83,7 +83,7 @@ async function resolver(page: Page, tipo: Tipo) {
 test('Ingles: filtros, un ejercicio de cada tipo y persistencia', async ({ page }) => {
   test.setTimeout(120_000);
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto('/');
+  await page.goto('/cambridge/');
   await page.getByRole('link', { name: /Inglés/ }).click();
   await expect(page.getByRole('heading', { name: 'Ruleta de Inglés' })).toBeVisible();
 

@@ -1,4 +1,5 @@
 import { azarPendientes } from '../domain/seleccion/azar-pendientes';
+import { restringirAGrupo } from '../infra/contenido-grupo';
 import { cargadoresGenerados } from '../infra/contenido-glob';
 import { crearContenidoRepo } from '../infra/contenido-repo';
 import { crearFiltrosLocalStorage, crearFiltrosMemoria } from '../infra/filtros-repo';
@@ -8,6 +9,7 @@ import { crearRachaLocalStorage, crearRachaMemoria } from '../infra/racha-repo';
 import { migrarV1aV2, type ResultadoMigracion } from '../infra/migraciones';
 import type { AlmacenClaveValor } from '../infra/progreso-repo';
 import type { Animador } from '../features/ruleta';
+import { alcanceDeRuta, materiaDelHash, urlDeGrupo, type Alcance } from './alcance';
 import type { Dependencias } from './providers/DependenciasProvider';
 
 export type { Dependencias } from './providers/DependenciasProvider';
@@ -34,8 +36,40 @@ function crearAnimador(w: Window): Animador {
   };
 }
 
+function contenidoDe(alcance: Alcance) {
+  const completo = crearContenidoRepo(cargadoresGenerados);
+  if (alcance.tipo === 'todo') return completo;
+  return restringirAGrupo(completo, alcance.tipo === 'grupo' ? alcance.id : null);
+}
+
+/**
+ * Enlaces de la version anterior (raiz + "#/materia/<id>"): redirige al grupo de esa
+ * materia conservando el hash. Devuelve true si redirigio (no hace falta montar la app).
+ */
+export async function redirigirEnlaceViejo(
+  w: Window = window,
+  base: string = import.meta.env.BASE_URL,
+): Promise<boolean> {
+  if (alcanceDeRuta(w.location.pathname, base).tipo !== 'raiz') return false;
+  const id = materiaDelHash(w.location.hash);
+  if (id === null) return false;
+  try {
+    const catalogo = await crearContenidoRepo(cargadoresGenerados).catalogo();
+    const grupo = catalogo.find((item) => item.id === id)?.grupo;
+    if (!grupo) return false;
+    w.location.replace(urlDeGrupo(base, grupo, w.location.hash));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 /** Unico lugar que arma las dependencias reales (y el unico que puede usar Math.random). */
-export function crearDependencias(w: Window = window): Dependencias {
+export function crearDependencias(
+  w: Window = window,
+  base: string = import.meta.env.BASE_URL,
+): Dependencias {
+  const alcance = alcanceDeRuta(w.location.pathname, base);
   const almacen = probarAlmacen(w);
   let migracion: ResultadoMigracion = { estado: 'sin-datos' };
   if (almacen) migracion = migrarV1aV2(almacen);
@@ -45,7 +79,8 @@ export function crearDependencias(w: Window = window): Dependencias {
   return {
     progresoRepo: almacen ? crearLocalStorageRepo(almacen) : crearMemoryRepo(),
     persistente: almacen !== null,
-    contenido: crearContenidoRepo(cargadoresGenerados),
+    contenido: contenidoDe(alcance),
+    alcance,
     rng: () => Math.random(),
     animador: crearAnimador(w),
     reducido: w.matchMedia('(prefers-reduced-motion: reduce)').matches,

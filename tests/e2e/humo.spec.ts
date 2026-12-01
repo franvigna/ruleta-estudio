@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 test('adapta el catalogo a celular y alterna el tema visual', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 740 });
-  await page.goto('/');
+  await page.goto('/unlam/');
 
   const botonTema = page.getByRole('button', { name: 'Activar tema oscuro' });
   await expect(botonTema).toBeVisible();
@@ -24,7 +24,7 @@ test('superpone la tarjeta sobre la ruleta en movil, tablet y escritorio', async
     { width: 1280, height: 900 },
   ]) {
     await page.setViewportSize(viewport);
-    await page.goto('/#/materia/programacion-avanzada');
+    await page.goto('/unlam/#/materia/programacion-avanzada');
 
     const vistaRuleta = page.locator('section[aria-label="Ruleta"]');
     await expect(vistaRuleta).toBeVisible();
@@ -89,7 +89,7 @@ test('superpone la tarjeta sobre la ruleta en movil, tablet y escritorio', async
 
 test('estudiar una pregunta y conservar el progreso al recargar', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto('/');
+  await page.goto('/unlam/');
   await page.evaluate(() => localStorage.clear());
   await page.reload();
 

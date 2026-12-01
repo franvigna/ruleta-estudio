@@ -22,6 +22,7 @@ function main(): void {
       nombre: m.nombre,
       descripcion: m.descripcion,
       ...(m.ejemplo ? { ejemplo: true } : {}),
+      ...(m.grupo ? { grupo: m.grupo } : {}),
       cantidadTemas: m.temas.length,
       cantidadPreguntas: m.temas.reduce((acc, t) => acc + t.preguntas.length, 0),
     }))

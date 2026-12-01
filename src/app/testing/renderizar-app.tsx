@@ -14,6 +14,7 @@ import { DependenciasProvider } from '../providers/DependenciasProvider';
 import { ProgresoProvider } from '../providers/ProgresoProvider';
 import { RachaProvider } from '../providers/RachaProvider';
 import { RutasApp } from '../routes';
+import type { Alcance } from '../alcance';
 import { crearAnimadorFalso, type AnimadorFalso } from './animador-falso';
 import { CabeceraApp } from '../CabeceraApp';
 
@@ -107,6 +108,8 @@ export interface OpcionesRenderizado {
   repositorio?: ProgresoRepositorio;
   filtrosRepo?: FiltrosRepositorio;
   rachaRepo?: RachaRepositorio;
+  /** Por defecto 'todo' (sin restriccion de grupo). */
+  alcance?: Alcance;
   /** Materias extra (por id) ademas de 'demo'. */
   materias?: Record<string, Materia>;
 }
@@ -136,6 +139,7 @@ export function renderizarApp(op: OpcionesRenderizado = {}): AppRenderizada {
   });
   const deps = {
     contenido,
+    alcance: op.alcance ?? ({ tipo: 'todo' } as const),
     rng: rngSecuencia(op.rng ?? [0.1, 0.5, 0, 0]),
     animador,
     reducido: op.reducido ?? false,
