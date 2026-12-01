@@ -1,0 +1,11 @@
+tema: orales-education
+ejercicios:
+  - tipo: oral
+    id: orales-temas-012
+    pregunta: What do you think about education in your country? What are you studying and why?
+    puntosClave:
+      - "Vocabulario de educacion: subject, exam, degree, course, pass, fail, homework, tutor"
+      - "Presente continuo para lo que estudia ahora"
+      - "Opinion con razones (I think..., because...)"
+      - "Present perfect o used to para comparar con antes"
+    respuestaModelo: "I'm studying English at an institute, and I'm also finishing secondary school. I chose English because I think it's very useful for getting a good job. In my opinion, education in Argentina is good, but classes are sometimes too big. Teachers should give students more practical activities, not only exams. I've always liked studying, but I find maths difficult."

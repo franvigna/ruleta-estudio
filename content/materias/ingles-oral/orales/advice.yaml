@@ -1,0 +1,38 @@
+tema: orales-advice
+ejercicios:
+  - tipo: oral
+    id: orales-funciones-007
+    pregunta: A friend is always tired because he stays up late every night. What advice would you give him?
+    puntosClave:
+      - "Consejos con should / shouldn't / ought to"
+      - "If I were you, I'd... y Why don't you...?"
+      - "Vocabulario de salud y rutina: get enough sleep, cut down on, go to bed early"
+      - "Dar una razon para el consejo"
+    respuestaModelo: "I think he should go to bed earlier, because he needs at least eight hours of sleep. He shouldn't use his phone in bed, and he ought to cut down on coffee in the afternoon. If I were him, I'd do some exercise during the day, because it helps you sleep better. Why doesn't he try to follow a regular routine? In a few weeks he would feel much better."
+  - tipo: oral
+    id: orales-funciones-008
+    pregunta: Your cousin wants to study abroad but she is afraid of leaving her family. What would you advise her to do?
+    puntosClave:
+      - "Consejos: should, had better, I'd recommend that she..."
+      - "If I were you, I'd... para suavizar"
+      - "Vocabulario de estudios y viajes: scholarship, apply for, homesick"
+      - "Tener en cuenta pros y contras"
+    respuestaModelo: "I'd tell her she should apply for the scholarship, because it's a great opportunity. If I were her, I'd talk to my family first and explain my plans. She had better decide soon, or she might miss the deadline. She shouldn't worry too much about feeling homesick, because she can phone them every day. I'm sure she'll make new friends quickly."
+  - tipo: oral
+    id: orales-funciones-009
+    pregunta: In your opinion, should schools give less homework? Why or why not?
+    puntosClave:
+      - "Dar opinion: In my opinion, I think, I believe, as far as I'm concerned"
+      - "Should / shouldn't para opinar sobre una norma"
+      - "Justificar con dos razones (firstly, also, however)"
+      - "Reconocer otro punto de vista"
+    respuestaModelo: "In my opinion, schools should give less homework, because students need time to rest and do other activities. I think too much homework makes teenagers tired and stressed. However, some homework is useful, because you practise what you learn in class. As far as I'm concerned, quality is more important than quantity. Teachers shouldn't give homework every single day."
+  - tipo: oral
+    id: orales-funciones-010
+    pregunta: What do you think about people who use their phones during meals? Give your opinion.
+    puntosClave:
+      - "Expresar opinion: I think, I don't think, personally"
+      - "Should / shouldn't y It's rude to..."
+      - "Dar una razon y un ejemplo"
+      - "Matizar con although, but"
+    respuestaModelo: "Personally, I think it's rude to use your phone during a meal. I don't think people should check their messages when they're with their family, because it shows they aren't interested. Although I sometimes do it too, I always feel a bit guilty afterwards. In my house, we leave our phones in another room when we have dinner. It makes the conversation much better."

@@ -202,8 +202,40 @@ ignoran.
 Todos los tipos aceptan `etiqueta`, `nota` y `consigna` opcionales. Los ids siguen la regla de
 siempre: se escriben a mano y no se cambian.
 
-La materia `content/materias/ingles/` es el ejemplo completo: 8 secciones, 40 temas y casi 900
-ejercicios.
+Inglés está dividido en dos materias del grupo `cambridge`:
+
+- `content/materias/ingles/` (Escrito): vocabulario, preposiciones, tiempos verbales, reescribir,
+  otra gramática y exchanges. 6 secciones, 33 temas y 785 ejercicios.
+- `content/materias/ingles-oral/` (Oral): un tema por punto de la guía del examen oral y los
+  capítulos de High Life, Low Life. 24 temas y 97 preguntas.
+
+## Desafíos del oral
+
+Una materia puede declarar `desafios` en `materia.json`. Cuando sale una pregunta `oral` o
+`comprension`, la tarjeta suma ruletas chicas para responder con una consigna extra:
+
+```json
+"desafios": {
+  "estructuras": {
+    "nombre": "Estructura", "color": "#B5739D", "colorSuave": "#DDB6CF",
+    "items": [{ "etiqueta": "Present perfect", "corta": "Pres. perfect", "pista": "have / has + participio" }]
+  },
+  "vocabulario": {
+    "nombre": "Palabra", "color": "#34A874", "colorSuave": "#9AD8B8",
+    "materia": "ingles", "area": "vocabulario"
+  }
+}
+```
+
+- `estructuras`: la ruleta de estructura (conectores y tiempos verbales). `corta` es el texto del
+  sector y `pista` se muestra junto al resultado.
+- `vocabulario`: el build toma las palabras de los ejercicios `definicion` del área indicada de otra
+  materia (la primera respuesta de cada uno), así el vocabulario tiene una sola fuente.
+- Cada tema elige su lista con `"vocabulario": "vocabulario-work"` (id de un tema de esa área) o
+  `"general"` para usar todas las palabras. Sin ese campo, el tema tiene solo la ruleta de estructura.
+
+Una referencia inexistente hace fallar `content:build` y `content:check`. El desafío no se califica
+ni se guarda: la marca sigue siendo "Me la sabía" o "No me la sabía".
 
 ## Arquitectura
 
@@ -240,6 +272,10 @@ intenta migrar el formato legacy `ruleta-pa:progreso:v1` a la materia `programac
 clave anterior sólo se elimina después de escribir y releer correctamente el formato nuevo. Si hay
 un conflicto, se conserva un respaldo.
 
+Cuando Inglés se dividió en Escrito y Oral, `migrarInglesOralV1` movió las marcas y fallos de los
+ids `orales-*` y `libro-*` de `ingles` a `ingles-oral`. Corre al iniciar, antes de la limpieza de
+huérfanos, es idempotente y ante un conflicto conserva lo que ya tenía el destino.
+
 ## Puntos de extensión
 
 - **Nueva materia:** agregar únicamente su carpeta dentro de `content/materias/` y reconstruir el
@@ -256,7 +292,7 @@ Cada materia declara un `grupo` en `materia.json` (`"unlam"`, `"cambridge"`...).
 cada grupo en su propia ruta y cada una muestra solo sus materias:
 
 - `https://franvigna.github.io/ruleta-estudio/unlam/`: materias de la UNLaM.
-- `https://franvigna.github.io/ruleta-estudio/cambridge/`: Inglés del Instituto Cambridge.
+- `https://franvigna.github.io/ruleta-estudio/cambridge/`: Inglés del Instituto Cambridge (Escrito y Oral).
 
 La raíz no lista materias. Una materia de otro grupo se trata como inexistente, y los enlaces de la
 versión anterior (`/#/materia/<id>`) redirigen al grupo de esa materia. Después de `vite build`,

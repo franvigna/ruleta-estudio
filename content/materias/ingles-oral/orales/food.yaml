@@ -1,0 +1,11 @@
+tema: orales-food
+ejercicios:
+  - tipo: oral
+    id: orales-temas-001
+    pregunta: What kind of food do you usually eat at home, and do you like cooking?
+    puntosClave:
+      - "Vocabulario de comida y cocina: bake, fry, boil, grill, ingredients, recipe"
+      - "Presente simple y adverbios de frecuencia (usually, never, once a week)"
+      - "Cuantificadores: a lot of, not much, a few"
+      - "Dar una razon personal (because...)"
+    respuestaModelo: "At home we usually eat simple Argentine food, like pasta, grilled meat and salad. I don't cook very often, but I can make a good omelette and sometimes I bake a cake at the weekend. I like cooking when I have enough time, because it helps me relax. My mother is a much better cook than me, so I often ask her for her recipes. I'd like to learn how to make healthier dishes."

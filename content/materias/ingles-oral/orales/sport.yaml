@@ -1,0 +1,11 @@
+tema: orales-sport
+ejercicios:
+  - tipo: oral
+    id: orales-temas-008
+    pregunta: Do you play or watch any sports? Which one is your favourite and why?
+    puntosClave:
+      - "Vocabulario de deportes: play, go, do, team, match, score, win, lose, coach"
+      - "Distinguir play / go / do con deportes"
+      - "Presente simple y frecuencia"
+      - "Una razon y un recuerdo personal (past simple)"
+    respuestaModelo: "My favourite sport is football, and I play it with my friends every Saturday. I also go running twice a week because I want to stay fit. I support River, and I watch their matches on TV whenever I can. Last year I went to the stadium for the first time, and the atmosphere was incredible. I like team sports because you make friends and learn to work with other people."

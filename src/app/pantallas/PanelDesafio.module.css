@@ -1,0 +1,63 @@
+.panel {
+  margin-top: 18px;
+  padding: 14px 14px 10px;
+  border: 2px dashed var(--borde-suave);
+  border-radius: 14px;
+  background: var(--superficie-suave);
+}
+
+.cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.titulo {
+  margin: 0;
+  font: 800 1.15rem var(--display);
+}
+
+.ayuda {
+  margin: 6px 0 10px;
+  color: var(--tinta-2);
+  font-size: 0.95rem;
+}
+
+.ruedas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.rueda {
+  min-width: 0;
+  padding-top: 16px;
+}
+
+.nombre {
+  margin: 0 0 18px;
+  text-align: center;
+  font: 700 1rem var(--display);
+}
+
+.lista {
+  color: var(--tinta-2);
+  font-weight: 600;
+}
+
+.resultado {
+  min-height: 1.5em;
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+.resultado p {
+  margin: 6px 0;
+}
+
+.pista {
+  color: var(--tinta-2);
+  font-size: 0.95rem;
+}

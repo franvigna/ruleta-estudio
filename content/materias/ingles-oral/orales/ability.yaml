@@ -1,0 +1,20 @@
+tema: orales-ability
+ejercicios:
+  - tipo: oral
+    id: orales-funciones-005
+    pregunta: What can you do well? What couldn't you do when you were a child?
+    puntosClave:
+      - "Habilidad presente: can / can't, be able to, be good at + -ing"
+      - "Habilidad pasada: could / couldn't, was able to"
+      - "Contraste entonces / ahora"
+      - "Ejemplos concretos de habilidades"
+    respuestaModelo: "I can speak two languages, and I'm good at drawing and playing the guitar. I can't cook very well, but I'm learning. When I was a child I couldn't swim, and I was afraid of the water. I was finally able to swim when I was ten, after I took lessons for a whole summer. Now I can swim quite fast, and I'd like to be able to dive."
+  - tipo: oral
+    id: orales-funciones-006
+    pregunta: Is it possible to learn a language without living abroad? What helped you to learn English?
+    puntosClave:
+      - "Posibilidad: can, could, may, might, it is possible to"
+      - "Habilidad pasada: could, was able to, managed to"
+      - "Dar razones y ejemplos personales"
+      - "Vocabulario de estudio: practise, improve, vocabulary, fluent"
+    respuestaModelo: "Yes, I think it's possible to learn a language without living abroad. You can watch series, listen to music and talk to people online. When I was twelve I couldn't understand songs in English, but I was able to follow the lyrics a year later. Living abroad might make it faster, but it isn't necessary. What helped me most was reading and practising a little every day."

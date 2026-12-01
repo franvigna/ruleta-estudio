@@ -3,7 +3,12 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { MateriaFuenteSchema } from '../src/content/schema';
 import { archivosHuerfanos, buscarLatex } from './lib/chequeos';
-import { ErrorContenido, cargarMateria, listarMaterias } from './lib/contenido';
+import {
+  ErrorContenido,
+  cargarMateria,
+  crearResolverVocabulario,
+  listarMaterias,
+} from './lib/contenido';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dirMaterias = join(raiz, 'content', 'materias');
@@ -48,7 +53,7 @@ function main(): number {
     const dir = join(dirMaterias, id);
     const problemas: string[] = [];
     try {
-      const m = cargarMateria(dir);
+      const m = cargarMateria(dir, crearResolverVocabulario(dirMaterias));
       temas += m.temas.length;
       preguntas += m.temas.reduce((acc, t) => acc + t.preguntas.length, 0);
     } catch (e) {

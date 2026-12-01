@@ -212,3 +212,15 @@
     display: none;
   }
 }
+
+.compacta {
+  max-width: 300px;
+}
+
+.compacta .seg text {
+  font-size: 21px;
+}
+
+.compacta .centro text {
+  font-size: 22px;
+}

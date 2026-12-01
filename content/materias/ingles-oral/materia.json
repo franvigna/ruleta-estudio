@@ -1,0 +1,306 @@
+{
+  "id": "ingles-oral",
+  "nombre": "Inglés: Oral",
+  "descripcion": "4th year Intermediate: temas del examen oral y High Life, Low Life. Cada pregunta suma una estructura y una palabra del vocabulario para usar en la respuesta.",
+  "grupo": "cambridge",
+  "filtrosPorSeccion": true,
+  "areas": [
+    {
+      "id": "orales",
+      "nombre": "Parte 1: temas",
+      "color": "#2FAFBD",
+      "colorSuave": "#93D8E0"
+    },
+    {
+      "id": "libro",
+      "nombre": "Parte 2: libro",
+      "color": "#C9A227",
+      "colorSuave": "#E6D38A"
+    }
+  ],
+  "desafios": {
+    "estructuras": {
+      "nombre": "Estructura",
+      "color": "#B5739D",
+      "colorSuave": "#DDB6CF",
+      "items": [
+        {
+          "etiqueta": "Before",
+          "pista": "before + sujeto + verbo"
+        },
+        {
+          "etiqueta": "After",
+          "pista": "after + sujeto + verbo"
+        },
+        {
+          "etiqueta": "When",
+          "pista": "when + sujeto + verbo"
+        },
+        {
+          "etiqueta": "Until",
+          "pista": "until + sujeto + verbo"
+        },
+        {
+          "etiqueta": "As soon as",
+          "pista": "as soon as + presente para futuro"
+        },
+        {
+          "etiqueta": "However",
+          "pista": "idea contraria en otra oración"
+        },
+        {
+          "etiqueta": "Although",
+          "pista": "although + idea contraria"
+        },
+        {
+          "etiqueta": "For example",
+          "pista": "dar un ejemplo concreto"
+        },
+        {
+          "etiqueta": "Past continuous",
+          "corta": "Past cont.",
+          "pista": "was / were + -ing"
+        },
+        {
+          "etiqueta": "Present perfect",
+          "corta": "Pres. perfect",
+          "pista": "have / has + participio"
+        },
+        {
+          "etiqueta": "Present perfect continuous",
+          "corta": "Pres. perf. cont.",
+          "pista": "have / has been + -ing"
+        },
+        {
+          "etiqueta": "Past perfect",
+          "pista": "had + participio"
+        },
+        {
+          "etiqueta": "Passive voice",
+          "corta": "Passive",
+          "pista": "be + participio"
+        },
+        {
+          "etiqueta": "Reported speech",
+          "corta": "Reported",
+          "pista": "he said that... / she told me..."
+        },
+        {
+          "etiqueta": "Conditional 1",
+          "corta": "Cond. 1",
+          "pista": "if + presente, will + verbo"
+        },
+        {
+          "etiqueta": "Conditional 2",
+          "corta": "Cond. 2",
+          "pista": "if + pasado, would + verbo"
+        },
+        {
+          "etiqueta": "Deduction",
+          "pista": "must / might / can't be"
+        },
+        {
+          "etiqueta": "Superlative",
+          "pista": "the most... / the -est"
+        }
+      ]
+    },
+    "vocabulario": {
+      "nombre": "Palabra",
+      "color": "#34A874",
+      "colorSuave": "#9AD8B8",
+      "materia": "ingles",
+      "area": "vocabulario"
+    }
+  },
+  "temas": [
+    {
+      "id": "orales-food",
+      "nombre": "Food & cooking",
+      "etiquetaCorta": "Food",
+      "area": "orales",
+      "archivo": "orales/food.yaml",
+      "vocabulario": "vocabulario-food"
+    },
+    {
+      "id": "orales-family",
+      "nombre": "Families",
+      "etiquetaCorta": "Family",
+      "area": "orales",
+      "archivo": "orales/family.yaml",
+      "vocabulario": "vocabulario-relationships"
+    },
+    {
+      "id": "orales-future",
+      "nombre": "The future",
+      "etiquetaCorta": "Future",
+      "area": "orales",
+      "archivo": "orales/future.yaml",
+      "vocabulario": "general"
+    },
+    {
+      "id": "orales-money",
+      "nombre": "Money",
+      "etiquetaCorta": "Money",
+      "area": "orales",
+      "archivo": "orales/money.yaml",
+      "vocabulario": "vocabulario-money"
+    },
+    {
+      "id": "orales-experiences",
+      "nombre": "Life experiences",
+      "etiquetaCorta": "Experiences",
+      "area": "orales",
+      "archivo": "orales/experiences.yaml",
+      "vocabulario": "general"
+    },
+    {
+      "id": "orales-phones",
+      "nombre": "Telephones",
+      "etiquetaCorta": "Phones",
+      "area": "orales",
+      "archivo": "orales/phones.yaml",
+      "vocabulario": "general"
+    },
+    {
+      "id": "orales-feelings",
+      "nombre": "Feelings & opinions",
+      "etiquetaCorta": "Feelings",
+      "area": "orales",
+      "archivo": "orales/feelings.yaml",
+      "vocabulario": "general"
+    },
+    {
+      "id": "orales-sport",
+      "nombre": "Sport",
+      "etiquetaCorta": "Sport",
+      "area": "orales",
+      "archivo": "orales/sport.yaml",
+      "vocabulario": "vocabulario-sport"
+    },
+    {
+      "id": "orales-habits",
+      "nombre": "Past & present habits",
+      "etiquetaCorta": "Habits",
+      "area": "orales",
+      "archivo": "orales/habits.yaml",
+      "vocabulario": "general"
+    },
+    {
+      "id": "orales-relationships",
+      "nombre": "Relationships",
+      "etiquetaCorta": "Relationships",
+      "area": "orales",
+      "archivo": "orales/relationships.yaml",
+      "vocabulario": "vocabulario-relationships"
+    },
+    {
+      "id": "orales-cinema",
+      "nombre": "The cinema",
+      "etiquetaCorta": "Cinema",
+      "area": "orales",
+      "archivo": "orales/cinema.yaml",
+      "vocabulario": "vocabulario-cinema"
+    },
+    {
+      "id": "orales-education",
+      "nombre": "Education",
+      "etiquetaCorta": "Education",
+      "area": "orales",
+      "archivo": "orales/education.yaml",
+      "vocabulario": "vocabulario-education"
+    },
+    {
+      "id": "orales-work",
+      "nombre": "Work",
+      "etiquetaCorta": "Work",
+      "area": "orales",
+      "archivo": "orales/work.yaml",
+      "vocabulario": "vocabulario-work"
+    },
+    {
+      "id": "orales-shopping",
+      "nombre": "Shopping",
+      "etiquetaCorta": "Shopping",
+      "area": "orales",
+      "archivo": "orales/shopping.yaml",
+      "vocabulario": "vocabulario-money"
+    },
+    {
+      "id": "orales-personality",
+      "nombre": "Describe a personality",
+      "etiquetaCorta": "Personality",
+      "area": "orales",
+      "archivo": "orales/personality.yaml",
+      "vocabulario": "vocabulario-personality"
+    },
+    {
+      "id": "orales-obligation",
+      "nombre": "Obligation & prohibition",
+      "etiquetaCorta": "Obligation",
+      "area": "orales",
+      "archivo": "orales/obligation.yaml",
+      "vocabulario": "general"
+    },
+    {
+      "id": "orales-ability",
+      "nombre": "Ability & possibility",
+      "etiquetaCorta": "Ability",
+      "area": "orales",
+      "archivo": "orales/ability.yaml",
+      "vocabulario": "general"
+    },
+    {
+      "id": "orales-advice",
+      "nombre": "Advice & opinions",
+      "etiquetaCorta": "Advice",
+      "area": "orales",
+      "archivo": "orales/advice.yaml",
+      "vocabulario": "general"
+    },
+    {
+      "id": "orales-hypothetical",
+      "nombre": "Hypothetical situations",
+      "etiquetaCorta": "If...",
+      "area": "orales",
+      "archivo": "orales/hypothetical.yaml",
+      "vocabulario": "general"
+    },
+    {
+      "id": "orales-agree",
+      "nombre": "Agree & disagree",
+      "etiquetaCorta": "Agree",
+      "area": "orales",
+      "archivo": "orales/agree.yaml",
+      "vocabulario": "general"
+    },
+    {
+      "id": "libro-cap01-04",
+      "nombre": "High Life Low Life 1-4",
+      "etiquetaCorta": "Ch 1-4",
+      "area": "libro",
+      "archivo": "libro/cap01-04.yaml"
+    },
+    {
+      "id": "libro-cap05-08",
+      "nombre": "High Life Low Life 5-8",
+      "etiquetaCorta": "Ch 5-8",
+      "area": "libro",
+      "archivo": "libro/cap05-08.yaml"
+    },
+    {
+      "id": "libro-cap09-11",
+      "nombre": "High Life Low Life 9-11",
+      "etiquetaCorta": "Ch 9-11",
+      "area": "libro",
+      "archivo": "libro/cap09-11.yaml"
+    },
+    {
+      "id": "libro-cap12-14",
+      "nombre": "High Life Low Life 12-14",
+      "etiquetaCorta": "Ch 12-14",
+      "area": "libro",
+      "archivo": "libro/cap12-14.yaml"
+    }
+  ]
+}

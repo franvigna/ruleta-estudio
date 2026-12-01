@@ -10,6 +10,7 @@ import {
   VARIANTES_FLASHCARD,
   type MateriaContenido,
   type FlashcardContenido,
+  type ListaVocabularioContenido,
   type VarianteFlashcardContenido,
 } from '../../src/content/schema.ts';
 
@@ -279,7 +280,56 @@ export function listarMaterias(raizMaterias: string): string[] {
     .sort();
 }
 
-export function cargarMateria(dirMateria: string): MateriaContenido {
+/**
+ * Devuelve las listas de palabras de una materia y area (para desafios.vocabulario), o un
+ * mensaje de error. La implementacion real lee las otras materias de content/materias.
+ */
+export type ResolverVocabulario = (
+  materia: string,
+  area: string,
+) => ListaVocabularioContenido[] | string;
+
+/** Listas de vocabulario: de cada tema del area, la primera respuesta de cada definicion. */
+export function listasDeVocabulario(
+  m: MateriaContenido,
+  area: string,
+): ListaVocabularioContenido[] {
+  return m.temas
+    .filter((t) => t.area === area)
+    .map((t) => ({
+      tema: t.id,
+      nombre: t.nombre,
+      palabras: [
+        ...new Set(t.preguntas.flatMap((q) => (q.tipo === 'definicion' ? [q.respuestas[0]] : []))),
+      ].filter((p): p is string => p !== undefined),
+    }))
+    .filter((l) => l.palabras.length > 0);
+}
+
+/** Resolver que carga (una sola vez) las materias referenciadas desde la carpeta raiz. */
+export function crearResolverVocabulario(raizMaterias: string): ResolverVocabulario {
+  const cache = new Map<string, MateriaContenido>();
+  return (materia, area) => {
+    let m = cache.get(materia);
+    if (!m) {
+      if (!fs.existsSync(path.join(raizMaterias, materia, 'materia.json'))) {
+        return `la materia "${materia}" no existe`;
+      }
+      m = cargarMateria(path.join(raizMaterias, materia));
+      cache.set(materia, m);
+    }
+    const listas = listasDeVocabulario(m, area);
+    if (listas.length === 0) {
+      return `la materia "${materia}" no tiene ejercicios definicion en el area "${area}"`;
+    }
+    return listas;
+  };
+}
+
+export function cargarMateria(
+  dirMateria: string,
+  resolver?: ResolverVocabulario,
+): MateriaContenido {
   const problemas: string[] = [];
   const carpeta = path.basename(path.resolve(dirMateria));
   const rutaJson = path.join(dirMateria, 'materia.json');
@@ -354,6 +404,7 @@ export function cargarMateria(dirMateria: string): MateriaContenido {
         nombre: t.nombre,
         etiquetaCorta: t.etiquetaCorta,
         area: t.area,
+        ...(t.vocabulario !== undefined ? { vocabulario: t.vocabulario } : {}),
         preguntas: yaml.ejercicios.map((x) => x.ejercicio),
       });
       continue;
@@ -387,8 +438,38 @@ export function cargarMateria(dirMateria: string): MateriaContenido {
       nombre: t.nombre,
       etiquetaCorta: t.etiquetaCorta,
       area: t.area,
+      ...(t.vocabulario !== undefined ? { vocabulario: t.vocabulario } : {}),
       preguntas: parseado.preguntas.map(renderPregunta),
     });
+  }
+
+  let desafios: MateriaContenido['desafios'];
+  if (mf.desafios) {
+    const { vocabulario, ...resto } = mf.desafios;
+    desafios = resto;
+    if (vocabulario) {
+      const r = resolver
+        ? resolver(vocabulario.materia, vocabulario.area)
+        : 'falta un resolver de vocabulario (usar crearResolverVocabulario)';
+      if (typeof r === 'string') problemas.push(`${nombreJson}: desafios.vocabulario: ${r}`);
+      else desafios = { ...resto, vocabulario: { ...vocabulario, listas: r } };
+    }
+  }
+  for (const t of mf.temas) {
+    if (t.vocabulario === undefined) continue;
+    if (!mf.desafios?.vocabulario) {
+      problemas.push(
+        `${nombreJson}: el tema "${t.id}" pide vocabulario pero la materia no tiene desafios.vocabulario`,
+      );
+    } else if (
+      t.vocabulario !== 'general' &&
+      desafios?.vocabulario &&
+      !desafios.vocabulario.listas.some((l) => l.tema === t.vocabulario)
+    ) {
+      problemas.push(
+        `${nombreJson}: el tema "${t.id}" pide la lista de vocabulario inexistente "${t.vocabulario}"`,
+      );
+    }
   }
 
   if (problemas.length > 0) throw new ErrorContenido(problemas);
@@ -403,6 +484,7 @@ export function cargarMateria(dirMateria: string): MateriaContenido {
   if (mf.ejemplo !== undefined) materia.ejemplo = mf.ejemplo;
   if (mf.grupo !== undefined) materia.grupo = mf.grupo;
   if (mf.filtrosPorSeccion !== undefined) materia.filtrosPorSeccion = mf.filtrosPorSeccion;
+  if (desafios !== undefined) materia.desafios = desafios;
   const final = MateriaSchema.safeParse(materia);
   if (!final.success)
     throw new ErrorContenido(mensajesZod(`${nombreJson} (resultado)`, final.error));

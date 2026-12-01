@@ -2,7 +2,12 @@ import { mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CatalogoSchema, type CatalogoItem } from '../src/content/schema';
-import { ErrorContenido, cargarMateria, listarMaterias } from './lib/contenido';
+import {
+  ErrorContenido,
+  cargarMateria,
+  crearResolverVocabulario,
+  listarMaterias,
+} from './lib/contenido';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dirMaterias = join(raiz, 'content', 'materias');
@@ -14,7 +19,8 @@ function main(): void {
     throw new ErrorContenido([`No hay materias en ${dirMaterias} (se espera <id>/materia.json)`]);
   }
 
-  const materias = ids.map((id) => cargarMateria(join(dirMaterias, id)));
+  const resolver = crearResolverVocabulario(dirMaterias);
+  const materias = ids.map((id) => cargarMateria(join(dirMaterias, id), resolver));
 
   const catalogo: CatalogoItem[] = materias
     .map((m) => ({

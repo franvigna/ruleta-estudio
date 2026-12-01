@@ -1,0 +1,11 @@
+tema: orales-phones
+ejercicios:
+  - tipo: oral
+    id: orales-temas-006
+    pregunta: How often do you use your phone, and what do you use it for? Have you ever had a problem with a phone call?
+    puntosClave:
+      - "Vocabulario de telefonos: ring, hang up, call back, leave a message, battery, signal"
+      - "Presente simple con adverbios de frecuencia"
+      - "Phrasal verbs de telefono: pick up, hang up, switch off, call back"
+      - "Contar un problema en pasado simple"
+    respuestaModelo: "I use my phone every day, mostly for messages, music and social media. I don't make many phone calls, because I prefer to send voice messages. Once I was waiting for an important call, but my battery died and I couldn't pick up. I had to call back from my friend's phone, and I felt very embarrassed. Now I always check the battery before I leave home."

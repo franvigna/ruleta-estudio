@@ -1,0 +1,20 @@
+tema: orales-personality
+ejercicios:
+  - tipo: oral
+    id: orales-funciones-001
+    pregunta: How would you describe your own personality? What are your good and bad points?
+    puntosClave:
+      - "Adjetivos de personalidad: shy, outgoing, patient, bossy, reliable, stubborn"
+      - "Presente simple con be y have (I'm quite..., I tend to...)"
+      - "Atenuar o intensificar con quite, a bit, very, rather"
+      - "Dar un ejemplo que justifique el adjetivo"
+    respuestaModelo: "I'd say I'm quite outgoing and reliable. I get on well with new people, and my friends know they can count on me. On the other hand, I'm a bit stubborn, and I sometimes lose my patience when things go wrong. For example, I hate waiting for people who are always late. I'm also rather messy, but I'm trying to be more organised."
+  - tipo: oral
+    id: orales-funciones-002
+    pregunta: Describe a person you admire. What is he or she like?
+    puntosClave:
+      - "Adjetivos de personalidad con sus opuestos (generous / mean, kind / cruel)"
+      - "Who + verbo para describir (a person who always helps others)"
+      - "Verbos de rasgos: tend to, always, never"
+      - "Una anecdota breve en pasado simple"
+    respuestaModelo: "I really admire my grandmother. She's very generous and hard-working, and she's a person who never complains. She raised four children and still found time to help her neighbours. She's also very funny, and she always makes everyone laugh at family parties. Once she gave me her savings to pay for a course, and I will never forget that. She is the kindest person I know."

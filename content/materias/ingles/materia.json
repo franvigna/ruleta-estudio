@@ -1,7 +1,7 @@
 {
   "id": "ingles",
-  "nombre": "Inglés",
-  "descripcion": "4th year Intermediate (English File Intermediate y High Life, Low Life): vocabulario, preposiciones, tiempos verbales, reescribir, exchanges, libro y orales para el examen final.",
+  "nombre": "Inglés: Escrito",
+  "descripcion": "4th year Intermediate (English File Intermediate): vocabulario, preposiciones, tiempos verbales, reescribir y exchanges para el examen escrito.",
   "grupo": "cambridge",
   "filtrosPorSeccion": true,
   "areas": [
@@ -40,18 +40,6 @@
       "nombre": "Exchanges",
       "color": "#9A7FDB",
       "colorSuave": "#CBBDF0"
-    },
-    {
-      "id": "libro",
-      "nombre": "Libro",
-      "color": "#C9A227",
-      "colorSuave": "#E6D38A"
-    },
-    {
-      "id": "orales",
-      "nombre": "Orales",
-      "color": "#2FAFBD",
-      "colorSuave": "#93D8E0"
     }
   ],
   "temas": [
@@ -217,13 +205,6 @@
       "archivo": "rewrites/condicional-2.yaml"
     },
     {
-      "id": "rewrites-condicional-3",
-      "nombre": "Third conditional",
-      "etiquetaCorta": "3rd cond",
-      "area": "rewrites",
-      "archivo": "rewrites/condicional-3.yaml"
-    },
-    {
       "id": "rewrites-unless",
       "nombre": "Unless",
       "etiquetaCorta": "Unless",
@@ -292,48 +273,6 @@
       "etiquetaCorta": "Requests",
       "area": "exchanges",
       "archivo": "exchanges/pedidos-sugerencias.yaml"
-    },
-    {
-      "id": "libro-cap01-04",
-      "nombre": "High Life Low Life 1-4",
-      "etiquetaCorta": "Ch 1-4",
-      "area": "libro",
-      "archivo": "libro/cap01-04.yaml"
-    },
-    {
-      "id": "libro-cap05-08",
-      "nombre": "High Life Low Life 5-8",
-      "etiquetaCorta": "Ch 5-8",
-      "area": "libro",
-      "archivo": "libro/cap05-08.yaml"
-    },
-    {
-      "id": "libro-cap09-11",
-      "nombre": "High Life Low Life 9-11",
-      "etiquetaCorta": "Ch 9-11",
-      "area": "libro",
-      "archivo": "libro/cap09-11.yaml"
-    },
-    {
-      "id": "libro-cap12-14",
-      "nombre": "High Life Low Life 12-14",
-      "etiquetaCorta": "Ch 12-14",
-      "area": "libro",
-      "archivo": "libro/cap12-14.yaml"
-    },
-    {
-      "id": "orales-temas",
-      "nombre": "Oral: course topics",
-      "etiquetaCorta": "Topics",
-      "area": "orales",
-      "archivo": "orales/temas.yaml"
-    },
-    {
-      "id": "orales-funciones",
-      "nombre": "Oral: functions",
-      "etiquetaCorta": "Functions",
-      "area": "orales",
-      "archivo": "orales/funciones.yaml"
     }
   ]
 }

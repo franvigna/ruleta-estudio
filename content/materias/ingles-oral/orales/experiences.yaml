@@ -1,0 +1,11 @@
+tema: orales-experiences
+ejercicios:
+  - tipo: oral
+    id: orales-temas-005
+    pregunta: What are the most interesting things you have done in your life? Is there something you haven't done yet that you'd like to do?
+    puntosClave:
+      - "Present perfect para experiencias (have been, have never, ever)"
+      - "Past simple para dar detalles (when, where, who with)"
+      - "Present perfect con yet / already / still para lo no hecho"
+      - "Vocabulario de viajes y experiencias"
+    respuestaModelo: "I've done a few interesting things. For example, I've been to Brazil twice, and I went to Rio last summer with my cousins. We swam in the sea and visited some beautiful beaches. I've never been to Europe, and I haven't seen snow yet. I'd really like to visit London one day, because I've been learning English for years."

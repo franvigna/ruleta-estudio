@@ -119,7 +119,39 @@ export interface Tema {
   readonly nombre: string;
   readonly etiquetaCorta: string;
   readonly area: AreaId;
+  /** Lista de vocabulario del desafio ("general" usa todas). */
+  readonly vocabulario?: string;
   readonly preguntas: readonly Ejercicio[];
+}
+
+export interface ItemEstructura {
+  readonly etiqueta: string;
+  readonly corta?: string;
+  readonly pista?: string;
+}
+
+export interface ListaVocabulario {
+  readonly tema: string;
+  readonly nombre: string;
+  readonly palabras: readonly string[];
+}
+
+/** Ruletas extra del oral: una estructura y una palabra para usar en la respuesta. */
+export interface Desafios {
+  readonly estructuras: {
+    readonly nombre: string;
+    readonly color: string;
+    readonly colorSuave: string;
+    readonly items: readonly ItemEstructura[];
+  };
+  readonly vocabulario?: {
+    readonly nombre: string;
+    readonly color: string;
+    readonly colorSuave: string;
+    readonly materia: string;
+    readonly area: string;
+    readonly listas: readonly ListaVocabulario[];
+  };
 }
 
 export interface Materia {
@@ -131,6 +163,7 @@ export interface Materia {
   readonly grupo?: string;
   /** Las areas funcionan como secciones filtrables con chips. */
   readonly filtrosPorSeccion?: boolean;
+  readonly desafios?: Desafios;
   readonly areas: readonly Area[];
   readonly temas: readonly Tema[];
 }

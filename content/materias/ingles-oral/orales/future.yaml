@@ -1,0 +1,11 @@
+tema: orales-future
+ejercicios:
+  - tipo: oral
+    id: orales-temas-003
+    pregunta: What do you think you will be doing in ten years' time?
+    puntosClave:
+      - "Futuros: will para predicciones, going to para planes, present continuous para arreglos"
+      - "Vocabulario de planes: career, get married, move abroad, settle down"
+      - "Expresar probabilidad: I'll probably, I might, I hope to"
+      - "Una razon o una duda (I'm not sure, it depends on...)"
+    respuestaModelo: "In ten years I think I'll be working as an engineer, and I hope I'll be living in my own flat. I'm going to finish university first, and then I'm going to look for a good job. I might move abroad for a year, but I'm not sure yet because it depends on my family. I'll probably have a partner by then, but I don't think I'll have children. Who knows? Life changes a lot."

@@ -82,17 +82,6 @@ ejercicios:
     nota: Situacion improbable, second conditional. No se usa will en la clausula if.
 
   - tipo: completar
-    id: gramatica-condicionales-009
-    consigna: Put the verbs in the correct form.
-    texto: We didn't go to the picnic yesterday because it rained. If it ___, we ___.
-    huecos:
-      - respuestas: ["hadn't rained", "had not rained"]
-        pista: not rain
-      - respuestas: ["would have gone", "could have gone"]
-        pista: go
-    nota: Third conditional, if + past perfect, would have + participio. Habla de algo que no paso.
-
-  - tipo: completar
     id: gramatica-condicionales-010
     consigna: Put the verb in the correct form.
     texto: We'll have dinner when Dad ___ home.
@@ -203,13 +192,3 @@ ejercicios:
       - respuestas: [drop]
         pista: drop
 
-  - tipo: completar
-    id: gramatica-condicionales-022
-    consigna: Put the verbs in the correct form. Sara didn't study last night and she failed the test.
-    texto: If Sara ___ last night, she ___ the test.
-    huecos:
-      - respuestas: ["had studied", "'d studied"]
-        pista: study
-      - respuestas: ["wouldn't have failed", "would not have failed"]
-        pista: not fail
-    nota: Third conditional, hablas de algo pasado que no ocurrio.

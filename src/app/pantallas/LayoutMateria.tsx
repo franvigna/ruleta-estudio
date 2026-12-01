@@ -1,5 +1,6 @@
 import { useEffect, useState, type CSSProperties } from 'react';
 import { Link, Outlet, useParams } from 'react-router-dom';
+import { areasDeDesafio } from '../../domain/desafio';
 import { idsDeMateria } from '../../domain/progreso';
 import type { Materia } from '../../domain/types';
 import { ErrorContenido } from '../../infra/contenido-repo';
@@ -99,7 +100,12 @@ export function LayoutMateria() {
   return (
     <div
       className={estilos.materia}
-      style={variablesDeAreas(actual.materia.areas) as CSSProperties}
+      style={
+        variablesDeAreas([
+          ...actual.materia.areas,
+          ...areasDeDesafio(actual.materia),
+        ]) as CSSProperties
+      }
     >
       {aviso.mostrar && <AvisoGuardado />}
       <FiltrosProvider key={actual.materia.id} materia={actual.materia}>

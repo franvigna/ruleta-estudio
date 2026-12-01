@@ -1,0 +1,20 @@
+tema: orales-obligation
+ejercicios:
+  - tipo: oral
+    id: orales-funciones-003
+    pregunta: What rules do you have to follow at school or at work? Is there anything you aren't allowed to do?
+    puntosClave:
+      - "Obligacion presente: have to, must"
+      - "Prohibicion: mustn't, can't, aren't allowed to"
+      - "Acciones innecesarias: don't have to, needn't"
+      - "Diferencia mustn't (prohibido) vs don't have to (no hace falta)"
+    respuestaModelo: "At school we have to wear a uniform and we must arrive before eight o'clock. We mustn't use our phones in class, and we aren't allowed to eat in the classrooms. On the other hand, we don't have to stay at school in the afternoon, so we can go home at one. We don't have to wear a tie in summer either. I think most of the rules are reasonable."
+  - tipo: oral
+    id: orales-funciones-004
+    pregunta: What did you have to do when you were younger that you don't have to do now?
+    puntosClave:
+      - "Obligacion pasada: had to"
+      - "Falta de obligacion pasada: didn't have to"
+      - "Contraste con el presente (now I don't have to...)"
+      - "Vocabulario de tareas y reglas del hogar"
+    respuestaModelo: "When I was little, I had to go to bed at nine o'clock, even in summer. I also had to help with the housework and tidy my room every day. I didn't have to do the shopping, because my parents did it. Now I don't have to ask for permission to go out, but I have to pay for some of my things. Being an adult has advantages and disadvantages."

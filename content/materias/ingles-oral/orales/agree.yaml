@@ -1,0 +1,20 @@
+tema: orales-agree
+ejercicios:
+  - tipo: oral
+    id: orales-funciones-013
+    pregunta: Some people say that money is the most important thing in life. Do you agree or disagree? Why?
+    puntosClave:
+      - "Frases para acuerdo y desacuerdo: I agree, I disagree, I see what you mean, I'm not so sure"
+      - "Justificar con razones y ejemplos"
+      - "Matizar: up to a point, to some extent"
+      - "Conectores: however, on the other hand, besides"
+    respuestaModelo: "I disagree with that statement, because there are many things that money can't buy, like health or friendship. I see what you mean, because without money it's difficult to live comfortably. However, I don't think it's the most important thing. For example, some rich people are very unhappy. In the end, I agree that money helps, but only up to a point."
+  - tipo: oral
+    id: orales-funciones-014
+    pregunta: Do you agree that children should not have a phone until they are fifteen? Why or why not?
+    puntosClave:
+      - "Frases de acuerdo parcial: I partly agree, I'm not sure I agree, you've got a point"
+      - "Argumentos a favor y en contra"
+      - "Should / shouldn't y It depends on..."
+      - "Cerrar con una conclusion personal"
+    respuestaModelo: "I'm not sure I agree with that. You've got a point, because phones can distract children from their homework and sleep. However, it also depends on the family, because parents may want to call their children when they're outside. On the other hand, I think children shouldn't have social media accounts too early. I partly agree, but I would say twelve is a better age."

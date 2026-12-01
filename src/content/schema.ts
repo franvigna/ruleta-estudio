@@ -25,6 +25,56 @@ export const VarianteFlashcardSchema = z.enum(VARIANTES_FLASHCARD);
 
 // ---------------------------------------------------------------- Fuente
 
+/** Ruleta de estructuras del desafio oral (conectores, tiempos verbales, etc.). */
+export const DesafioEstructurasSchema = z
+  .object({
+    nombre: textoNoVacio,
+    color: colorHex,
+    colorSuave: colorHex,
+    items: z
+      .array(z
+          .object({
+            etiqueta: textoNoVacio,
+            /** Texto corto para el sector de la ruleta (por defecto, la etiqueta). */
+            corta: textoNoVacio.optional(),
+            pista: textoNoVacio.optional(),
+          })
+          .strict())
+      .min(2),
+  })
+  .strict();
+
+const DesafioVocabularioBase = z.object({
+  nombre: textoNoVacio,
+  color: colorHex,
+  colorSuave: colorHex,
+  /** Materia y area de donde salen las palabras (respuestas de los ejercicios definicion). */
+  materia: idKebab,
+  area: idArea,
+});
+
+export const DesafiosFuenteSchema = z
+  .object({
+    estructuras: DesafioEstructurasSchema,
+    vocabulario: DesafioVocabularioBase.strict().optional(),
+  })
+  .strict();
+
+export const ListaVocabularioSchema = z
+  .object({ tema: idKebab, nombre: textoNoVacio, palabras: z.array(textoNoVacio).min(1) })
+  .strict();
+
+export const DesafiosSchema = z
+  .object({
+    estructuras: DesafioEstructurasSchema,
+    vocabulario: DesafioVocabularioBase.extend({
+      listas: z.array(ListaVocabularioSchema).min(1),
+    })
+      .strict()
+      .optional(),
+  })
+  .strict();
+
 export const AreaSchema = z
   .object({
     id: idArea,
@@ -43,6 +93,11 @@ export const TemaFuenteSchema = z
     /** Nombre del archivo dentro de temas/, por ejemplo "cc-fundamentos.md". */
     // Markdown (flashcards): nombre dentro de temas/. YAML (demas tipos): ruta desde la
     // carpeta de la materia, por ejemplo "gramatica/pasiva.yaml".
+    /**
+     * Desafio de vocabulario: id de un tema de la materia referenciada en
+     * desafios.vocabulario, o "general" para usar todas sus palabras.
+     */
+    vocabulario: idKebab.optional(),
     archivo: z
       .string()
       .regex(
@@ -66,6 +121,8 @@ export const MateriaFuenteSchema = z
     grupo: idKebab.optional(),
     /** Muestra chips para filtrar la ruleta por seccion (las areas son las secciones). */
     filtrosPorSeccion: z.boolean().optional(),
+    /** Ruletas extra que acompanan a las preguntas orales y de comprension. */
+    desafios: DesafiosFuenteSchema.optional(),
     areas: z.array(AreaSchema).min(1),
     /** En el orden en que aparecen en la ruleta. */
     temas: z.array(TemaFuenteSchema).min(1),
@@ -217,6 +274,7 @@ export const TemaSchema = z
     nombre: textoNoVacio,
     etiquetaCorta: textoNoVacio,
     area: idArea,
+    vocabulario: idKebab.optional(),
     preguntas: z.array(EjercicioSchema).min(1),
   })
   .strict();
@@ -230,6 +288,7 @@ export const MateriaSchema = z
     grupo: idKebab.optional(),
     /** Muestra chips para filtrar la ruleta por seccion (las areas son las secciones). */
     filtrosPorSeccion: z.boolean().optional(),
+    desafios: DesafiosSchema.optional(),
     areas: z.array(AreaSchema).min(1),
     temas: z.array(TemaSchema).min(1),
   })
@@ -257,3 +316,4 @@ export type EjercicioContenido = z.infer<typeof EjercicioSchema>;
 export type TemaContenido = z.infer<typeof TemaSchema>;
 export type MateriaContenido = z.infer<typeof MateriaSchema>;
 export type CatalogoItem = z.infer<typeof CatalogoItemSchema>;
+export type ListaVocabularioContenido = z.infer<typeof ListaVocabularioSchema>;

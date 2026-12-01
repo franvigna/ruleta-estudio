@@ -80,12 +80,14 @@ async function resolver(page: Page, tipo: Tipo) {
   }
 }
 
-test('Ingles: filtros, un ejercicio de cada tipo y persistencia', async ({ page }) => {
+test('Ingles Escrito: filtros, un ejercicio de cada tipo y persistencia', async ({ page }) => {
   test.setTimeout(120_000);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/cambridge/');
-  await page.getByRole('link', { name: /Inglés/ }).click();
-  await expect(page.getByRole('heading', { name: 'Ruleta de Inglés' })).toBeVisible();
+  await page.getByRole('link', { name: /Inglés: Escrito/ }).click();
+  await expect(page.getByRole('heading', { name: 'Ruleta de Inglés: Escrito' })).toBeVisible();
+  await expect(chip(page, 'Orales')).toHaveCount(0);
+  await expect(chip(page, 'Libro')).toHaveCount(0);
 
   await expect(chip(page, 'Todo')).toHaveAttribute('aria-pressed', 'true');
 
@@ -95,8 +97,6 @@ test('Ingles: filtros, un ejercicio de cada tipo y persistencia', async ({ page 
     Vocabulario: ['definicion'],
     Exchanges: ['opcion'],
     Reescribir: ['reescribir'],
-    Libro: ['comprension'],
-    Orales: ['oral'],
   };
 
   for (const [seccion, tipos] of Object.entries(esperados)) {
@@ -114,14 +114,12 @@ test('Ingles: filtros, un ejercicio de cada tipo y persistencia', async ({ page 
     }
     await page.getByRole('button', { name: 'Cerrar tarjeta y volver a la ruleta' }).click();
   }
-  expect([...vistos].sort()).toEqual(
-    ['completar', 'comprension', 'definicion', 'opcion', 'oral', 'reescribir'].sort(),
-  );
+  expect([...vistos].sort()).toEqual(['completar', 'definicion', 'opcion', 'reescribir'].sort());
 
-  // Queda solo Orales activa. Recargar conserva filtros y progreso.
+  // Queda solo Reescribir activa. Recargar conserva filtros y progreso.
   await page.reload();
-  await expect(page.getByRole('heading', { name: 'Ruleta de Inglés' })).toBeVisible();
-  await expect(chip(page, 'Orales')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('heading', { name: 'Ruleta de Inglés: Escrito' })).toBeVisible();
+  await expect(chip(page, 'Reescribir')).toHaveAttribute('aria-pressed', 'true');
   await expect(chip(page, 'Tiempos verbales')).toHaveAttribute('aria-pressed', 'false');
 
   await page.getByRole('link', { name: 'Progreso' }).click();
@@ -130,4 +128,56 @@ test('Ingles: filtros, un ejercicio de cada tipo y persistencia', async ({ page 
   await expect(sabidas).toBeVisible();
   const texto = (await page.locator('b', { hasText: /^\d+$/ }).first().textContent()) ?? '0';
   expect(Number(texto)).toBeGreaterThan(0);
+});
+
+test('Ingles Oral: temas de la guia, desafio de estructura y palabra, progreso movido', async ({
+  page,
+}) => {
+  test.setTimeout(90_000);
+  await page.setViewportSize({ width: 360, height: 780 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  // Progreso de antes del split: las marcas del oral vivian en "ingles".
+  await page.goto('/cambridge/');
+  await page.evaluate(() =>
+    localStorage.setItem(
+      'ruleta-estudio:progreso:v2',
+      JSON.stringify({
+        version: 2,
+        materias: {
+          ingles: { marcas: { 'orales-temas-013': 'si', 'vocabulario-food-001': 'si' } },
+        },
+      }),
+    ),
+  );
+  await page.goto('about:blank');
+  await page.goto('/cambridge/');
+  await page.getByRole('link', { name: /Inglés: Oral/ }).click();
+  await expect(page.getByRole('heading', { name: 'Ruleta de Inglés: Oral' })).toBeVisible();
+  await expect(chip(page, 'Parte 1: temas')).toBeVisible();
+  await expect(chip(page, 'Parte 2: libro')).toBeVisible();
+
+  await soloSeccion(page, 'Parte 1: temas');
+  await page.getByRole('button', { name: 'Girar la ruleta' }).click();
+  const d = page.getByRole('dialog');
+  await expect(d).toBeVisible();
+  await expect(d.getByRole('heading', { name: 'Desafío' })).toBeVisible();
+  await d.getByRole('button', { name: 'Girar desafío' }).click();
+  await expect(d.getByTestId('desafio-estructura')).toContainText('Usá:');
+  await expect(d.getByTestId('desafio-palabra')).toContainText('Incluí la palabra:');
+
+  // En movil el panel no desborda el ancho de la pantalla.
+  const caja = await d.getByRole('heading', { name: 'Desafío' }).locator('..').boundingBox();
+  expect(caja).not.toBeNull();
+  expect((caja?.x ?? 0) + (caja?.width ?? 0)).toBeLessThanOrEqual(360);
+  expect(await page.evaluate('document.documentElement.scrollWidth')).toBeLessThanOrEqual(360);
+
+  await d.getByRole('button', { name: 'Cerrar tarjeta y volver a la ruleta' }).click();
+  await page.getByRole('link', { name: 'Progreso' }).click();
+  await expect(page.getByText(/sabidas de 97/)).toBeVisible();
+  await expect(
+    page
+      .getByText(/sabidas de 97/)
+      .locator('..')
+      .getByText('1', { exact: true }),
+  ).toBeVisible();
 });

@@ -22,6 +22,10 @@ export interface RuletaProps {
   alTic(): void;
   alTerminar(): void;
   etiquetaAria: string;
+  /** Nombre accesible del boton central. */
+  etiquetaBoton?: string;
+  /** Ruleta chica (desafios): letra mas grande para que se lea en poco espacio. */
+  compacta?: boolean;
 }
 
 export function Ruleta({
@@ -35,6 +39,8 @@ export function Ruleta({
   alTic,
   alTerminar,
   etiquetaAria,
+  etiquetaBoton = 'Girar la ruleta',
+  compacta = false,
 }: RuletaProps) {
   const n = temas.length;
   const { refGrupo, tics } = useGiro({ giro, n, animador, alTic, alTerminar });
@@ -53,7 +59,7 @@ export function Ruleta({
   if (ganador !== null && ganador >= 0 && ganador < n) orden.push(ganador);
 
   return (
-    <div className={estilos.ruedaBox}>
+    <div className={`${estilos.ruedaBox} ${compacta ? estilos.compacta : ''}`}>
       <Puntero key={tics} tic={tics > 0} />
       <svg className={estilos.rueda} viewBox="-10 -10 420 420" role="img" aria-label={etiquetaAria}>
         <circle cx="200" cy="200" r="198" fill="var(--tinta)" />
@@ -86,7 +92,7 @@ export function Ruleta({
           className={estilos.centro}
           role="button"
           tabIndex={0}
-          aria-label="Girar la ruleta"
+          aria-label={etiquetaBoton}
           onClick={alGirar}
           onKeyDown={alTeclear}
         >

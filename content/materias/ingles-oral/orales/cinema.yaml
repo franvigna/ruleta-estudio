@@ -1,0 +1,11 @@
+tema: orales-cinema
+ejercicios:
+  - tipo: oral
+    id: orales-temas-011
+    pregunta: What kind of films do you like? Describe a film you saw recently.
+    puntosClave:
+      - "Vocabulario de cine: plot, cast, scene, director, special effects, thriller, comedy"
+      - "Past simple para contar la trama"
+      - "Opinion con adjetivos (gripping, boring, moving)"
+      - "Recomendar o no recomendar (I'd recommend it)"
+    respuestaModelo: "I like thrillers and science fiction because the plots are exciting. Last weekend I saw a film about a group of astronauts who got lost in space. The special effects were amazing, and the cast was really good. The ending was a bit predictable, but I enjoyed it anyway. I'd recommend it to anyone who likes action films."

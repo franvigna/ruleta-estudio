@@ -83,3 +83,57 @@ export function migrarV1aV2(almacen: AlmacenClaveValor): ResultadoMigracion {
     return { estado: 'error', causa };
   }
 }
+
+/** Ingles se dividio en Escrito (`ingles`) y Oral (`ingles-oral`). */
+export const MATERIA_INGLES = 'ingles';
+export const MATERIA_INGLES_ORAL = 'ingles-oral';
+const PREFIJOS_ORAL = ['orales-', 'libro-'] as const;
+
+export type ResultadoMigracionOral =
+  | { estado: 'sin-cambios' }
+  | { estado: 'migrado'; cantidad: number }
+  | { estado: 'error'; causa: unknown };
+
+const esDelOral = (id: string) => PREFIJOS_ORAL.some((p) => id.startsWith(p));
+
+function separar<T>(r: Record<string, T> | undefined): [Record<string, T>, Record<string, T>] {
+  const quedan: Record<string, T> = {};
+  const salen: Record<string, T> = {};
+  for (const [id, v] of Object.entries(r ?? {})) (esDelOral(id) ? salen : quedan)[id] = v;
+  return [quedan, salen];
+}
+
+/**
+ * Migracion v1 del split de Ingles: mueve marcas y fallos de los ejercicios del oral
+ * (orales-*, libro-*) de `ingles` a `ingles-oral`. Si el destino ya tiene un valor, gana el
+ * destino. Es idempotente (sin ids del oral en `ingles` no hace nada) y nunca lanza.
+ * Tiene que correr antes de la limpieza de huerfanos, que los borraria de `ingles`.
+ */
+export function migrarInglesOralV1(almacen: AlmacenClaveValor): ResultadoMigracionOral {
+  try {
+    const texto = almacen.getItem(CLAVE_V2);
+    if (texto === null) return { estado: 'sin-cambios' };
+    const doc = parsearAlmacenV2(texto);
+    const origen = doc.materias[MATERIA_INGLES];
+    if (!origen) return { estado: 'sin-cambios' };
+    const [marcasQuedan, marcasSalen] = separar(origen.marcas);
+    const [fallosQuedan, fallosSalen] = separar(origen.fallos);
+    const cantidad = Object.keys(marcasSalen).length + Object.keys(fallosSalen).length;
+    if (cantidad === 0) return { estado: 'sin-cambios' };
+
+    const destino = doc.materias[MATERIA_INGLES_ORAL];
+    const fallos = { ...fallosSalen, ...destino?.fallos };
+    doc.materias[MATERIA_INGLES_ORAL] = {
+      marcas: { ...marcasSalen, ...destino?.marcas },
+      ...(Object.keys(fallos).length > 0 ? { fallos } : {}),
+    };
+    doc.materias[MATERIA_INGLES] = {
+      marcas: marcasQuedan,
+      ...(Object.keys(fallosQuedan).length > 0 ? { fallos: fallosQuedan } : {}),
+    };
+    almacen.setItem(CLAVE_V2, JSON.stringify(doc));
+    return { estado: 'migrado', cantidad };
+  } catch (causa) {
+    return { estado: 'error', causa };
+  }
+}

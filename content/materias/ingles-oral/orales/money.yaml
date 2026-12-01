@@ -1,0 +1,11 @@
+tema: orales-money
+ejercicios:
+  - tipo: oral
+    id: orales-temas-004
+    pregunta: Do you think money is important for happiness? How do you usually spend your money?
+    puntosClave:
+      - "Vocabulario de dinero: save, spend, afford, borrow, lend, earn, wages"
+      - "Present perfect para experiencias o hechos recientes (I've saved, I've spent)"
+      - "Dar una opinion con I think / In my opinion"
+      - "Contrastar ideas (but, however)"
+    respuestaModelo: "In my opinion, money is important, but it isn't the only thing that makes people happy. I earn a little money from a part-time job, and I usually spend it on clothes and going out with friends. This year I've saved some money because I want to buy a new phone. I think you need enough money to live comfortably, but friends and family matter more. I've never borrowed money from anybody, and I try not to waste it."

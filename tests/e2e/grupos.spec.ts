@@ -7,7 +7,8 @@ test('la raiz no lista materias y cada grupo muestra solo las suyas', async ({ p
   await expect(page.getByRole('link', { name: /Inglés|Programación/ })).toHaveCount(0);
 
   await page.goto('/cambridge/');
-  await expect(page.getByRole('link', { name: /Inglés/ })).toBeVisible();
+  await expect(page.getByRole('link', { name: /Inglés: Escrito/ })).toBeVisible();
+  await expect(page.getByRole('link', { name: /Inglés: Oral/ })).toBeVisible();
   await expect(page.getByRole('link', { name: /Programación Avanzada/ })).toHaveCount(0);
 
   await page.goto('/unlam/');
@@ -38,7 +39,7 @@ test('un enlace viejo de la raiz redirige al grupo y conserva el progreso', asyn
   await expect(page.getByRole('heading', { name: 'Tu progreso' })).toBeVisible();
   await expect(
     page
-      .getByText(/sabidas de 896/)
+      .getByText(/sabidas de 785/)
       .locator('..')
       .getByText('1', { exact: true }),
   ).toBeVisible();

@@ -6,7 +6,7 @@ import { crearFiltrosLocalStorage, crearFiltrosMemoria } from '../infra/filtros-
 import { crearLocalStorageRepo } from '../infra/local-storage-repo';
 import { crearMemoryRepo } from '../infra/memory-repo';
 import { crearRachaLocalStorage, crearRachaMemoria } from '../infra/racha-repo';
-import { migrarV1aV2, type ResultadoMigracion } from '../infra/migraciones';
+import { migrarInglesOralV1, migrarV1aV2, type ResultadoMigracion } from '../infra/migraciones';
 import type { AlmacenClaveValor } from '../infra/progreso-repo';
 import type { Animador } from '../features/ruleta';
 import { alcanceDeRuta, materiaDelHash, urlDeGrupo, type Alcance } from './alcance';
@@ -75,6 +75,10 @@ export function crearDependencias(
   if (almacen) migracion = migrarV1aV2(almacen);
   if (migracion.estado === 'error' || migracion.estado === 'invalido') {
     console.warn('No se pudo migrar el progreso de la version anterior:', migracion);
+  }
+  if (almacen) {
+    const oral = migrarInglesOralV1(almacen);
+    if (oral.estado === 'error') console.warn('No se pudo mover el progreso del oral:', oral);
   }
   return {
     progresoRepo: almacen ? crearLocalStorageRepo(almacen) : crearMemoryRepo(),

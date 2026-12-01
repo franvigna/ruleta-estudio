@@ -1,0 +1,11 @@
+tema: orales-family
+ejercicios:
+  - tipo: oral
+    id: orales-temas-002
+    pregunta: Tell me about your family. Are you close to your relatives?
+    puntosClave:
+      - "Vocabulario de familia: sibling, cousin, grandparents, in-laws, get on well with"
+      - "Presente simple para describir y comparar (older than, as ... as)"
+      - "Un ejemplo personal (una reunion familiar, una costumbre)"
+      - "Conectores: but, although, so"
+    respuestaModelo: "I have a small family: my parents, my older brother and me. We get on very well, although we sometimes argue about silly things. My grandparents live in another city, so we only see them at Christmas, but we phone them every Sunday. I'm closer to my brother than to my cousins, because we share the same hobbies. Family is very important to me, and we always have lunch together on Sundays."

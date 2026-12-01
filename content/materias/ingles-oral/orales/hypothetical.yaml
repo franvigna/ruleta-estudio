@@ -1,0 +1,20 @@
+tema: orales-hypothetical
+ejercicios:
+  - tipo: oral
+    id: orales-funciones-011
+    pregunta: What would you do if you won a lot of money in a lottery?
+    puntosClave:
+      - "Segundo condicional: If + past simple, would + verbo"
+      - "No usar will ni presente despues de if"
+      - "Vocabulario de dinero: invest, donate, buy, travel the world"
+      - "Dar dos o tres acciones con razones"
+    respuestaModelo: "If I won a lot of money, I would buy a house for my parents first. Then I would travel around the world, because I've always wanted to visit Japan. I wouldn't stop studying, but I might work less. I'd also give some money to a charity that helps animals. Even if I had millions, I wouldn't waste the money on silly things."
+  - tipo: oral
+    id: orales-funciones-012
+    pregunta: If you could live in any other country, where would you live and why? What would be difficult?
+    puntosClave:
+      - "Segundo condicional: If I could / lived..., I would..."
+      - "I wish + past simple para deseos"
+      - "Vocabulario de vida en el extranjero: culture, language, homesick, climate"
+      - "Mencionar ventajas y dificultades con would / wouldn't"
+    respuestaModelo: "If I could live in any other country, I would choose Canada. I'd go there because the cities are safe and I could practise my English every day. It would be difficult to be far from my family, and I would miss Argentine food. I wish the winters weren't so cold, though! If I lived there, I would try to find a job at a university."

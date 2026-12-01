@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { tieneDesafio } from '../../domain/desafio';
 import { progresoVacio } from '../../domain/progreso';
 import { estadoPantalla } from '../../domain/sesion';
 import type { Materia } from '../../domain/types';
@@ -24,6 +25,7 @@ import { useDependencias } from '../providers/DependenciasProvider';
 import { useFiltros } from '../providers/FiltrosProvider';
 import { useProgreso } from '../providers/ProgresoProvider';
 import { useSesion } from '../providers/SesionProvider';
+import { PanelDesafio } from './PanelDesafio';
 import estilos from './PantallaRuleta.module.css';
 
 /** Tiempo que la tarjeta sigue visible despues de marcar, antes de volver a la ruleta. */
@@ -150,6 +152,10 @@ export function PantallaRuleta() {
 
   const ejercicio = columna.tipo === 'tarjeta' ? columna.pregunta : null;
   const interactivo = ejercicio !== null && esInteractivo(ejercicio) ? ejercicio : null;
+  const temaActual =
+    contenido.tipo === 'tarjeta' ? materia.temas.find((t) => t.id === contenido.temaId) : undefined;
+  const conDesafio =
+    interactivo !== null && temaActual !== undefined && tieneDesafio(materia, interactivo);
   const marcarManual =
     interactivo === null ||
     evaluacionDe(interactivo) === 'autoevaluacion' ||
@@ -242,14 +248,23 @@ export function PantallaRuleta() {
               contenido={columna}
               cuerpo={
                 interactivo === null ? undefined : (
-                  <EjercicioInteractivo
-                    key={`${interactivo.id}-${estado.historial.indice}`}
-                    ejercicio={interactivo}
-                    rng={rng}
-                    marca={columna.tipo === 'tarjeta' ? columna.marca : undefined}
-                    alResolver={resolverEjercicio}
-                    alMarcarCorrecta={marcarCorrecta}
-                  />
+                  <>
+                    <EjercicioInteractivo
+                      key={`${interactivo.id}-${estado.historial.indice}`}
+                      ejercicio={interactivo}
+                      rng={rng}
+                      marca={columna.tipo === 'tarjeta' ? columna.marca : undefined}
+                      alResolver={resolverEjercicio}
+                      alMarcarCorrecta={marcarCorrecta}
+                    />
+                    {conDesafio && temaActual ? (
+                      <PanelDesafio
+                        key={`desafio-${interactivo.id}-${estado.historial.indice}`}
+                        materia={materia}
+                        tema={temaActual}
+                      />
+                    ) : null}
+                  </>
                 )
               }
               marcarManual={marcarManual}

@@ -1,0 +1,11 @@
+tema: orales-shopping
+ejercicios:
+  - tipo: oral
+    id: orales-temas-014
+    pregunta: Do you enjoy shopping? Do you prefer shopping online or in shops?
+    puntosClave:
+      - "Vocabulario de compras: bargain, receipt, refund, sale, try on, fit, cash, credit card"
+      - "Comparar (cheaper than, more convenient than)"
+      - "Presente simple y adverbios de frecuencia"
+      - "Una experiencia en pasado simple"
+    respuestaModelo: "I enjoy shopping for clothes, but I don't like going to crowded shopping centres. I prefer shopping online because it's more convenient and often cheaper than going to the shops. However, I always try on shoes in a shop, because they sometimes don't fit when you order them online. Last month I bought a jacket in the sale, and it was a real bargain. I usually pay by credit card."
