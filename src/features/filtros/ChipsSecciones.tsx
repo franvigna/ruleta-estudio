@@ -14,8 +14,8 @@ export interface ChipsSeccionesProps {
 }
 
 /**
- * Selector de categoria: "Todo" o una sola seccion. Elegir una deja en la ruleta solo
- * sus temas (las subcategorias).
+ * Selector de categoria: "Todo" o una o varias secciones. Cada chip se suma o se saca;
+ * la ruleta muestra solo los temas de las activas.
  */
 export function ChipsSecciones({
   secciones,

@@ -28,7 +28,7 @@ export interface UsoFiltros {
   readonly materiaVisible: Materia;
   /** true si no hay filtro (se estudia todo). */
   readonly todas: boolean;
-  /** Estudiar solo esta categoria. */
+  /** Suma o saca esta categoria de las que se estudian. */
   elegir(seccion: AreaId): void;
   /** Volver a estudiar todas las categorias. */
   elegirTodas(): void;
@@ -52,7 +52,7 @@ export function FiltrosProvider({ materia, children }: { materia: Materia; child
   }, [habilitado, filtrosRepo, materia.id, activas]);
 
   const elegir = useCallback(
-    (seccion: AreaId) => despachar({ tipo: 'solo', materia, seccion }),
+    (seccion: AreaId) => despachar({ tipo: 'alternar', materia, seccion }),
     [materia],
   );
   const elegirTodas = useCallback(() => despachar({ tipo: 'todas', materia }), [materia]);

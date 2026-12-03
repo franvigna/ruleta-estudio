@@ -34,6 +34,8 @@ export function sonTodas(m: Materia, activas: SeccionesActivas): boolean {
 export type AccionFiltros =
   /** Estudiar solo una categoria: queda activa unicamente esa seccion. */
   | { readonly tipo: 'solo'; readonly materia: Materia; readonly seccion: AreaId }
+  /** Suma o saca una categoria. Desde "todo" parte solo con esa. Sin ninguna vuelve a todo. */
+  | { readonly tipo: 'alternar'; readonly materia: Materia; readonly seccion: AreaId }
   | { readonly tipo: 'todas'; readonly materia: Materia }
   | { readonly tipo: 'cargar'; readonly materia: Materia; readonly guardadas: unknown };
 
@@ -45,6 +47,17 @@ export function filtrosReducer(s: SeccionesActivas, a: AccionFiltros): Secciones
     case 'todas': {
       const todas = todasLasSecciones(a.materia);
       return todas.length === s.length ? s : todas;
+    }
+    case 'alternar': {
+      const ids = a.materia.areas.map((x) => x.id);
+      if (!ids.includes(a.seccion)) return s;
+      if (sonTodas(a.materia, s)) return [a.seccion];
+      const nuevas = s.includes(a.seccion)
+        ? s.filter((x) => x !== a.seccion)
+        : ids.filter((id) => id === a.seccion || s.includes(id));
+      return nuevas.length === 0 || nuevas.length === ids.length
+        ? todasLasSecciones(a.materia)
+        : nuevas;
     }
     case 'solo': {
       if (!a.materia.areas.some((x) => x.id === a.seccion)) return s;

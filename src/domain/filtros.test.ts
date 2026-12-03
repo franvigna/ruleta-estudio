@@ -57,6 +57,26 @@ describe('filtrosReducer', () => {
     expect(filtrosReducer(s1, { tipo: 'solo', materia, seccion: 'libro' })).toEqual(['libro']);
   });
 
+  it('alternar suma y saca categorias', () => {
+    const s1 = filtrosReducer(todas, { tipo: 'alternar', materia, seccion: 'libro' });
+    expect(s1).toEqual(['libro']);
+    const s2 = filtrosReducer(s1, { tipo: 'alternar', materia, seccion: 'vocabulario' });
+    expect(s2).toEqual(['vocabulario', 'libro']);
+    expect(filtrosReducer(s2, { tipo: 'alternar', materia, seccion: 'libro' })).toEqual([
+      'vocabulario',
+    ]);
+    expect(filtrosReducer(['libro'], { tipo: 'alternar', materia, seccion: 'libro' })).toEqual(
+      todas,
+    );
+    expect(filtrosReducer(s2, { tipo: 'alternar', materia, seccion: 'nope' })).toBe(s2);
+  });
+
+  it('alternar hasta completar todas vuelve a "todo"', () => {
+    const dos = ['vocabulario', 'libro'];
+    const s = filtrosReducer(dos, { tipo: 'alternar', materia, seccion: 'gramatica' });
+    expect(s).toEqual(todas);
+  });
+
   it('ignora secciones inexistentes', () => {
     expect(filtrosReducer(todas, { tipo: 'solo', materia, seccion: 'nope' })).toBe(todas);
   });
